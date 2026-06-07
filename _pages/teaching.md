@@ -1,7 +1,7 @@
 ---
 layout: page
 permalink: /teaching/
-title: Teaching
+title: Eğitim
 description: 
 nav: true
 display_categories: [Undergraduate, Graduate]

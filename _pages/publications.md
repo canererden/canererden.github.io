@@ -1,8 +1,8 @@
 ---
 layout: page
 permalink: /publications/
-title: Publications
-description: Publications by categories in reversed chronological order.
+title: Yayınlar
+description: Kategorilere göre yayınlar.
 years: [2026, 2025, 2024, 2023, 2022, 2021, 2020, 2019, 2018, 2017, 2016, 2015]
 nav: true
 nav_order: 1
