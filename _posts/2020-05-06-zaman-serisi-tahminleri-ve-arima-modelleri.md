@@ -4,6 +4,7 @@ title: Zaman Serisi Tahminleri ve ARIMA Modelleri
 date: 2020-05-06
 giscus_comments: true
 permalink: /2020/05/06/zaman-serisi-tahminleri-ve-arima-modelleri
+redirect_from: /zaman-serisi-tahminleri-ve-arima-modelleri/
 tags:
   - zaman serisi
   - arima
