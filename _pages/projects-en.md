@@ -2,7 +2,6 @@
 layout: page
 title: Projects
 permalink: /en/projects/
-description: International (COST) and national (TÜBİTAK and other public institutions) research projects of Assoc. Prof. Caner Erden.
 nav_en: true
 nav_order: 2
 last_modified_at: 2026-12-09
@@ -70,6 +69,16 @@ last_modified_at: 2026-12-09
     <h5 class="card-title mb-2">Examining Municipal Web Tools in Terms of Digital Accessibility and Disability: The Case of TR42 Region Municipalities</h5>
     <p class="card-text mb-2"><span class="badge badge-secondary">Researcher</span> <span class="badge badge-success">Completed</span></p>
     <p class="card-text text-muted mb-0">TÜBİTAK 1002 Short-Term R&amp;D Funding Program · 15.10.2023 – 15.04.2024</p>
+  </div>
+</div>
+
+<h2 class="category">University-Funded Projects</h2>
+
+<div class="card mb-3 hoverable">
+  <div class="card-body">
+    <h5 class="card-title mb-2">An Explainable AI-Based Early Warning Framework for Drought Prediction in Sakarya Province Using Transformer Architecture</h5>
+    <p class="card-text mb-2"><span class="badge badge-secondary">Researcher</span> <span class="badge badge-info">Ongoing</span></p>
+    <p class="card-text text-muted mb-0">Sakarya University ADEP (Research Support Program) · 15.11.2026 – 15.05.2028 (18 months) · Budget: ₺988,000</p>
   </div>
 </div>
 
