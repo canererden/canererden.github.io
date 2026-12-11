@@ -4,11 +4,19 @@ title: Projeler
 permalink: /projects/
 nav: true
 nav_order: 2
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-11
 ---
 
 <h2 class="category">Uluslararası Projeler (COST Aksiyonları)</h2>
 
+<div class="card mb-3 hoverable">
+  <div class="card-body">
+    <h5 class="card-title mb-2"><a href="https://www.cost.eu/actions/CA25171/" target="_blank" rel="noopener">CA25171 – ODIN-AI</a>: Ocean Disaster Intelligent Network using AI</h5>
+    <p class="card-text mb-2"><span class="badge badge-primary">Çalışma Grubu Üyesi</span> <span class="badge badge-info">Devam ediyor</span></p>
+    <p class="card-text text-muted mb-0">Avrupa Bilim ve Teknoloji İşbirliği (COST) · 2026 – devam ediyor</p>
+    <ul class="mb-0 mt-2"><li><strong>WG2:</strong> Advanced AI Models for Ocean Disaster Prediction and Risk Assessment</li><li><strong>WG6:</strong> Ethics, Trust, and Responsible AI</li></ul>
+  </div>
+</div>
 <div class="card mb-3 hoverable">
   <div class="card-body">
     <h5 class="card-title mb-2"><a href="https://www.cost.eu/actions/CA25153/" target="_blank" rel="noopener">CA25153 – HARPA</a>: Human-centered Approaches to Responsible Privacy for and with AI</h5>
