@@ -39,4 +39,4 @@ Geleneksel makine öğrenmesi modelleri (Decision Tree, Random Forest, Gradient 
 
 Geliştirilen model, Flask ile hazırlanan kullanıcı dostu bir **web uygulamasına** entegre edildi. Testlerde fenomenoloji deseni için 13, örnek olay deseni için 33 ve etnografik araştırma deseni için yaklaşık 33 katılımcılık örneklem büyüklüğü tahmin edildi. Sistem, nitel araştırmacılar için kullanışlı bir karar destek aracı sunuyor; daha büyük veri setleri ve gelişmiş meta-model seçimleriyle performansın artırılması planlanıyor.
 
-Projelerimin tamamına [Projeler]({{ '/projects/' | relative_url }}) sayfasından ulaşabilirsiniz.
+İlgili proje: [TÜBİTAK 3005 (Proje No: 124K233)]({{ '/projects/#project-tubitak-3005-qualitative-sample-size' | relative_url }}).

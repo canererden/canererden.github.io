@@ -51,4 +51,4 @@ Nitel ve nicel araştırmanın bir arada kullanıldığı karma yöntem benimsen
 
 Proje, yürürlükteki ihracat destek araçlarının girişimcilerin görüş ve önerileri doğrultusunda; On Birinci ve On İkinci Kalkınma Planlarındaki Rekabetçi Üretim ve Verimlilik ekseniyle uyumlu, yenilikçi ve yüksek katma değerli ürün ihracatını önceleyecek biçimde güncellenebilmesi için politika yapıcılara bilimsel altyapı sunuyor.
 
-Projelerimin tamamına [Projeler]({{ '/projects/' | relative_url }}) sayfasından ulaşabilirsiniz.
+İlgili proje: [TÜBİTAK 3005 ihracat teşvikleri (Proje No: 424K054)]({{ '/projects/#project-tubitak-3005-export-incentives' | relative_url }}).

@@ -44,7 +44,7 @@ last_modified_at: 2026-12-15
 
 <h2 class="category">TÜBİTAK Projeleri</h2>
 
-<div class="card mb-3 hoverable">
+<div class="card mb-3 hoverable" id="project-tubitak-3501-phase-picking">
   <div class="card-body">
     <h5 class="card-title mb-2">Türkiye Sismik Ağına Özgü Transformer Tabanlı Alan-Genellenebilir Faz Yakalama Modelinin Geliştirilmesi</h5>
     <p class="card-text mb-2"><span class="badge badge-primary">Yürütücü</span> <span class="badge badge-success">Kabul edildi (Aralık 2026)</span></p>
@@ -59,7 +59,7 @@ last_modified_at: 2026-12-15
     <p class="card-text text-muted mb-0">Proje başvurusu</p>
   </div>
 </div>
-<div class="card mb-3 hoverable">
+<div class="card mb-3 hoverable" id="project-tubitak-1001-udap-water-pipeline">
   <div class="card-body">
     <h5 class="card-title mb-2">Güncel Sismik Tehlike Modeli, Gerçek Deprem Hasarları ve Açıklanabilir Makine Öğrenmesi ile Kentsel Su ve Atıksu Boru Hatlarının Risk Değerlendirmesi: Sakarya İli Uygulaması</h5>
     <p class="card-text mb-2"><span class="badge badge-secondary">Araştırmacı</span> <span class="badge badge-info">Desteklendi (Aralık 2026)</span></p>
@@ -68,7 +68,7 @@ last_modified_at: 2026-12-15
     <p class="card-text mt-2 mb-0"><a href="{{ '/haberler/udap-su-atiksu-boru-hatlari-deprem-riski/' | relative_url }}">Haberi oku →</a></p>
   </div>
 </div>
-<div class="card mb-3 hoverable">
+<div class="card mb-3 hoverable" id="project-tubitak-1001-udap-quakemlab">
   <div class="card-body">
     <h5 class="card-title mb-2">Makine Öğrenmesi Tabanlı Deprem Odak Parametrelerinin Belirlenmesine Yönelik Bir Sistemin Geliştirilmesi (QuakeMLab)</h5>
     <p class="card-text mb-2"><span class="badge badge-secondary">Araştırmacı</span> <span class="badge badge-success">Tamamlandı</span></p>
@@ -77,7 +77,7 @@ last_modified_at: 2026-12-15
     <p class="card-text mt-2 mb-0"><a href="{{ '/haberler/udap-quakemlab-deprem-odak-parametreleri/' | relative_url }}">Haberi oku →</a></p>
   </div>
 </div>
-<div class="card mb-3 hoverable">
+<div class="card mb-3 hoverable" id="project-tubitak-3005-export-incentives">
   <div class="card-body">
     <h5 class="card-title mb-2">İhracat Teşviklerinin Dış Ticaret Girişimciliği Perspektifiyle Revize Edilmesine Yönelik Politika Önerileri</h5>
     <p class="card-text mb-2"><span class="badge badge-secondary">Araştırmacı</span> <span class="badge badge-success">Tamamlandı</span></p>
@@ -86,7 +86,7 @@ last_modified_at: 2026-12-15
     <p class="card-text mt-2 mb-0"><a href="{{ '/haberler/tubitak-3005-ihracat-tesvikleri-projesi/' | relative_url }}">Haberi oku →</a></p>
   </div>
 </div>
-<div class="card mb-3 hoverable">
+<div class="card mb-3 hoverable" id="project-tubitak-3005-qualitative-sample-size">
   <div class="card-body">
     <h5 class="card-title mb-2">Nitel Araştırmalarda Örneklem Büyüklüğü Belirleme Sorunsalı: Makine Öğrenmesi Tabanlı Bir Model Tasarımı</h5>
     <p class="card-text mb-2"><span class="badge badge-secondary">Araştırmacı</span> <span class="badge badge-success">Tamamlandı</span></p>
@@ -105,7 +105,7 @@ last_modified_at: 2026-12-15
 
 <h2 class="category">Üniversite Destekli Projeler</h2>
 
-<div class="card mb-3 hoverable">
+<div class="card mb-3 hoverable" id="project-adep-drought-early-warning">
   <div class="card-body">
     <h5 class="card-title mb-2">Sakarya İli İçin Kuraklık Tahmininde Transformer Mimarisi Kullanılarak Açıklanabilir Yapay Zekâ Tabanlı Bir Erken Uyarı Çerçevesi</h5>
     <p class="card-text mb-2"><span class="badge badge-secondary">Araştırmacı</span> <span class="badge badge-info">Devam ediyor</span></p>

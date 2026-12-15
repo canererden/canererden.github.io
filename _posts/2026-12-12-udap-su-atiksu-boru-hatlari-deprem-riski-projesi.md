@@ -51,4 +51,4 @@ Rassal orman ve XGBoost gibi topluluk öğrenmesi algoritmaları, olay, kurum ve
 
 Geliştirilecek Web-CBS platformunda sismik tehlike, zemin özellikleri, boru envanteri, kırılganlık sonuçları ve makine öğrenmesi tabanlı risk tahminleri görselleştirilebilecek ve sorgulanabilecektir.
 
-Projelerimin tamamına [Projeler]({{ '/projects/' | relative_url }}) sayfasından ulaşabilirsiniz.
+İlgili proje: [TÜBİTAK 1001-UDAP su ve atıksu boru hatları (Proje No: 226M811)]({{ '/projects/#project-tubitak-1001-udap-water-pipeline' | relative_url }}).
