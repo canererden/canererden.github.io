@@ -46,9 +46,9 @@ last_modified_at: 2026-12-15
 
 <div class="card mb-3 hoverable">
   <div class="card-body">
-    <h5 class="card-title mb-2">TÜBİTAK 3501 Career Development Program (2027 call)</h5>
-    <p class="card-text mb-2"><span class="badge badge-primary">Principal Investigator</span> <span class="badge badge-warning">Under evaluation</span></p>
-    <p class="card-text text-muted mb-0">Project application</p>
+    <h5 class="card-title mb-2">Development of a Transformer-Based Domain-Generalizable Phase Picking Model Tailored to the Turkish Seismic Network</h5>
+    <p class="card-text mb-2"><span class="badge badge-primary">Principal Investigator</span> <span class="badge badge-success">Accepted (December 2026)</span></p>
+    <p class="card-text text-muted mb-0">TÜBİTAK 3501 Career Development Program · Project No: 226E279</p>
   </div>
 </div>
 <div class="card mb-3 hoverable">
