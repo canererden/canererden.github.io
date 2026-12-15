@@ -4,7 +4,7 @@ title: Projeler
 permalink: /projects/
 nav: true
 nav_order: 2
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-15
 ---
 
 <h2 class="category">Uluslararası Projeler (COST Aksiyonları)</h2>
@@ -60,16 +60,38 @@ last_modified_at: 2026-12-11
 </div>
 <div class="card mb-3 hoverable">
   <div class="card-body">
+    <h5 class="card-title mb-2">Güncel Sismik Tehlike Modeli, Gerçek Deprem Hasarları ve Açıklanabilir Makine Öğrenmesi ile Kentsel Su ve Atıksu Boru Hatlarının Risk Değerlendirmesi: Sakarya İli Uygulaması</h5>
+    <p class="card-text mb-2"><span class="badge badge-secondary">Araştırmacı</span> <span class="badge badge-info">Desteklendi (Aralık 2026)</span></p>
+    <p class="card-text text-muted mb-0">TÜBİTAK 1001-UDAP Ulusal Deprem Araştırmaları Programı · Proje No: 226M811 · 24 ay</p>
+    <p class="card-text small mb-0 mt-1">Ekip: Osman Kırtel (Yürütücü), Elif Toplu, Rüstem Keleş, Caner Erden</p>
+    <p class="card-text mt-2 mb-0"><a href="{{ '/haberler/udap-su-atiksu-boru-hatlari-deprem-riski/' | relative_url }}">Haberi oku →</a></p>
+  </div>
+</div>
+<div class="card mb-3 hoverable">
+  <div class="card-body">
+    <h5 class="card-title mb-2">Makine Öğrenmesi Tabanlı Deprem Odak Parametrelerinin Belirlenmesine Yönelik Bir Sistemin Geliştirilmesi (QuakeMLab)</h5>
+    <p class="card-text mb-2"><span class="badge badge-secondary">Araştırmacı</span> <span class="badge badge-success">Tamamlandı</span></p>
+    <p class="card-text text-muted mb-0">TÜBİTAK 1001-UDAP Ulusal Deprem Araştırmaları Programı · Proje No: 124E294</p>
+    <p class="card-text small mb-0 mt-1">Ekip: Timur Tezel (Yürütücü), Murat Utkucu, Caner Erden, Muhammed Yusuf Küçükkara, Kenan Yanık</p>
+    <p class="card-text mt-2 mb-0"><a href="{{ '/haberler/udap-quakemlab-deprem-odak-parametreleri/' | relative_url }}">Haberi oku →</a></p>
+  </div>
+</div>
+<div class="card mb-3 hoverable">
+  <div class="card-body">
     <h5 class="card-title mb-2">İhracat Teşviklerinin Dış Ticaret Girişimciliği Perspektifiyle Revize Edilmesine Yönelik Politika Önerileri</h5>
     <p class="card-text mb-2"><span class="badge badge-secondary">Araştırmacı</span> <span class="badge badge-success">Tamamlandı</span></p>
-    <p class="card-text text-muted mb-0">TÜBİTAK 3005 Sosyal ve Beşeri Bilimlerde Yenilikçi Çözümler Araştırma Projeleri · 03.07.2025 – 03.09.2026</p>
+    <p class="card-text text-muted mb-0">TÜBİTAK 3005 Sosyal ve Beşeri Bilimlerde Yenilikçi Çözümler Araştırma Projeleri · Proje No: 424K054 · 03.07.2025 – 03.09.2026</p>
+    <p class="card-text small mb-0 mt-1">Ekip: Ahmet Yağmur Ersoy (Yürütücü), Caner Erden, Metin Saygılı, Çağdaş Ateş, Semanur Yalçın</p>
+    <p class="card-text mt-2 mb-0"><a href="{{ '/haberler/tubitak-3005-ihracat-tesvikleri-projesi/' | relative_url }}">Haberi oku →</a></p>
   </div>
 </div>
 <div class="card mb-3 hoverable">
   <div class="card-body">
     <h5 class="card-title mb-2">Nitel Araştırmalarda Örneklem Büyüklüğü Belirleme Sorunsalı: Makine Öğrenmesi Tabanlı Bir Model Tasarımı</h5>
     <p class="card-text mb-2"><span class="badge badge-secondary">Araştırmacı</span> <span class="badge badge-success">Tamamlandı</span></p>
-    <p class="card-text text-muted mb-0">TÜBİTAK 3005 Sosyal ve Beşeri Bilimlerde Yenilikçi Çözümler Araştırma Projeleri · 25.10.2024 – 25.07.2026</p>
+    <p class="card-text text-muted mb-0">TÜBİTAK 3005 Sosyal ve Beşeri Bilimlerde Yenilikçi Çözümler Araştırma Projeleri · Proje No: 124K233 · 25.10.2024 – 25.07.2026</p>
+    <p class="card-text small mb-0 mt-1">Ekip: Hasan Tutar (Yürütücü), Caner Erden, Ümit Şentürk</p>
+    <p class="card-text mt-2 mb-0"><a href="{{ '/haberler/tubitak-3005-nitel-arastirma-orneklem-projesi/' | relative_url }}">Haberi oku →</a></p>
   </div>
 </div>
 <div class="card mb-3 hoverable">
@@ -86,7 +108,9 @@ last_modified_at: 2026-12-11
   <div class="card-body">
     <h5 class="card-title mb-2">Sakarya İli İçin Kuraklık Tahmininde Transformer Mimarisi Kullanılarak Açıklanabilir Yapay Zekâ Tabanlı Bir Erken Uyarı Çerçevesi</h5>
     <p class="card-text mb-2"><span class="badge badge-secondary">Araştırmacı</span> <span class="badge badge-info">Devam ediyor</span></p>
-    <p class="card-text text-muted mb-0">Sakarya Üniversitesi ADEP (Araştırma Destek Programı) · 15.11.2026 – 15.05.2028 (18 ay) · Bütçe: 988.000 ₺</p>
+    <p class="card-text text-muted mb-0">Araştırma Üniversitesi Destek Programı (ADEP 2026 2. Dönem) · 15.11.2026 – 15.05.2028 (18 ay) · Bütçe: 988.000 ₺</p>
+    <p class="card-text small mb-0 mt-1">Ekip: Beytullah Eren (Yürütücü), Caner Erden, Emin Güney, Muhammad Yaqub</p>
+    <p class="card-text mt-2 mb-0"><a href="{{ '/haberler/adep-kuraklik-erken-uyari-projesi/' | relative_url }}">Haberi oku →</a></p>
   </div>
 </div>
 
