@@ -46,9 +46,10 @@ last_modified_at: 2026-12-15
 
 <div class="card mb-3 hoverable">
   <div class="card-body">
-    <h5 class="card-title mb-2">TÜBİTAK 3501 Kariyer Geliştirme Programı (2027 çağrısı)</h5>
-    <p class="card-text mb-2"><span class="badge badge-primary">Yürütücü</span> <span class="badge badge-warning">Başvuru aşamasında</span></p>
-    <p class="card-text text-muted mb-0">Proje başvurusu</p>
+    <h5 class="card-title mb-2">Türkiye Sismik Ağına Özgü Transformer Tabanlı Alan-Genellenebilir Faz Yakalama Modelinin Geliştirilmesi</h5>
+    <p class="card-text mb-2"><span class="badge badge-primary">Yürütücü</span> <span class="badge badge-success">Kabul edildi (Aralık 2026)</span></p>
+    <p class="card-text text-muted mb-0">TÜBİTAK 3501 Kariyer Geliştirme Programı · Proje No: 226E279</p>
+    <p class="card-text mt-2 mb-0"><a href="{{ '/haberler/tubitak-3501-faz-yakalama-projesi/' | relative_url }}">Haberi oku →</a></p>
   </div>
 </div>
 <div class="card mb-3 hoverable">
