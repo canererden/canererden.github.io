@@ -51,4 +51,4 @@ Sekiz model ailesine ait 67 hazır ağırlık; geleneksel STA/LTA + AR-AIC yönt
 
 Sonuçlar, yöntemin yoğun istasyon kapsamında kurum düzeyinde katalog üretebildiğini; canlı sistemde doğruluğu sınırlayan ana etkenin gerçek zamanlı erişilebilen istasyon sayısı ve ağ geometrisi olduğunu gösteriyor.
 
-Projelerimin tamamına [Projeler]({{ '/projects/' | relative_url }}) sayfasından ulaşabilirsiniz.
+İlgili proje: [TÜBİTAK 1001-UDAP QuakeMLab (Proje No: 124E294)]({{ '/projects/#project-tubitak-1001-udap-quakemlab' | relative_url }}).

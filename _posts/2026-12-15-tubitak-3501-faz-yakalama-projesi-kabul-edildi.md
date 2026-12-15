@@ -38,4 +38,4 @@ Deprem kayıtlarında P ve S fazlarının doğru ve hızlı biçimde belirlenmes
 
 Proje, Türkiye sismik ağının özelliklerine uyarlanmış ve farklı bölge ile istasyon koşullarına **genellenebilen** Transformer tabanlı bir faz yakalama modeli geliştirmeyi amaçlamaktadır. Böylece ulusal ölçekte daha güvenilir ve otomatik deprem kataloglama çalışmalarına katkı sunulması hedeflenmektedir.
 
-Projelerimin tamamına [Projeler]({{ '/projects/' | relative_url }}) sayfasından ulaşabilirsiniz.
+İlgili proje: [TÜBİTAK 3501 faz yakalama (Proje No: 226E279)]({{ '/projects/#project-tubitak-3501-phase-picking' | relative_url }}).

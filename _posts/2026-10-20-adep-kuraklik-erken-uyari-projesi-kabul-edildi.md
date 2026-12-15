@@ -42,4 +42,4 @@ Projenin özgün katkısı, uzun süreli zaman serisi tahmininde öne çıkan Tr
 
 SHAP analizi ve dikkat (attention) ağırlıklarının yorumlanmasıyla açıklanabilir yapay zekâ yaklaşımı benimsenecek, kuraklığı yönlendiren meteorolojik etkenler belirlenecektir. Bulgular, tarımsal planlama ve su yönetimi için bir karar destek sistemine ve erken uyarı çerçevesine dönüştürülecektir. Proje, en az iki yüksek etkili (Q1) uluslararası yayın üretmeyi hedeflemektedir.
 
-Projelerimin tamamına [Projeler]({{ '/projects/' | relative_url }}) sayfasından ulaşabilirsiniz.
+İlgili proje: [ADEP kuraklık erken uyarı projesi]({{ '/projects/#project-adep-drought-early-warning' | relative_url }}).
