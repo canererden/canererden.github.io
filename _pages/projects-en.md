@@ -4,7 +4,7 @@ title: Projects
 permalink: /en/projects/
 nav_en: true
 nav_order: 2
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-15
 ---
 
 <h2 class="category">International Projects (COST Actions)</h2>
@@ -60,16 +60,34 @@ last_modified_at: 2026-12-11
 </div>
 <div class="card mb-3 hoverable">
   <div class="card-body">
+    <h5 class="card-title mb-2">Risk Assessment of Urban Water and Wastewater Pipelines Using an Updated Seismic Hazard Model, Real Earthquake Damage and Explainable Machine Learning: The Case of Sakarya Province</h5>
+    <p class="card-text mb-2"><span class="badge badge-secondary">Researcher</span> <span class="badge badge-info">Funded (December 2026)</span></p>
+    <p class="card-text text-muted mb-0">TÜBİTAK 1001-UDAP National Earthquake Research Program · Project No: 226M811 · 24 months</p>
+    <p class="card-text small mb-0 mt-1">Team: Osman Kırtel (PI), Elif Toplu, Rüstem Keleş, Caner Erden</p>
+  </div>
+</div>
+<div class="card mb-3 hoverable">
+  <div class="card-body">
+    <h5 class="card-title mb-2">Development of a Machine Learning-Based System for Determining Earthquake Source Parameters (QuakeMLab)</h5>
+    <p class="card-text mb-2"><span class="badge badge-secondary">Researcher</span> <span class="badge badge-success">Completed</span></p>
+    <p class="card-text text-muted mb-0">TÜBİTAK 1001-UDAP National Earthquake Research Program · Project No: 124E294</p>
+    <p class="card-text small mb-0 mt-1">Team: Timur Tezel (PI), Murat Utkucu, Caner Erden, Muhammed Yusuf Küçükkara, Kenan Yanık</p>
+  </div>
+</div>
+<div class="card mb-3 hoverable">
+  <div class="card-body">
     <h5 class="card-title mb-2">Policy Recommendations for Revising Export Incentives from the Perspective of Foreign Trade Entrepreneurship</h5>
     <p class="card-text mb-2"><span class="badge badge-secondary">Researcher</span> <span class="badge badge-success">Completed</span></p>
-    <p class="card-text text-muted mb-0">TÜBİTAK 3005 Innovative Solutions Research Projects in Social Sciences and Humanities · 03.07.2025 – 03.09.2026</p>
+    <p class="card-text text-muted mb-0">TÜBİTAK 3005 Innovative Solutions Research Projects in Social Sciences and Humanities · Project No: 424K054 · 03.07.2025 – 03.09.2026</p>
+    <p class="card-text small mb-0 mt-1">Team: Ahmet Yağmur Ersoy (PI), Caner Erden, Metin Saygılı, Çağdaş Ateş, Semanur Yalçın</p>
   </div>
 </div>
 <div class="card mb-3 hoverable">
   <div class="card-body">
     <h5 class="card-title mb-2">The Problem of Sample Size Determination in Qualitative Research: Designing a Machine Learning-Based Model</h5>
     <p class="card-text mb-2"><span class="badge badge-secondary">Researcher</span> <span class="badge badge-success">Completed</span></p>
-    <p class="card-text text-muted mb-0">TÜBİTAK 3005 Innovative Solutions Research Projects in Social Sciences and Humanities · 25.10.2024 – 25.07.2026</p>
+    <p class="card-text text-muted mb-0">TÜBİTAK 3005 Innovative Solutions Research Projects in Social Sciences and Humanities · Project No: 124K233 · 25.10.2024 – 25.07.2026</p>
+    <p class="card-text small mb-0 mt-1">Team: Hasan Tutar (PI), Caner Erden, Ümit Şentürk</p>
   </div>
 </div>
 <div class="card mb-3 hoverable">
@@ -86,7 +104,8 @@ last_modified_at: 2026-12-11
   <div class="card-body">
     <h5 class="card-title mb-2">An Explainable AI-Based Early Warning Framework for Drought Prediction in Sakarya Province Using Transformer Architecture</h5>
     <p class="card-text mb-2"><span class="badge badge-secondary">Researcher</span> <span class="badge badge-info">Ongoing</span></p>
-    <p class="card-text text-muted mb-0">Sakarya University ADEP (Research Support Program) · 15.11.2026 – 15.05.2028 (18 months) · Budget: ₺988,000</p>
+    <p class="card-text text-muted mb-0">Research University Support Program (ADEP 2026, 2nd Call) · 15.11.2026 – 15.05.2028 (18 months) · Budget: ₺988,000</p>
+    <p class="card-text small mb-0 mt-1">Team: Beytullah Eren (PI), Caner Erden, Emin Güney, Muhammad Yaqub</p>
   </div>
 </div>
 
