@@ -114,12 +114,22 @@ layout: default
 
         {% if site.tags.size > 0 %}
         <section class="side-card">
-          <h2 class="side-card__title">{% if lang == 'en' %}Tags{% else %}Etiketler{% endif %}</h2>
+          <h2 class="side-card__title">{% if lang == 'en' %}Tags{% else %}Öne çıkan konular{% endif %}</h2>
           <div class="chip-row">
+            {% if lang != 'en' and site.display_tags.size > 0 %}
+              {% for tag in site.display_tags %}
+                {% assign tagged_posts = site.tags[tag] %}
+                {% if tagged_posts %}
+                <a class="chip" href="{{ tag | slugify | prepend: '/blog/tag/' | relative_url }}">{{ tag }} <span>{{ tagged_posts.size }}</span></a>
+                {% endif %}
+              {% endfor %}
+            {% else %}
             {% for tag in site.tags limit:14 %}
               <a class="chip" href="{{ tag[0] | slugify | prepend: '/blog/tag/' | relative_url }}">{{ tag[0] }} <span>{{ tag[1].size }}</span></a>
             {% endfor %}
+            {% endif %}
           </div>
+          {% if lang != 'en' %}<a class="link-arrow" href="{{ '/blog/tags/' | relative_url }}">Tüm etiketleri gör <span aria-hidden="true">→</span></a>{% endif %}
         </section>
         {% endif %}
 
