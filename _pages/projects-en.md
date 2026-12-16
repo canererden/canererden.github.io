@@ -44,7 +44,8 @@ last_modified_at: 2026-12-15
 
 <h2 class="category">TÜBİTAK Projects</h2>
 
-<div class="card mb-3 hoverable" id="project-tubitak-3501-phase-picking">
+<div class="card mb-3 hoverable project-index-card" id="project-tubitak-3501-phase-picking">
+  <a class="project-index-card__media" href="{{ '/en/projects/turkey-seismic-phase-picking/' | relative_url }}" aria-label="View project page"><img src="{{ '/assets/img/news/3501-faz-yakalama.webp' | relative_url }}" alt="" loading="lazy" decoding="async"></a>
   <div class="card-body">
     <h5 class="card-title mb-2"><a href="{{ '/en/projects/turkey-seismic-phase-picking/' | relative_url }}">Development of a Transformer-Based Domain-Generalizable Phase Picking Model Tailored to the Turkish Seismic Network</a></h5>
     <p class="card-text mb-2"><span class="badge badge-primary">Principal Investigator</span> <span class="badge badge-success">Accepted (December 2026)</span></p>
@@ -59,7 +60,8 @@ last_modified_at: 2026-12-15
     <p class="card-text text-muted mb-0">Project application</p>
   </div>
 </div>
-<div class="card mb-3 hoverable" id="project-tubitak-1001-udap-water-pipeline">
+<div class="card mb-3 hoverable project-index-card" id="project-tubitak-1001-udap-water-pipeline">
+  <a class="project-index-card__media" href="{{ '/en/projects/urban-water-wastewater-pipeline-risk/' | relative_url }}" aria-label="View project page"><img src="{{ '/assets/img/news/udap-boru-hatlari.webp' | relative_url }}" alt="" loading="lazy" decoding="async"></a>
   <div class="card-body">
     <h5 class="card-title mb-2"><a href="{{ '/en/projects/urban-water-wastewater-pipeline-risk/' | relative_url }}">Risk Assessment of Urban Water and Wastewater Pipelines Using an Updated Seismic Hazard Model, Real Earthquake Damage and Explainable Machine Learning: The Case of Sakarya Province</a></h5>
     <p class="card-text mb-2"><span class="badge badge-secondary">Researcher</span> <span class="badge badge-info">Funded (December 2026)</span></p>
@@ -68,7 +70,8 @@ last_modified_at: 2026-12-15
     <p class="card-text mt-2 mb-0"><a href="{{ '/en/projects/urban-water-wastewater-pipeline-risk/' | relative_url }}">View project page →</a></p>
   </div>
 </div>
-<div class="card mb-3 hoverable" id="project-tubitak-1001-udap-quakemlab">
+<div class="card mb-3 hoverable project-index-card" id="project-tubitak-1001-udap-quakemlab">
+  <a class="project-index-card__media" href="{{ '/en/projects/quakemlab-earthquake-source-parameters/' | relative_url }}" aria-label="View project page"><img src="{{ '/assets/img/news/udap-quakemlab.webp' | relative_url }}" alt="" loading="lazy" decoding="async"></a>
   <div class="card-body">
     <h5 class="card-title mb-2"><a href="{{ '/en/projects/quakemlab-earthquake-source-parameters/' | relative_url }}">Development of a Machine Learning-Based System for Determining Earthquake Source Parameters (QuakeMLab)</a></h5>
     <p class="card-text mb-2"><span class="badge badge-secondary">Researcher</span> <span class="badge badge-success">Completed</span></p>
@@ -77,7 +80,8 @@ last_modified_at: 2026-12-15
     <p class="card-text mt-2 mb-0"><a href="{{ '/en/projects/quakemlab-earthquake-source-parameters/' | relative_url }}">View project page →</a></p>
   </div>
 </div>
-<div class="card mb-3 hoverable" id="project-tubitak-3005-export-incentives">
+<div class="card mb-3 hoverable project-index-card" id="project-tubitak-3005-export-incentives">
+  <a class="project-index-card__media" href="{{ '/en/projects/export-incentives/' | relative_url }}" aria-label="View project page"><img src="{{ '/assets/img/news/3005-ihracat.webp' | relative_url }}" alt="" loading="lazy" decoding="async"></a>
   <div class="card-body">
     <h5 class="card-title mb-2"><a href="{{ '/en/projects/export-incentives/' | relative_url }}">Policy Recommendations for Revising Export Incentives from the Perspective of Foreign Trade Entrepreneurship</a></h5>
     <p class="card-text mb-2"><span class="badge badge-secondary">Researcher</span> <span class="badge badge-success">Completed</span></p>
@@ -86,7 +90,8 @@ last_modified_at: 2026-12-15
     <p class="card-text mt-2 mb-0"><a href="{{ '/en/projects/export-incentives/' | relative_url }}">View project page →</a></p>
   </div>
 </div>
-<div class="card mb-3 hoverable" id="project-tubitak-3005-qualitative-sample-size">
+<div class="card mb-3 hoverable project-index-card" id="project-tubitak-3005-qualitative-sample-size">
+  <a class="project-index-card__media" href="{{ '/en/projects/qualitative-sample-size/' | relative_url }}" aria-label="View project page"><img src="{{ '/assets/img/news/3005-nitel-orneklem.webp' | relative_url }}" alt="" loading="lazy" decoding="async"></a>
   <div class="card-body">
     <h5 class="card-title mb-2"><a href="{{ '/en/projects/qualitative-sample-size/' | relative_url }}">The Problem of Sample Size Determination in Qualitative Research: Designing a Machine Learning-Based Model</a></h5>
     <p class="card-text mb-2"><span class="badge badge-secondary">Researcher</span> <span class="badge badge-success">Completed</span></p>
@@ -105,7 +110,8 @@ last_modified_at: 2026-12-15
 
 <h2 class="category">University-Funded Projects</h2>
 
-<div class="card mb-3 hoverable" id="project-adep-drought-early-warning">
+<div class="card mb-3 hoverable project-index-card" id="project-adep-drought-early-warning">
+  <a class="project-index-card__media" href="{{ '/en/projects/adep-drought-early-warning/' | relative_url }}" aria-label="View project page"><img src="{{ '/assets/img/news/adep-kuraklik.webp' | relative_url }}" alt="" loading="lazy" decoding="async"></a>
   <div class="card-body">
     <h5 class="card-title mb-2"><a href="{{ '/en/projects/adep-drought-early-warning/' | relative_url }}">An Explainable AI-Based Early Warning Framework for Drought Prediction in Sakarya Province Using Transformer Architecture</a></h5>
     <p class="card-text mb-2"><span class="badge badge-secondary">Researcher</span> <span class="badge badge-info">Ongoing</span></p>

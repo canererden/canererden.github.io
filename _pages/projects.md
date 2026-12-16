@@ -44,7 +44,8 @@ last_modified_at: 2026-12-15
 
 <h2 class="category">TÜBİTAK Projeleri</h2>
 
-<div class="card mb-3 hoverable" id="project-tubitak-3501-phase-picking">
+<div class="card mb-3 hoverable project-index-card" id="project-tubitak-3501-phase-picking">
+  <a class="project-index-card__media" href="{{ '/projects/turkey-seismic-phase-picking/' | relative_url }}" aria-label="Proje sayfasını incele"><img src="{{ '/assets/img/news/3501-faz-yakalama.webp' | relative_url }}" alt="" loading="lazy" decoding="async"></a>
   <div class="card-body">
     <h5 class="card-title mb-2"><a href="{{ '/projects/turkey-seismic-phase-picking/' | relative_url }}">Türkiye Sismik Ağına Özgü Transformer Tabanlı Alan-Genellenebilir Faz Yakalama Modelinin Geliştirilmesi</a></h5>
     <p class="card-text mb-2"><span class="badge badge-primary">Yürütücü</span> <span class="badge badge-success">Kabul edildi (Aralık 2026)</span></p>
@@ -59,7 +60,8 @@ last_modified_at: 2026-12-15
     <p class="card-text text-muted mb-0">Proje başvurusu</p>
   </div>
 </div>
-<div class="card mb-3 hoverable" id="project-tubitak-1001-udap-water-pipeline">
+<div class="card mb-3 hoverable project-index-card" id="project-tubitak-1001-udap-water-pipeline">
+  <a class="project-index-card__media" href="{{ '/projects/urban-water-wastewater-pipeline-risk/' | relative_url }}" aria-label="Proje sayfasını incele"><img src="{{ '/assets/img/news/udap-boru-hatlari.webp' | relative_url }}" alt="" loading="lazy" decoding="async"></a>
   <div class="card-body">
     <h5 class="card-title mb-2"><a href="{{ '/projects/urban-water-wastewater-pipeline-risk/' | relative_url }}">Güncel Sismik Tehlike Modeli, Gerçek Deprem Hasarları ve Açıklanabilir Makine Öğrenmesi ile Kentsel Su ve Atıksu Boru Hatlarının Risk Değerlendirmesi: Sakarya İli Uygulaması</a></h5>
     <p class="card-text mb-2"><span class="badge badge-secondary">Araştırmacı</span> <span class="badge badge-info">Desteklendi (Aralık 2026)</span></p>
@@ -68,7 +70,8 @@ last_modified_at: 2026-12-15
     <p class="card-text mt-2 mb-0"><a href="{{ '/projects/urban-water-wastewater-pipeline-risk/' | relative_url }}">Proje sayfasını incele →</a></p>
   </div>
 </div>
-<div class="card mb-3 hoverable" id="project-tubitak-1001-udap-quakemlab">
+<div class="card mb-3 hoverable project-index-card" id="project-tubitak-1001-udap-quakemlab">
+  <a class="project-index-card__media" href="{{ '/projects/quakemlab-earthquake-source-parameters/' | relative_url }}" aria-label="Proje sayfasını incele"><img src="{{ '/assets/img/news/udap-quakemlab.webp' | relative_url }}" alt="" loading="lazy" decoding="async"></a>
   <div class="card-body">
     <h5 class="card-title mb-2"><a href="{{ '/projects/quakemlab-earthquake-source-parameters/' | relative_url }}">Makine Öğrenmesi Tabanlı Deprem Odak Parametrelerinin Belirlenmesine Yönelik Bir Sistemin Geliştirilmesi (QuakeMLab)</a></h5>
     <p class="card-text mb-2"><span class="badge badge-secondary">Araştırmacı</span> <span class="badge badge-success">Tamamlandı</span></p>
@@ -77,7 +80,8 @@ last_modified_at: 2026-12-15
     <p class="card-text mt-2 mb-0"><a href="{{ '/projects/quakemlab-earthquake-source-parameters/' | relative_url }}">Proje sayfasını incele →</a></p>
   </div>
 </div>
-<div class="card mb-3 hoverable" id="project-tubitak-3005-export-incentives">
+<div class="card mb-3 hoverable project-index-card" id="project-tubitak-3005-export-incentives">
+  <a class="project-index-card__media" href="{{ '/projects/export-incentives/' | relative_url }}" aria-label="Proje sayfasını incele"><img src="{{ '/assets/img/news/3005-ihracat.webp' | relative_url }}" alt="" loading="lazy" decoding="async"></a>
   <div class="card-body">
     <h5 class="card-title mb-2"><a href="{{ '/projects/export-incentives/' | relative_url }}">İhracat Teşviklerinin Dış Ticaret Girişimciliği Perspektifiyle Revize Edilmesine Yönelik Politika Önerileri</a></h5>
     <p class="card-text mb-2"><span class="badge badge-secondary">Araştırmacı</span> <span class="badge badge-success">Tamamlandı</span></p>
@@ -86,7 +90,8 @@ last_modified_at: 2026-12-15
     <p class="card-text mt-2 mb-0"><a href="{{ '/projects/export-incentives/' | relative_url }}">Proje sayfasını incele →</a></p>
   </div>
 </div>
-<div class="card mb-3 hoverable" id="project-tubitak-3005-qualitative-sample-size">
+<div class="card mb-3 hoverable project-index-card" id="project-tubitak-3005-qualitative-sample-size">
+  <a class="project-index-card__media" href="{{ '/projects/qualitative-sample-size/' | relative_url }}" aria-label="Proje sayfasını incele"><img src="{{ '/assets/img/news/3005-nitel-orneklem.webp' | relative_url }}" alt="" loading="lazy" decoding="async"></a>
   <div class="card-body">
     <h5 class="card-title mb-2"><a href="{{ '/projects/qualitative-sample-size/' | relative_url }}">Nitel Araştırmalarda Örneklem Büyüklüğü Belirleme Sorunsalı: Makine Öğrenmesi Tabanlı Bir Model Tasarımı</a></h5>
     <p class="card-text mb-2"><span class="badge badge-secondary">Araştırmacı</span> <span class="badge badge-success">Tamamlandı</span></p>
@@ -105,7 +110,8 @@ last_modified_at: 2026-12-15
 
 <h2 class="category">Üniversite Destekli Projeler</h2>
 
-<div class="card mb-3 hoverable" id="project-adep-drought-early-warning">
+<div class="card mb-3 hoverable project-index-card" id="project-adep-drought-early-warning">
+  <a class="project-index-card__media" href="{{ '/projects/adep-drought-early-warning/' | relative_url }}" aria-label="Proje sayfasını incele"><img src="{{ '/assets/img/news/adep-kuraklik.webp' | relative_url }}" alt="" loading="lazy" decoding="async"></a>
   <div class="card-body">
     <h5 class="card-title mb-2"><a href="{{ '/projects/adep-drought-early-warning/' | relative_url }}">Sakarya İli İçin Kuraklık Tahmininde Transformer Mimarisi Kullanılarak Açıklanabilir Yapay Zekâ Tabanlı Bir Erken Uyarı Çerçevesi</a></h5>
     <p class="card-text mb-2"><span class="badge badge-secondary">Araştırmacı</span> <span class="badge badge-info">Devam ediyor</span></p>

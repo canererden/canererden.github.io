@@ -1,14 +1,45 @@
 {%- assign news_items = site.news | sort: "date" | reverse -%}
 <div class="news-archive">
-  <p class="lead-paragraph">
-    {% if page.lang == 'en' %}
-      Browse project milestones and other updates by date. Project details are available on each project page; individual announcements are in Turkish.
-    {% else %}
-      Proje gelişmelerini ve diğer duyuruları tarihe göre inceleyin. Projelerin kapsamı ayrı sayfalarda, kabul ve tamamlanma gibi gelişmeler ise burada yer alır.
-    {% endif %}
-  </p>
+  <header class="news-archive__hero">
+    <p class="blog-hero__eyebrow">CANER ERDEN <span aria-hidden="true">&middot;</span> {% if page.lang == 'en' %}UPDATES{% else %}GÜNCEL GELİŞMELER{% endif %}</p>
+    <div class="news-archive__hero-row">
+      <div>
+        <h1>{% if page.lang == 'en' %}News{% else %}Haberler{% endif %}</h1>
+        <p>
+          {% if page.lang == 'en' %}
+            Project milestones and announcements, with a direct route to each project page.
+          {% else %}
+            Proje gelişmelerini ve duyuruları tarih sırasıyla inceleyin; ilgili proje sayfasına doğrudan geçin.
+          {% endif %}
+        </p>
+      </div>
+      <span class="news-archive__count">
+        <strong>{{ news_items | size }}</strong>
+        <span>{% if page.lang == 'en' %}updates{% else %}haber{% endif %}</span>
+      </span>
+    </div>
+  </header>
 
-  <div class="news-archive__list">
+  <section class="news-archive__search" aria-labelledby="news-search-label">
+    <label class="blog-search__label" id="news-search-label" for="news-search-input">{% if page.lang == 'en' %}Search news{% else %}Haberlerde ara{% endif %}</label>
+    <div class="blog-search__control">
+      <i class="fas fa-search" aria-hidden="true"></i>
+      <input
+        id="news-search-input"
+        type="search"
+        placeholder="{% if page.lang == 'en' %}Project, milestone, or keyword{% else %}Proje, gelişme veya anahtar kelime{% endif %}"
+        autocomplete="off"
+        aria-describedby="news-search-status"
+        data-result-singular="{% if page.lang == 'en' %}result{% else %}haber{% endif %}"
+        data-result-plural="{% if page.lang == 'en' %}results{% else %}haber{% endif %}"
+        data-no-results="{% if page.lang == 'en' %}No news match your search.{% else %}Aramanızla eşleşen haber bulunamadı.{% endif %}">
+    </div>
+    <p class="blog-search__status" id="news-search-status" role="status" aria-live="polite">
+      {{ news_items | size }} {% if page.lang == 'en' %}updates{% else %}haber{% endif %}
+    </p>
+  </section>
+
+  <div class="news-archive__list" id="news-archive-list">
     {% for item in news_items %}
     {%- assign item_title = item.title -%}
     {%- assign item_description = item.description -%}
@@ -16,8 +47,15 @@
       {%- assign item_title = item.title_en | default: item.title -%}
       {%- assign item_description = item.description_en | default: item.description -%}
     {%- endif -%}
-    <article class="news-archive__item">
-      <div class="news-archive__meta">
+    {%- assign related_project = nil -%}
+    {%- if item.project_id -%}
+      {%- assign localized_projects = site.projects | where: "project_id", item.project_id | where: "lang", page.lang -%}
+      {%- assign related_project = localized_projects | first -%}
+    {%- endif -%}
+    {%- capture localized_event -%}{% if page.lang == 'en' %}{{ item.event_label_en | default: item.event_label }}{% else %}{{ item.event_label }}{% endif %}{%- endcapture -%}
+    {%- capture searchable_news -%}{{ item_title }} {{ item_description }} {{ localized_event }} {{ related_project.title }} {{ item.content | strip_html }}{%- endcapture -%}
+    <article class="news-archive__item{% if related_project %} news-archive__item--with-project{% endif %}" data-news-search="{{ searchable_news | strip_html | strip_newlines | escape | downcase }}">
+      <div class="news-archive__date">
         <time datetime="{{ item.date | date_to_xmlschema }}">
           {% if page.lang == 'en' %}{{ item.date | date: "%b %-d, %Y" }}{% else %}{{ item.date | date: "%d.%m.%Y" }}{% endif %}
         </time>
@@ -26,25 +64,36 @@
         {% endif %}
       </div>
 
-      {% if item.inline %}
-      <h2>{{ item_title }}</h2>
-      <div class="news-archive__excerpt">{{ item.content | markdownify }}</div>
-      {% else %}
-      <h2><a href="{{ item.url | relative_url }}">{{ item_title }}</a></h2>
-      {% if item_description %}
-      <p class="news-archive__excerpt">{{ item_description }}</p>
-      {% else %}
-      <p class="news-archive__excerpt">{{ item.excerpt | strip_html | strip_newlines | truncate: 240 }}</p>
-      {% endif %}
-      <a class="link-arrow" href="{{ item.url | relative_url }}">{% if page.lang == 'en' %}Read announcement{% else %}Haberi oku{% endif %} <span aria-hidden="true">→</span></a>
-      {% endif %}
+      <div class="news-archive__body">
+        {% if item.inline %}
+        <h2>{{ item_title }}</h2>
+        <div class="news-archive__excerpt">{{ item.content | markdownify }}</div>
+        {% else %}
+        <h2><a href="{{ item.url | relative_url }}">{{ item_title }}</a></h2>
+        {% if item_description %}
+        <p class="news-archive__excerpt">{{ item_description }}</p>
+        {% else %}
+        <p class="news-archive__excerpt">{{ item.excerpt | strip_html | strip_newlines | truncate: 240 }}</p>
+        {% endif %}
+        <a class="link-arrow" href="{{ item.url | relative_url }}">{% if page.lang == 'en' %}Read announcement{% else %}Haberi oku{% endif %} <span aria-hidden="true">→</span></a>
+        {% endif %}
+      </div>
 
-      {% if item.project_id %}
-      {%- assign project_url = '/projects/' | append: item.project_id | append: '/' -%}
-      {% if page.lang == 'en' %}{%- assign project_url = '/en/projects/' | append: item.project_id | append: '/' -%}{% endif %}
-      <a class="news-archive__project" href="{{ project_url | relative_url }}">{% if page.lang == 'en' %}View project{% else %}Proje sayfası{% endif %} <span aria-hidden="true">→</span></a>
+      {% if related_project %}
+      <a class="news-archive__project" href="{{ related_project.url | relative_url }}">
+        {% if related_project.thumbnail %}
+        <img src="{{ related_project.thumbnail | relative_url }}" alt="" loading="lazy" decoding="async">
+        {% endif %}
+        <span class="news-archive__project-copy">
+          <span class="news-archive__project-label">{% if page.lang == 'en' %}RELATED PROJECT{% else %}İLGİLİ PROJE{% endif %}</span>
+          <strong>{{ related_project.title }}</strong>
+          <span class="link-arrow">{% if page.lang == 'en' %}View project{% else %}Projeyi incele{% endif %} <span aria-hidden="true">→</span></span>
+        </span>
+      </a>
       {% endif %}
     </article>
     {% endfor %}
   </div>
+  <p class="news-archive__empty blog-search__empty" id="news-search-empty" role="status" hidden></p>
 </div>
+<script defer src="{{ '/assets/js/news-search.js' | relative_url }}"></script>

@@ -307,7 +307,7 @@ jekyll-archives:
     tag: '/blog/tag/:name/'
     category: '/blog/category/:name/'
 
-display_tags: ['yapay zekâ', 'veri bilimi', 'makine öğrenmesi', 'akademik çalışma', 'literatür taraması', 'optimizasyon', 'verimlilik', 'dijital araçlar', 'proje']
+display_tags: ['yapay zekâ', 'akademik çalışma', 'dijital araçlar', 'veri bilimi', 'akademik yazım', 'araştırma', 'literatür taraması', 'makine öğrenmesi', 'optimizasyon', 'verimlilik']
 
 # -----------------------------------------------------------------------------
 # Jekyll Scholar

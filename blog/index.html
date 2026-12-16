@@ -41,18 +41,6 @@ pagination:
     </div>
     <nav class="topic-nav" aria-label="{{ t.topics }}">
       {% for tag in site.display_tags %}
-        {% case tag %}
-          {% when 'yapay zekâ' %}{% assign icon = 'fas fa-brain' %}
-          {% when 'veri bilimi' %}{% assign icon = 'fas fa-database' %}
-          {% when 'makine öğrenmesi' %}{% assign icon = 'fas fa-robot' %}
-          {% when 'akademik çalışma' %}{% assign icon = 'fas fa-graduation-cap' %}
-          {% when 'literatür taraması' %}{% assign icon = 'fas fa-book-open' %}
-          {% when 'optimizasyon' %}{% assign icon = 'fas fa-sliders-h' %}
-          {% when 'verimlilik' %}{% assign icon = 'fas fa-bolt' %}
-          {% when 'dijital araçlar' %}{% assign icon = 'fas fa-tools' %}
-          {% when 'proje' %}{% assign icon = 'fas fa-project-diagram' %}
-          {% else %}{% assign icon = 'fas fa-hashtag' %}
-        {% endcase %}
         {% assign topic_count = 0 %}
         {% for available_tag in site.tags %}
           {% assign available_tag_name = available_tag | first %}
@@ -62,11 +50,12 @@ pagination:
             {% break %}
           {% endif %}
         {% endfor %}
+        {% if topic_count > 0 %}
         <a class="topic-nav__item" href="{{ tag | slugify | prepend: '/blog/tag/' | append: '/' | relative_url }}" aria-label="{{ tag | capitalize }}: {{ topic_count }} {% if lang == 'en' %}posts{% else %}yazı{% endif %}">
-          <i class="{{ icon }}" aria-hidden="true"></i>
           <span>{{ tag | capitalize }}</span>
           <span class="topic-nav__count" aria-hidden="true">{{ topic_count }}</span>
         </a>
+        {% endif %}
       {% endfor %}
       <a class="topic-nav__all" href="{{ '/blog/tags/' | relative_url }}">
         {% if lang == 'en' %}All tags{% else %}Tüm etiketler{% endif %}
