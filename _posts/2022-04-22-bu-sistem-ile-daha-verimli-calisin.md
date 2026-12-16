@@ -6,7 +6,7 @@ giscus_comments: true
 redirect_from: /bu-sistem-ile-daha-verimli-calisin/
 tags:
 - verimlilik
-- düzenli çalışma
+- kişisel bilgi yönetimi
 - Johnny Decimal
 description: 'Johnny.Decimal yöntemiyle kurduğum kişisel bilgi yönetim sistemi: dosyaları, notları ve projeleri numaralandırılmış bir yapıda düzenleyerek nasıl daha verimli çalıştığımı anlatıyorum.'
 categories:

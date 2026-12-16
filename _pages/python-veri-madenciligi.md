@@ -27,13 +27,13 @@ last_modified_at: 2026-07-23
     </div>
     <div class="col-sm-8 mt-3 mt-md-0">
         <h2>Python ile Veri Madenciliği Eğitim Kitabı</h2>
-        <p><strong>Author:</strong> Caner Erden</p>
-        <p><strong>Publisher:</strong> Kodlab Yayın Dağıtım</p>
+        <p><strong>Yazar:</strong> Caner Erden</p>
+        <p><strong>Yayınevi:</strong> Kodlab Yayın Dağıtım</p>
         <p><strong>İlk Yayın Yılı:</strong> 2021</p>
         <p><strong>Güncel Baskı:</strong> 2024</p>
         <p><strong>ISBN:</strong> 9786257440172</p>
         <p><strong>Sayfa:</strong> 304</p>
-        <p><strong>Dimensions:</strong> 15 x 21</p>
+        <p><strong>Boyutlar:</strong> 15 x 21 cm</p>
         
         <p>
             <a href="{{ page.book_url }}" class="btn btn-outline-primary" target="_blank" rel="noopener noreferrer">Kitabı İncele / Satın Al</a>
@@ -51,7 +51,7 @@ last_modified_at: 2026-07-23
         <p>Araştırmacıların kendi kodlarını yazması, geliştirecekleri uygulamalar açısından araştırmacılara elverişli ve esnek bir yapı sunar. Bu nedenle paket programlardan ziyade kodlar ile Veri Madenciliği uygulamaları geliştirilmesi daha uygun olacaktır.</p>
         <p>Kitapta ayrıca Makine Öğrenmesi alanındaki algoritmalardan olan regresyon analizleri, karar ağaçları, kümeleme algoritmaları ve birliktelik analizleri algoritmalarından da bahsedilmiştir. Belirtilen algoritmaların Python kodları bölümler içerisinde verilmiştir.</p>
 
-        <h5 class="mt-4">Table of Contents</h5>
+        <h5 class="mt-4">İçindekiler</h5>
         <ul>
             <li>Veri Madenciliğine Giriş</li>
             <li>Python Programlama Dili için Hızlı Bir Kurs</li>
@@ -69,8 +69,8 @@ last_modified_at: 2026-07-23
         
         <div class="card mt-5">
             <div class="card-header d-flex justify-content-between align-items-center font-weight-bold">
-                <span>Cite (BibTeX)</span>
-                <button class="btn btn-sm btn-outline-secondary" onclick="navigator.clipboard.writeText(document.getElementById('bibtex-content').innerText); this.innerText='Copied!'; setTimeout(() => this.innerText='Copy', 2000);">Copy</button>
+                <span>BibTeX kaydı</span>
+                <button class="btn btn-sm btn-outline-secondary" onclick="navigator.clipboard.writeText(document.getElementById('bibtex-content').innerText); this.innerText='Kopyalandı!'; setTimeout(() => this.innerText='Kopyala', 2000);">Kopyala</button>
             </div>
             <div class="card-body bg-light p-3">
                 <pre id="bibtex-content" class="mb-0" style="font-size: 0.85em; white-space: pre-wrap;">

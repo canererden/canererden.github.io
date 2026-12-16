@@ -12,11 +12,11 @@ last_modified_at: 2026-07-23
     <!-- Book 1 -->
     <div class="col">
         <div class="card h-100 hoverable">
-            <img src="{{ '/assets/img/python-veri-madenciligi.jpg' | relative_url }}" class="card-img-top" alt="Python ile Veri Madenciliği" style="object-fit: contain; background: var(--global-surface-color); height: 350px; padding: 10px;">
+            <img src="{{ '/assets/img/python-veri-madenciligi.jpg' | relative_url }}" class="card-img-top" alt="Data Mining with Python" style="object-fit: contain; background: var(--global-surface-color); height: 350px; padding: 10px;">
             <div class="card-body d-flex flex-column">
                 <h5 class="card-title">Data Mining with Python</h5>
                 <p class="card-text text-muted mb-4">Kodlab Yayın Dağıtım, 2021</p>
-                <a href="{{ '/python-veri-madenciligi/' | relative_url }}" class="btn btn-outline-primary mt-auto">Details</a>
+                <a href="{{ '/python-veri-madenciligi/' | relative_url }}" class="btn btn-outline-primary mt-auto">Details (in Turkish)</a>
             </div>
         </div>
     </div>
@@ -24,11 +24,11 @@ last_modified_at: 2026-07-23
     <!-- Book 2 -->
     <div class="col">
         <div class="card h-100 hoverable">
-            <img src="{{ '/assets/img/buyuk-dil-modellerinin-insasi.jpg' | relative_url }}" class="card-img-top" alt="Büyük Dil Modellerinin İnşası" style="object-fit: contain; background: var(--global-surface-color); height: 350px; padding: 10px;">
+            <img src="{{ '/assets/img/buyuk-dil-modellerinin-insasi.jpg' | relative_url }}" class="card-img-top" alt="Building Large Language Models" style="object-fit: contain; background: var(--global-surface-color); height: 350px; padding: 10px;">
             <div class="card-body d-flex flex-column">
                 <h5 class="card-title">Building Large Language Models (LLMs)</h5>
                 <p class="card-text text-muted mb-4">Seçkin Yayıncılık, 2026</p>
-                <a href="{{ '/buyuk-dil-modellerinin-insasi/' | relative_url }}" class="btn btn-outline-primary mt-auto">Details</a>
+                <a href="{{ '/buyuk-dil-modellerinin-insasi/' | relative_url }}" class="btn btn-outline-primary mt-auto">Details (in Turkish)</a>
             </div>
         </div>
     </div>
@@ -37,12 +37,12 @@ last_modified_at: 2026-07-23
     <div class="col">
         <div class="card h-100 hoverable">
             <div class="text-center bg-light" style="height: 350px; display: flex; align-items: center; justify-content: center; padding: 10px;">
-                <img src="{{ '/assets/img/python-logo.svg' | relative_url }}" alt="Veri Analizi için Python Kütüphaneleri" style="width: 150px; height: auto;">
+                <img src="{{ '/assets/img/python-logo.svg' | relative_url }}" alt="Python Libraries for Data Analysis" style="width: 150px; height: auto;">
             </div>
             <div class="card-body d-flex flex-column">
                 <h5 class="card-title">Python Libraries for Data Analysis</h5>
-                <p class="card-text text-muted mb-4">Web Yayını, 2023</p>
-                <a href="{{ '/kitaplar/veri-analizi-python/' | relative_url }}" class="btn btn-outline-primary mt-auto">Details</a>
+                <p class="card-text text-muted mb-4">Online publication, 2023</p>
+                <a href="{{ '/kitaplar/veri-analizi-python/' | relative_url }}" class="btn btn-outline-primary mt-auto">Details (in Turkish)</a>
             </div>
         </div>
     </div>

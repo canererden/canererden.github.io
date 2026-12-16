@@ -4,10 +4,10 @@ title: Makale Yazımında Kullanılacak En İyi Yapay Zeka Araçları
 date: 2023-12-16 00:00:00 +0300
 giscus_comments: true
 tags:
-- yapay zeka
+- yapay zekâ
 - akademik çalışma
-- araçlar
-- yapay zeka araçları
+- akademik yazım
+- dijital araçlar
 description: 'Makale yazım sürecinde gerçekten işe yarayan yapay zekâ araçları: yüzlerce PDF içinden bilgi çıkarmadan dil düzeltmeye kadar uçtan uca bir seçki.'
 categories:
 - Yapay Zekâ

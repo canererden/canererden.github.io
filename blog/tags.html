@@ -1,0 +1,64 @@
+---
+layout: default
+title: Blog etiketleri
+lang: tr
+permalink: /blog/tags/
+description: Blog yazılarını konu etiketlerine göre bulun; etiketleri arayın ve ilgili yazılara doğrudan ulaşın.
+---
+
+<div class="post blog-tag-index">
+  <header class="blog-hero">
+    <div class="blog-hero__copy">
+      <p class="blog-hero__eyebrow">CANER ERDEN <span aria-hidden="true">&middot;</span> BLOG</p>
+      <h1>Etiketlere göre keşfet</h1>
+      <p>İlgilendiğiniz konuyu seçin; her etiket ilgili yazıları ve yazı sayısını gösterir.</p>
+    </div>
+    <div class="blog-hero__count" aria-label="{{ site.tags | size }} etiket">
+      <span class="blog-hero__count-number">{{ site.tags | size }}</span>
+      <span>etiket</span>
+    </div>
+  </header>
+
+  <section class="blog-search" aria-labelledby="blog-tag-filter-label">
+    <label class="blog-search__label" id="blog-tag-filter-label" for="blog-tag-filter">Etiket ara</label>
+    <div class="blog-search__control">
+      <i class="fas fa-search" aria-hidden="true"></i>
+      <input
+        id="blog-tag-filter"
+        type="search"
+        placeholder="Örn. yapay zekâ, veri bilimi, optimizasyon"
+        autocomplete="off"
+        aria-describedby="blog-tag-filter-status"
+        data-count-singular="etiket"
+        data-count-plural="etiket"
+        data-no-results="Bu aramayla eşleşen etiket yok.">
+    </div>
+    <p class="blog-search__status" id="blog-tag-filter-status" role="status" aria-live="polite" aria-atomic="true">
+      {{ site.tags | size }} etiket
+    </p>
+  </section>
+
+  {% assign sorted_tags = site.tags | sort %}
+  <nav class="blog-all-tags__list" id="blog-tag-index" aria-label="Tüm blog etiketleri">
+    {% for tag in sorted_tags %}
+      {% assign tag_name = tag | first %}
+      {% assign tagged_posts = tag | last %}
+      <a
+        class="blog-all-tags__item"
+        href="{{ tag_name | slugify | prepend: '/blog/tag/' | append: '/' | relative_url }}"
+        data-tag="{{ tag_name | downcase | escape }}"
+        aria-label="{{ tag_name | escape }}: {{ tagged_posts | size }} yazı">
+        <span>{{ tag_name | escape }}</span>
+        <span class="blog-all-tags__count" aria-hidden="true">{{ tagged_posts | size }}</span>
+      </a>
+    {% endfor %}
+  </nav>
+
+  <p class="blog-search__empty" id="blog-tag-filter-empty" role="status" hidden></p>
+
+  <p class="archive-shortcuts">
+    <a href="{{ '/blog/' | relative_url }}">← Blog yazılarına dön</a>
+  </p>
+
+  <script defer src="{{ '/assets/js/blog-tag-index.js' | relative_url }}"></script>
+</div>

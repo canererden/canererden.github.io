@@ -4,12 +4,10 @@ title: 6- Diğer Yapay Zeka Araçları
 date: 2023-09-25
 giscus_comments: true
 tags:
-- yapay zeka
+- yapay zekâ
 - akademik çalışma
-- araçlar
-- yapay zeka araçları
-- literatür tarama
-- kişiselleştirilmiş öğrenme
+- dijital araçlar
+- üretkenlik
 description: Akademik iş akışının çeşitli noktalarında işe yarayan diğer yapay zekâ araçları; serinin son bölümü.
 categories:
 - Yapay Zekâ

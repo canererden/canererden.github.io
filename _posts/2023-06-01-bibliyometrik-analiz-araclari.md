@@ -4,15 +4,12 @@ title: Bibliyometrik Analiz Araçları
 date: 2023-06-01
 giscus_comments: true
 tags:
-- bibliyometrik
-- akademik
-- literatür
-- tarama
-- kaynak bulma
-- bibliometrix
-- vosviewer
-- tools
-- code
+- bibliyometrik analiz
+- akademik çalışma
+- araştırma araçları
+- Bibliometrix
+- VOSviewer
+- CiteSpace
 description: 'Bibliyometrik analizde en çok kullanılan yazılımlar: Bibliometrix/Biblioshiny, VOSviewer, CiteSpace ve benzeri araçların güçlü yanları ve kullanım alanları.'
 categories:
 - Akademik Çalışma

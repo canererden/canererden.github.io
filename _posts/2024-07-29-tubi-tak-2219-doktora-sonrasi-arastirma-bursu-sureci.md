@@ -6,6 +6,9 @@ giscus_comments: true
 permalink: /2024/07/29/tubi-tak-2219-doktora-sonrasi-arastirma-bursu-sureci
 tags:
 - akademik çalışma
+- araştırma
+- TÜBİTAK
+- doktora sonrası
 description: TÜBİTAK 2219 Yurt Dışı Doktora Sonrası Araştırma Bursu başvuru sürecini, hazırladığım belgeleri ve Georgia Tech kabul aşamasını baştan sona anlatıyorum.
 categories:
 - Akademik Çalışma

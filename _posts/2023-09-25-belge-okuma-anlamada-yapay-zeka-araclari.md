@@ -1,16 +1,14 @@
 ---
 layout: post
-title: 3- Belge Okuma ve Anlama için Kullanılabiecek Yapay Zeka Araçları
+title: 3- Belge Okuma ve Anlama için Kullanılabilecek Yapay Zekâ Araçları
 date: 2023-09-25
 giscus_comments: true
 tags:
-- yapay zeka
+- yapay zekâ
 - akademik çalışma
-- araçlar
-- yapay zeka araçları
-- literatür tarama
+- dijital araçlar
 - araştırma
-- belge okuma
+- belge analizi
 description: 'PDF ve uzun belgeleri okuyup özetleyen yapay zekâ araçları: ChatPDF, Humata, Doclime ve benzeri platformların kullanım senaryoları.'
 categories:
 - Yapay Zekâ

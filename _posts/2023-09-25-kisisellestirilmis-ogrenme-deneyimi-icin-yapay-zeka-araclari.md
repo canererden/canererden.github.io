@@ -1,15 +1,14 @@
 ---
 layout: post
-title: 5- Kişiselleştirilmiş Öğrenme Deneyimi için Kullanılabiecek Yapay Zeka Araçları
+title: 5- Kişiselleştirilmiş Öğrenme Deneyimi için Kullanılabilecek Yapay Zekâ Araçları
 date: 2023-09-25
 giscus_comments: true
 tags:
-- yapay zeka
+- yapay zekâ
 - akademik çalışma
-- araçlar
-- yapay zeka araçları
-- literatür tarama
+- dijital araçlar
 - kişiselleştirilmiş öğrenme
+- öğrenme
 description: 'Kişiselleştirilmiş öğrenme deneyimi sunan yapay zekâ araçları: uyarlanabilir çalışma planları, soru üretimi ve birebir öğretici uygulamalar.'
 categories:
 - Yapay Zekâ

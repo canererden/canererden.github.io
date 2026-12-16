@@ -1,26 +1,19 @@
 ---
-layout: post
+layout: project
 lang: tr
-title: "TÜBİTAK 1001-UDAP Projemiz Tamamlandı: QuakeMLab ile Makine Öğrenmesi Tabanlı Deprem Odak Parametreleri"
-description: Sismik fazların derin öğrenmeyle otomatik belirlenmesinden deprem konumu ve büyüklüğünün gerçek zamanlı yayımlanmasına uzanan QuakeMLab sistemini geliştirdiğimiz 124E294 numaralı TÜBİTAK 1001-UDAP projemiz tamamlandı.
-date: 2026-11-25 10:00:00 +0300
-author: Caner Erden
-categories:
-- Haberler
-tags:
-- proje
-- TÜBİTAK 1001
-- UDAP
-- QuakeMLab
-- sismoloji
-- derin öğrenme
+title: "Makine Öğrenmesi Tabanlı Deprem Odak Parametrelerinin Belirlenmesine Yönelik Bir Sistemin Geliştirilmesi (QuakeMLab)"
+description: Sismik faz belirleme, deprem konumu ve büyüklük kestirimi ile gerçek zamanlı sonuç yayımlamayı birleştiren QuakeMLab sistemi.
+project_id: quakemlab-earthquake-source-parameters
+project_status: completed
+status_label: Tamamlandı
+program: TÜBİTAK 1001-UDAP Ulusal Deprem Araştırmaları Programı Ortak Çağrısı
+project_number: 124E294
+role: Araştırmacı
 thumbnail: /assets/img/news/udap-quakemlab.webp
-permalink: /haberler/udap-quakemlab-deprem-odak-parametreleri/
+permalink: /projects/quakemlab-earthquake-source-parameters/
 ---
 
-![TÜBİTAK 1001-UDAP – QuakeMLab](/assets/img/news/udap-quakemlab.webp){: .img-fluid .rounded .mb-4}
-
-**Makine Öğrenmesi Tabanlı Deprem Odak Parametrelerinin Belirlenmesine Yönelik Bir Sistemin Geliştirilmesi** başlıklı TÜBİTAK 1001-UDAP projemiz tamamlandı. Proje kapsamında geliştirilen **QuakeMLab** sistemi, Marmara ve Güney Ege'de canlı olarak işletildi. Projede araştırmacı olarak görev aldım.
+QuakeMLab; sismik faz belirleme, deprem okumalarını ilişkilendirme, odak parametrelerini hesaplama ve sonuçları gerçek zamanlı yayımlama adımlarını bir araya getiren bir sistemdir. Projede araştırmacı olarak görev aldım.
 
 ### Proje Künyesi
 
@@ -50,5 +43,3 @@ Sekiz model ailesine ait 67 hazır ağırlık; geleneksel STA/LTA + AR-AIC yönt
 - Canlı olayların %71,8'i bağımsız kataloglarla eşleşti; Marmara'da ortanca konum farkı 4,0 km, oluştan bildirime ortanca süre **49 saniye** oldu.
 
 Sonuçlar, yöntemin yoğun istasyon kapsamında kurum düzeyinde katalog üretebildiğini; canlı sistemde doğruluğu sınırlayan ana etkenin gerçek zamanlı erişilebilen istasyon sayısı ve ağ geometrisi olduğunu gösteriyor.
-
-İlgili proje: [TÜBİTAK 1001-UDAP QuakeMLab (Proje No: 124E294)]({{ '/projects/#project-tubitak-1001-udap-quakemlab' | relative_url }}).

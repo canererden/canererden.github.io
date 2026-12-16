@@ -1,0 +1,80 @@
+---
+layout: default
+---
+{%- assign project_lang = page.lang | default: 'tr' -%}
+{%- assign project_news = site.news | where: "project_id", page.project_id | sort: "date" | reverse -%}
+{%- assign project_news_url = '/news/' -%}
+{%- assign project_list_url = '/projects/' -%}
+{%- if project_lang == 'en' -%}{%- assign project_news_url = '/en/news/' -%}{%- endif -%}
+{%- if project_lang == 'en' -%}{%- assign project_list_url = '/en/projects/' -%}{%- endif -%}
+<div class="project-page">
+  <nav class="project-breadcrumb" aria-label="{% if project_lang == 'en' %}Breadcrumb{% else %}Sayfa konumu{% endif %}">
+    <a href="{{ project_list_url | relative_url }}">{% if project_lang == 'en' %}Projects{% else %}Projeler{% endif %}</a>
+    <span aria-hidden="true">/</span>
+    <span>{{ page.project_number | default: page.program }}</span>
+  </nav>
+
+  <header class="project-hero">
+    <div class="project-hero__content">
+      <p class="project-hero__eyebrow">{{ page.program }}</p>
+      <h1>{{ page.title }}</h1>
+      <p class="project-hero__description">{{ page.description }}</p>
+      <span class="project-status project-status--{{ page.project_status }}">{{ page.status_label }}</span>
+    </div>
+    {% if page.thumbnail %}
+    <figure class="project-hero__image">
+      <img src="{{ page.thumbnail | relative_url }}" alt="{{ page.title | escape }}" loading="eager">
+    </figure>
+    {% endif %}
+  </header>
+
+  <dl class="project-facts">
+    {% if page.project_number %}
+    <div>
+      <dt>{% if project_lang == 'en' %}Project number{% else %}Proje numarası{% endif %}</dt>
+      <dd>{{ page.project_number }}</dd>
+    </div>
+    {% endif %}
+    {% if page.role %}
+    <div>
+      <dt>{% if project_lang == 'en' %}Role{% else %}Görev{% endif %}</dt>
+      <dd>{{ page.role }}</dd>
+    </div>
+    {% endif %}
+    {% if page.period %}
+    <div>
+      <dt>{% if project_lang == 'en' %}Period{% else %}Süre / dönem{% endif %}</dt>
+      <dd>{{ page.period }}</dd>
+    </div>
+    {% endif %}
+  </dl>
+
+  <article class="project-content">
+    {{ content }}
+  </article>
+
+  {% if project_news.size > 0 %}
+  <section class="project-timeline" aria-labelledby="project-news-heading">
+    <div class="project-timeline__heading">
+      <div>
+        <p class="project-hero__eyebrow">{% if project_lang == 'en' %}Updates{% else %}Gelişmeler{% endif %}</p>
+        <h2 id="project-news-heading">{% if project_lang == 'en' %}News and milestones{% else %}Haberler ve dönüm noktaları{% endif %}</h2>
+      </div>
+      <a class="link-arrow" href="{{ project_news_url | relative_url }}">{% if project_lang == 'en' %}All news{% else %}Tüm haberler{% endif %} <span aria-hidden="true">→</span></a>
+    </div>
+    <ol class="project-timeline__list">
+      {% for item in project_news %}
+      <li class="project-timeline__item">
+        <time datetime="{{ item.date | date_to_xmlschema }}">{{ item.date | date: "%d.%m.%Y" }}</time>
+        <div>
+          <span class="project-timeline__event">{% if project_lang == 'en' %}{{ item.event_label_en | default: item.event_label }}{% else %}{{ item.event_label }}{% endif %}</span>
+          <h3><a href="{{ item.url | relative_url }}">{% if project_lang == 'en' %}{{ item.title_en | default: item.title }}{% else %}{{ item.title }}{% endif %}</a></h3>
+          <p>{% if project_lang == 'en' %}{{ item.description_en | default: item.description }}{% else %}{{ item.description }}{% endif %}</p>
+          {% if project_lang == 'en' %}<a class="link-arrow" href="{{ item.url | relative_url }}">Read the news (Turkish) <span aria-hidden="true">→</span></a>{% else %}<a class="link-arrow" href="{{ item.url | relative_url }}">Haberi oku <span aria-hidden="true">→</span></a>{% endif %}
+        </div>
+      </li>
+      {% endfor %}
+    </ol>
+  </section>
+  {% endif %}
+</div>

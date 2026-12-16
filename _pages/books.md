@@ -54,7 +54,7 @@ last_modified_at: 2026-07-23
             <div class="card-body d-flex flex-column">
                 <h5 class="card-title" style="font-size: 1.1rem;">Integrated Process Planning, Scheduling, and Due-Date Assignment</h5>
                 <p class="card-text text-muted mb-4">CRC Press, 2023</p>
-                <a href="{{ '/integrated-process-planning/' | relative_url }}" class="btn btn-outline-primary mt-auto">Detaylar</a>
+                <a href="{{ '/integrated-process-planning/' | relative_url }}" class="btn btn-outline-primary mt-auto">Detaylar (İngilizce)</a>
             </div>
         </div>
     </div>
@@ -66,7 +66,7 @@ last_modified_at: 2026-07-23
             <div class="card-body d-flex flex-column">
                 <h5 class="card-title" style="font-size: 1.1rem;">Advances in Intelligent Manufacturing and Service System Informatics</h5>
                 <p class="card-text text-muted mb-4">Springer, 2024</p>
-                <a href="{{ '/advances-intelligent-manufacturing/' | relative_url }}" class="btn btn-outline-primary mt-auto">Detaylar</a>
+                <a href="{{ '/advances-intelligent-manufacturing/' | relative_url }}" class="btn btn-outline-primary mt-auto">Detaylar (İngilizce)</a>
             </div>
         </div>
     </div>

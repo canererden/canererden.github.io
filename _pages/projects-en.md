@@ -46,10 +46,10 @@ last_modified_at: 2026-12-15
 
 <div class="card mb-3 hoverable" id="project-tubitak-3501-phase-picking">
   <div class="card-body">
-    <h5 class="card-title mb-2">Development of a Transformer-Based Domain-Generalizable Phase Picking Model Tailored to the Turkish Seismic Network</h5>
+    <h5 class="card-title mb-2"><a href="{{ '/en/projects/turkey-seismic-phase-picking/' | relative_url }}">Development of a Transformer-Based Domain-Generalizable Phase Picking Model Tailored to the Turkish Seismic Network</a></h5>
     <p class="card-text mb-2"><span class="badge badge-primary">Principal Investigator</span> <span class="badge badge-success">Accepted (December 2026)</span></p>
     <p class="card-text text-muted mb-0">TÜBİTAK 3501 Career Development Program · Project No: 226E279</p>
-    <p class="card-text mt-2 mb-0"><a href="{{ '/haberler/tubitak-3501-faz-yakalama-projesi/' | relative_url }}">Read the news (Turkish) →</a></p>
+    <p class="card-text mt-2 mb-0"><a href="{{ '/en/projects/turkey-seismic-phase-picking/' | relative_url }}">View project page →</a></p>
   </div>
 </div>
 <div class="card mb-3 hoverable">
@@ -61,38 +61,38 @@ last_modified_at: 2026-12-15
 </div>
 <div class="card mb-3 hoverable" id="project-tubitak-1001-udap-water-pipeline">
   <div class="card-body">
-    <h5 class="card-title mb-2">Risk Assessment of Urban Water and Wastewater Pipelines Using an Updated Seismic Hazard Model, Real Earthquake Damage and Explainable Machine Learning: The Case of Sakarya Province</h5>
+    <h5 class="card-title mb-2"><a href="{{ '/en/projects/urban-water-wastewater-pipeline-risk/' | relative_url }}">Risk Assessment of Urban Water and Wastewater Pipelines Using an Updated Seismic Hazard Model, Real Earthquake Damage and Explainable Machine Learning: The Case of Sakarya Province</a></h5>
     <p class="card-text mb-2"><span class="badge badge-secondary">Researcher</span> <span class="badge badge-info">Funded (December 2026)</span></p>
     <p class="card-text text-muted mb-0">TÜBİTAK 1001-UDAP National Earthquake Research Program · Project No: 226M811 · 24 months</p>
     <p class="card-text small mb-0 mt-1">Team: Osman Kırtel (PI), Elif Toplu, Rüstem Keleş, Caner Erden</p>
-    <p class="card-text mt-2 mb-0"><a href="{{ '/haberler/udap-su-atiksu-boru-hatlari-deprem-riski/' | relative_url }}">Read the news (Turkish) →</a></p>
+    <p class="card-text mt-2 mb-0"><a href="{{ '/en/projects/urban-water-wastewater-pipeline-risk/' | relative_url }}">View project page →</a></p>
   </div>
 </div>
 <div class="card mb-3 hoverable" id="project-tubitak-1001-udap-quakemlab">
   <div class="card-body">
-    <h5 class="card-title mb-2">Development of a Machine Learning-Based System for Determining Earthquake Source Parameters (QuakeMLab)</h5>
+    <h5 class="card-title mb-2"><a href="{{ '/en/projects/quakemlab-earthquake-source-parameters/' | relative_url }}">Development of a Machine Learning-Based System for Determining Earthquake Source Parameters (QuakeMLab)</a></h5>
     <p class="card-text mb-2"><span class="badge badge-secondary">Researcher</span> <span class="badge badge-success">Completed</span></p>
     <p class="card-text text-muted mb-0">TÜBİTAK 1001-UDAP National Earthquake Research Program · Project No: 124E294</p>
     <p class="card-text small mb-0 mt-1">Team: Timur Tezel (PI), Murat Utkucu, Caner Erden, Muhammed Yusuf Küçükkara, Kenan Yanık</p>
-    <p class="card-text mt-2 mb-0"><a href="{{ '/haberler/udap-quakemlab-deprem-odak-parametreleri/' | relative_url }}">Read the news (Turkish) →</a></p>
+    <p class="card-text mt-2 mb-0"><a href="{{ '/en/projects/quakemlab-earthquake-source-parameters/' | relative_url }}">View project page →</a></p>
   </div>
 </div>
 <div class="card mb-3 hoverable" id="project-tubitak-3005-export-incentives">
   <div class="card-body">
-    <h5 class="card-title mb-2">Policy Recommendations for Revising Export Incentives from the Perspective of Foreign Trade Entrepreneurship</h5>
+    <h5 class="card-title mb-2"><a href="{{ '/en/projects/export-incentives/' | relative_url }}">Policy Recommendations for Revising Export Incentives from the Perspective of Foreign Trade Entrepreneurship</a></h5>
     <p class="card-text mb-2"><span class="badge badge-secondary">Researcher</span> <span class="badge badge-success">Completed</span></p>
     <p class="card-text text-muted mb-0">TÜBİTAK 3005 Innovative Solutions Research Projects in Social Sciences and Humanities · Project No: 424K054 · 03.07.2025 – 03.09.2026</p>
     <p class="card-text small mb-0 mt-1">Team: Ahmet Yağmur Ersoy (PI), Caner Erden, Metin Saygılı, Çağdaş Ateş, Semanur Yalçın</p>
-    <p class="card-text mt-2 mb-0"><a href="{{ '/haberler/tubitak-3005-ihracat-tesvikleri-projesi/' | relative_url }}">Read the news (Turkish) →</a></p>
+    <p class="card-text mt-2 mb-0"><a href="{{ '/en/projects/export-incentives/' | relative_url }}">View project page →</a></p>
   </div>
 </div>
 <div class="card mb-3 hoverable" id="project-tubitak-3005-qualitative-sample-size">
   <div class="card-body">
-    <h5 class="card-title mb-2">The Problem of Sample Size Determination in Qualitative Research: Designing a Machine Learning-Based Model</h5>
+    <h5 class="card-title mb-2"><a href="{{ '/en/projects/qualitative-sample-size/' | relative_url }}">The Problem of Sample Size Determination in Qualitative Research: Designing a Machine Learning-Based Model</a></h5>
     <p class="card-text mb-2"><span class="badge badge-secondary">Researcher</span> <span class="badge badge-success">Completed</span></p>
     <p class="card-text text-muted mb-0">TÜBİTAK 3005 Innovative Solutions Research Projects in Social Sciences and Humanities · Project No: 124K233 · 25.10.2024 – 25.07.2026</p>
     <p class="card-text small mb-0 mt-1">Team: Hasan Tutar (PI), Caner Erden, Ümit Şentürk</p>
-    <p class="card-text mt-2 mb-0"><a href="{{ '/haberler/tubitak-3005-nitel-arastirma-orneklem-projesi/' | relative_url }}">Read the news (Turkish) →</a></p>
+    <p class="card-text mt-2 mb-0"><a href="{{ '/en/projects/qualitative-sample-size/' | relative_url }}">View project page →</a></p>
   </div>
 </div>
 <div class="card mb-3 hoverable">
@@ -107,11 +107,11 @@ last_modified_at: 2026-12-15
 
 <div class="card mb-3 hoverable" id="project-adep-drought-early-warning">
   <div class="card-body">
-    <h5 class="card-title mb-2">An Explainable AI-Based Early Warning Framework for Drought Prediction in Sakarya Province Using Transformer Architecture</h5>
+    <h5 class="card-title mb-2"><a href="{{ '/en/projects/adep-drought-early-warning/' | relative_url }}">An Explainable AI-Based Early Warning Framework for Drought Prediction in Sakarya Province Using Transformer Architecture</a></h5>
     <p class="card-text mb-2"><span class="badge badge-secondary">Researcher</span> <span class="badge badge-info">Ongoing</span></p>
     <p class="card-text text-muted mb-0">Research University Support Program (ADEP 2026, 2nd Call) · 15.11.2026 – 15.05.2028 (18 months) · Budget: ₺988,000</p>
     <p class="card-text small mb-0 mt-1">Team: Beytullah Eren (PI), Caner Erden, Emin Güney, Muhammad Yaqub</p>
-    <p class="card-text mt-2 mb-0"><a href="{{ '/haberler/adep-kuraklik-erken-uyari-projesi/' | relative_url }}">Read the news (Turkish) →</a></p>
+    <p class="card-text mt-2 mb-0"><a href="{{ '/en/projects/adep-drought-early-warning/' | relative_url }}">View project page →</a></p>
   </div>
 </div>
 

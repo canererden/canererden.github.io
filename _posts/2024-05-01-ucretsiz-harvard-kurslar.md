@@ -5,6 +5,9 @@ date: 2024-05-01 00:00:00 +0300
 giscus_comments: true
 tags:
 - veri bilimi
+- akademik çalışma
+- ücretsiz kurslar
+- Harvard
 description: Harvard Üniversitesi'nin edX üzerinden ücretsiz sunduğu veri bilimi, bilgisayar bilimleri ve yapay zekâ kurslarının derli toplu bir listesi.
 categories:
 - Akademik Çalışma

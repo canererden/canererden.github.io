@@ -7,6 +7,9 @@ giscus_comments: true
 permalink: /2023/10/01/mastering-chatgpt-for-academic-purposes
 tags:
 - yapay zekâ
+- ChatGPT
+- akademik çalışma
+- akademik yazım
 description: 'A practical guide to using ChatGPT for academic work: literature review, drafting, editing and prompt patterns that actually help researchers.'
 categories:
 - Yapay Zekâ

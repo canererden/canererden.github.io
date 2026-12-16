@@ -8,6 +8,9 @@ permalink: /2020/05/12/data-analysis-on-turkey-covid19-data-using-artificial-neu
 redirect_from: /makine-ogrenmesi-ile-covid19-turkiye-verileri-analizi/
 tags:
 - veri bilimi
+- yapay zekâ
+- makine öğrenmesi
+- COVID-19
 description: 'Türkiye''nin COVID-19 verilerinin yapay sinir ağları ile analiz edilmesi: vaka sayıları, iyileşme oranları ve model performansı üzerine uygulamalı bir çalışma.'
 categories:
 - Veri Bilimi

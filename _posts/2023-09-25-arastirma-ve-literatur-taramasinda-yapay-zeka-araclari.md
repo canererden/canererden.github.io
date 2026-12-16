@@ -4,11 +4,9 @@ title: 2- Araştırma ve Literatür Taramasında Kullanılabilecek Yapay Zeka Ar
 date: 2023-09-25
 giscus_comments: true
 tags:
-- yapay zeka
+- yapay zekâ
 - akademik çalışma
-- araçlar
-- yapay zeka araçları
-- literatür tarama
+- literatür taraması
 - araştırma
 description: 'Literatür taraması ve araştırma sürecini hızlandıran yapay zekâ araçları: Elicit, Research Rabbit, Scite, Connected Papers ve benzeri platformların karşılaştırması.'
 categories:

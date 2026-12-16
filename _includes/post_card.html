@@ -4,6 +4,34 @@
 {%- endcomment -%}
 {%- assign post = include.post -%}
 {%- assign t = include.t -%}
+{%- assign card_category = post.categories | first | default: post.tags | first | default: t.blog_title -%}
+{%- assign post_excerpt = post.description | default: post.excerpt | strip_html | strip_newlines | truncate: 220 -%}
+{%- capture card_search_content -%}{{ post.title }} {{ post.description }} {{ post.tags | join: ' ' }} {{ post.categories | join: ' ' }}{%- endcapture -%}
+{%- assign cover_text = post.title | downcase -%}
+{%- assign cover_theme = 'research' -%}
+{%- assign cover_label = 'Akademik Üretim' -%}
+{%- assign cover_icon = 'fas fa-book-open' -%}
+{%- if cover_text contains 'arima' or cover_text contains 'zaman serisi' or cover_text contains 'covid' or cover_text contains 'data analysis' or cover_text contains 'data mining' or cover_text contains 'k-means' or cover_text contains 'sklearn' or cover_text contains 'veri analizi' -%}
+  {%- assign cover_theme = 'data' -%}
+  {%- assign cover_label = 'Veri ve Analitik' -%}
+  {%- assign cover_icon = 'fas fa-chart-line' -%}
+{%- elsif cover_text contains 'programlama' or cover_text contains 'ulaştırma' or cover_text contains 'transportation' or cover_text contains 'optimization' or cover_text contains 'optimizasyon' -%}
+  {%- assign cover_theme = 'operations' -%}
+  {%- assign cover_label = 'Optimizasyon' -%}
+  {%- assign cover_icon = 'fas fa-project-diagram' -%}
+{%- elsif cover_text contains 'yapay zek' or cover_text contains 'chatgpt' or cover_text contains 'artificial intelligence' or cover_text contains ' ai ' or cover_text contains 'ai-' or cover_text contains 'llm' or cover_text contains 'transformer' -%}
+  {%- assign cover_theme = 'ai' -%}
+  {%- assign cover_label = 'Yapay Zekâ' -%}
+  {%- assign cover_icon = 'fas fa-brain' -%}
+{%- elsif cover_text contains 'harvard' or cover_text contains 'kurs' or cover_text contains 'öğrenme' or cover_text contains 'lisansüstü' or cover_text contains 'course' -%}
+  {%- assign cover_theme = 'learning' -%}
+  {%- assign cover_label = 'Öğrenme' -%}
+  {%- assign cover_icon = 'fas fa-graduation-cap' -%}
+{%- elsif cover_text contains 'verimli' or cover_text contains 'sistem' or cover_text contains 'productivity' or cover_text contains 'time management' -%}
+  {%- assign cover_theme = 'workflow' -%}
+  {%- assign cover_label = 'Çalışma Sistemleri' -%}
+  {%- assign cover_icon = 'fas fa-layer-group' -%}
+{%- endif -%}
 
 {%- if post.external_source == blank -%}
   {%- assign read_time = post.content | number_of_words | divided_by: 180 | plus: 1 -%}
@@ -22,22 +50,25 @@
   {%- assign is_external = false -%}
 {%- endif -%}
 
-<article class="entry-card">
+<article class="entry-card" data-search="{{ card_search_content | strip_html | strip_newlines | escape | downcase }}">
+  <a class="entry-card__media{% unless post.thumbnail %} entry-card__media--cover entry-card__media--{{ cover_theme }}{% endunless %}" href="{{ post_url }}" aria-label="{{ post.title | escape }}"{% if is_external %} target="_blank" rel="noopener"{% endif %}>
   {% if post.thumbnail %}
-  <a class="entry-card__media" href="{{ post_url }}"{% if is_external %} target="_blank" rel="noopener"{% endif %}>
-    <img src="{{ post.thumbnail | relative_url }}" alt="" loading="lazy">
-  </a>
+    <img src="{{ post.thumbnail | relative_url }}" alt="" loading="lazy" decoding="async">
+  {% else %}
+    <span class="entry-card__art" aria-hidden="true">
+      <span class="entry-card__art-label">{{ cover_label }}</span>
+      <span class="entry-card__art-year">{{ post.date | date: '%Y' }}</span>
+      <i class="{{ cover_icon }} entry-card__art-icon" aria-hidden="true"></i>
+      <span class="entry-card__art-signature">CANER ERDEN <span aria-hidden="true">&middot;</span> BLOG</span>
+    </span>
   {% endif %}
+  </a>
   <div class="entry-card__body">
-    {% if post.categories.size > 0 %}
-    <div class="entry-card__eyebrow">{{ post.categories | first }}</div>
-    {% endif %}
+    <div class="entry-card__eyebrow">{{ card_category }}</div>
     <h3 class="entry-card__title">
-      <a href="{{ post_url }}"{% if is_external %} target="_blank" rel="noopener"{% endif %}>{{ post.title }}</a>
+      <a href="{{ post_url }}"{% if is_external %} target="_blank" rel="noopener"{% endif %}>{{ post.title | escape }}</a>
     </h3>
-    {% if post.description %}
-    <p class="entry-card__excerpt">{{ post.description | strip_html | truncate: 220 }}</p>
-    {% endif %}
+    <p class="entry-card__excerpt">{{ post_excerpt }}</p>
     <div class="entry-card__footer">
       <span>
         <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: '%d.%m.%Y' }}</time>

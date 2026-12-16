@@ -3,12 +3,11 @@ layout: post
 title: Lisansüstü çalışmalarının olmazsa olmaz uygulamaları
 date: 2023-02-18
 tags:
-- verimlilik
-- uygulama
-- tools
-- code
-- optimization
-- data-science
+- akademik çalışma
+- dijital araçlar
+- veri bilimi
+- optimizasyon
+- yazılım
 description: 'Lisansüstü çalışmalar boyunca kullandığım ve memnun kaldığım dijital araçlar: kaynak yönetimi, not tutma, yazım, veri analizi ve görselleştirme için pratik bir liste.'
 categories:
 - Akademik Çalışma

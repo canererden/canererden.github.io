@@ -28,12 +28,12 @@ last_modified_at: 2026-07-23
     <div class="col-sm-8 mt-3 mt-md-0">
         <h2>Büyük Dil Modellerinin (LLM) İnşası</h2>
         <p><em>103 Kod Bloğu ve 8 Uygulamalı Notebook ile</em></p>
-        <p><strong>Author:</strong> Assoc. Prof. Dr. Caner Erden</p>
-        <p><strong>Publisher:</strong> Seçkin Yayıncılık</p>
-        <p><strong>Publication Year:</strong> April 2026 (1st Edition)</p>
+        <p><strong>Yazar:</strong> Doç. Dr. Caner Erden</p>
+        <p><strong>Yayınevi:</strong> Seçkin Yayıncılık</p>
+        <p><strong>Yayın tarihi:</strong> Nisan 2026 (1. baskı)</p>
         <p><strong>ISBN:</strong> 9786253818548</p>
         <p><strong>Pages:</strong> 304</p>
-        <p><strong>Dimensions:</strong> 16 x 24</p>
+        <p><strong>Boyutlar:</strong> 16 x 24 cm</p>
         
         <p>
             <a href="{{ page.book_url }}" class="btn btn-outline-primary" target="_blank" rel="noopener noreferrer">Kitabı İncele / Satın Al</a>
@@ -49,8 +49,8 @@ last_modified_at: 2026-07-23
 
         <div class="card mt-5">
             <div class="card-header d-flex justify-content-between align-items-center font-weight-bold">
-                <span>Cite (BibTeX)</span>
-                <button class="btn btn-sm btn-outline-secondary" onclick="navigator.clipboard.writeText(document.getElementById('bibtex-content').innerText); this.innerText='Copied!'; setTimeout(() => this.innerText='Copy', 2000);">Copy</button>
+                <span>BibTeX kaydı</span>
+                <button class="btn btn-sm btn-outline-secondary" onclick="navigator.clipboard.writeText(document.getElementById('bibtex-content').innerText); this.innerText='Kopyalandı!'; setTimeout(() => this.innerText='Kopyala', 2000);">Kopyala</button>
             </div>
             <div class="card-body bg-light p-3">
                 <pre id="bibtex-content" class="mb-0" style="font-size: 0.85em; white-space: pre-wrap;">
