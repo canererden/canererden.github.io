@@ -22,7 +22,7 @@ Sayfa, anasayfadan en fazla on basit HTML bağlantısıyla erişilebilir olmalı
 ## Yayın kayıtlarının ayrı sayfaları
 
 Jekyll-Scholar, `_bibliography/papers.bib` içindeki her kayıt için
-`/bibliography/<citation-key>.html` adresinde ayrı bir yayın sayfası üretir.
+`/bibliography/<citation-key>/` adresinde ayrı bir yayın sayfası üretir.
 `_layouts/bibtex.html` bu sayfada başlığı, tüm yazarları, yayının künyesini,
 varsa özeti ve tam metin/yayıncı bağlantılarını görünür olarak sunar.
 `_includes/scholar_entry_metadata.html` Highwire Press, Dublin Core ve
