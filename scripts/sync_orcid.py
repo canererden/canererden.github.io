@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
-import requests
+import hashlib
 import json
-import re
 import os
+import re
+import requests
 
 ORCID_ID = "0000-0002-7311-862X"
 BIB_FILE = "_bibliography/papers.bib"
@@ -22,6 +23,18 @@ def get_existing_dois():
     
     all_dois = set(d.lower() for d in dois + urls)
     return all_dois
+
+def get_existing_keys():
+    if not os.path.exists(BIB_FILE):
+        return set()
+
+    with open(BIB_FILE, "r", encoding="utf-8") as f:
+        content = f.read()
+
+    return {
+        key.lower()
+        for key in re.findall(r"@\w+\s*\{\s*([^,\s]+)\s*,", content)
+    }
 
 def get_orcid_works():
     url = f"https://pub.orcid.org/v3.0/{ORCID_ID}/works"
@@ -66,12 +79,12 @@ def get_bibtex_from_doi(doi):
 # entry that no BibTeX parser can read. Entries without a title or an author
 # are almost always bad metadata rather than a real publication, so they are
 # rejected instead of being appended to the bibliography.
-KEY_SAFE = re.compile(r"[^A-Za-z0-9_:\-.+/]")
+KEY_SAFE = re.compile(r"[^A-Za-z0-9_.-]")
 # The citation key runs from "@type{" up to the first real "field=" pair.
 FIRST_FIELD = re.compile(r"(\w+)\s*=\s*[{\"0-9]")
 
 
-def sanitise_entry(bibtex):
+def sanitise_entry(bibtex, used_keys=None):
     """Return (cleaned_entry, problem). problem is None when the entry is usable."""
     match = re.match(r"@(\w+)\s*\{(.*)$", bibtex, re.S)
     if not match:
@@ -94,6 +107,20 @@ def sanitise_entry(bibtex):
     if len(safe_key) > 60:
         safe_key = safe_key[:60].rstrip("_")
 
+    if used_keys is not None:
+        key = safe_key
+        if key.lower() in used_keys:
+            doi_match = re.search(r"\bdoi\s*=\s*[{\"']([^}\"']+)", body, re.I)
+            suffix_source = doi_match.group(1) if doi_match else key
+            suffix = hashlib.sha256(suffix_source.lower().encode("utf-8")).hexdigest()[:8]
+            key = f"{safe_key[:51].rstrip('_')}_{suffix}"
+            counter = 2
+            while key.lower() in used_keys:
+                key = f"{safe_key[:48].rstrip('_')}_{suffix}_{counter}"
+                counter += 1
+        safe_key = key
+        used_keys.add(safe_key.lower())
+
     if not re.search(r"\btitle\s*=", body, re.I):
         return None, "no title field in the Crossref record"
     if not re.search(r"\bauthor\s*=", body, re.I):
@@ -106,6 +133,8 @@ def main():
     print(f"Fetching existing DOIs from {BIB_FILE}...")
     existing_dois = get_existing_dois()
     print(f"Found {len(existing_dois)} existing DOIs.")
+    existing_keys = get_existing_keys()
+    print(f"Found {len(existing_keys)} existing citation keys.")
 
     print(f"Fetching works from ORCID ({ORCID_ID})...")
     orcid_dois = get_orcid_works()
@@ -126,7 +155,7 @@ def main():
         if not bibtex:
             rejected.append((doi, "no BibTeX returned"))
             continue
-        cleaned, problem = sanitise_entry(bibtex.strip())
+        cleaned, problem = sanitise_entry(bibtex.strip(), existing_keys)
         if problem:
             print(f"    skipped: {problem}")
             rejected.append((doi, problem))

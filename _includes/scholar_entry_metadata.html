@@ -1,0 +1,84 @@
+{%- assign scholar_entry = page.entry -%}
+{%- assign scholar_authors = scholar_entry.author_array -%}
+{%- assign scholar_pages = scholar_entry.pages | replace: '–', '--' | replace: '—', '--' | split: '--' -%}
+{%- assign scholar_title = scholar_entry.title | replace: '&amp;', '&' -%}
+{%- assign scholar_abstract = scholar_entry.abstract | replace: '&amp;', '&' -%}
+{%- assign scholar_doi = scholar_entry.doi | default: scholar_entry.DOI -%}
+{%- assign scholar_doi = scholar_doi | remove: 'https://doi.org/' | remove: 'http://doi.org/' | remove: 'https://dx.doi.org/' | remove: 'http://dx.doi.org/' -%}
+{%- assign scholar_pdf = scholar_entry.scholar_pdf -%}
+{%- assign scholar_language = scholar_entry.language | default: scholar_entry.langid | downcase -%}
+{%- if scholar_language == 'english' -%}{%- assign scholar_language = 'en' -%}{%- elsif scholar_language == 'turkish' -%}{%- assign scholar_language = 'tr' -%}{%- endif -%}
+{%- if scholar_pdf -%}
+  {%- if scholar_pdf contains '://' -%}
+    {%- assign scholar_pdf_url = scholar_pdf -%}
+  {%- else -%}
+    {%- assign scholar_pdf_url = scholar_pdf | prepend: '/assets/pdf/' | absolute_url -%}
+  {%- endif -%}
+{%- endif -%}
+
+<meta name="citation_title" content="{{ scholar_title | strip_html | normalize_whitespace | escape }}">
+{% for author in scholar_authors %}
+<meta name="citation_author" content="{{ author.first | append: ' ' | append: author.last | strip | escape }}">
+{% endfor %}
+{% if scholar_entry.year %}<meta name="citation_publication_date" content="{{ scholar_entry.year }}">{% endif %}
+{% if scholar_language != blank %}<meta name="citation_language" content="{{ scholar_language | escape }}">{% endif %}
+{% if scholar_entry.keywords %}<meta name="citation_keywords" content="{{ scholar_entry.keywords | replace: '&amp;', '&' | strip_html | normalize_whitespace | escape }}">{% endif %}
+{% if scholar_entry.journal %}<meta name="citation_journal_title" content="{{ scholar_entry.journal | replace: '&amp;', '&' | strip_html | normalize_whitespace | escape }}">{% endif %}
+{% if scholar_entry.type == 'inproceedings' and scholar_entry.booktitle %}<meta name="citation_conference_title" content="{{ scholar_entry.booktitle | replace: '&amp;', '&' | strip_html | normalize_whitespace | escape }}">{% endif %}
+{% if scholar_entry.volume %}<meta name="citation_volume" content="{{ scholar_entry.volume | escape }}">{% endif %}
+{% if scholar_entry.number %}<meta name="citation_issue" content="{{ scholar_entry.number | escape }}">{% endif %}
+{% if scholar_entry.pages %}
+<meta name="citation_firstpage" content="{{ scholar_pages.first | strip | escape }}">
+<meta name="citation_lastpage" content="{{ scholar_pages.last | strip | escape }}">
+{% endif %}
+{% if scholar_entry.isbn %}<meta name="citation_isbn" content="{{ scholar_entry.isbn | escape }}">{% endif %}
+{% if scholar_entry.publisher %}<meta name="citation_publisher" content="{{ scholar_entry.publisher | replace: '&amp;', '&' | strip_html | normalize_whitespace | escape }}">{% endif %}
+{% if scholar_doi %}<meta name="citation_doi" content="{{ scholar_doi | escape }}">{% endif %}
+{% if scholar_pdf %}
+<meta name="citation_pdf_url" content="{{ scholar_pdf_url | escape }}">
+<meta name="citation_fulltext_world_readable" content="">
+{% endif %}
+<meta name="citation_abstract_html_url" content="{{ page.url | absolute_url }}">
+
+<meta name="DC.title" content="{{ scholar_title | strip_html | normalize_whitespace | escape }}">
+{% for author in scholar_authors %}
+<meta name="DC.creator" content="{{ author.first | append: ' ' | append: author.last | strip | escape }}">
+{% endfor %}
+{% if scholar_entry.year %}<meta name="DC.date" content="{{ scholar_entry.year }}">{% endif %}
+{% if scholar_doi %}<meta name="DC.identifier" content="doi:{{ scholar_doi | escape }}">{% endif %}
+{% if scholar_entry.abstract %}<meta name="DC.description" content="{{ scholar_abstract | strip_html | normalize_whitespace | escape }}">{% endif %}
+<meta name="DC.type" content="Text">
+
+{% assign scholar_schema_type = 'ScholarlyArticle' %}
+{% if scholar_entry.type == 'book' %}{% assign scholar_schema_type = 'Book' %}{% elsif scholar_entry.type == 'phdthesis' or scholar_entry.type == 'mastersthesis' %}{% assign scholar_schema_type = 'Thesis' %}{% elsif scholar_entry.type == 'techreport' or scholar_entry.type == 'report' %}{% assign scholar_schema_type = 'Report' %}{% endif %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": {{ scholar_schema_type | jsonify }},
+  "@id": {% if scholar_doi %}{{ scholar_doi | prepend: 'https://doi.org/' | jsonify }}{% else %}{{ page.url | absolute_url | jsonify }}{% endif %},
+  "name": {{ scholar_title | jsonify }},
+  "headline": {{ scholar_title | jsonify }},
+  "url": {{ page.url | absolute_url | jsonify }},
+  "mainEntityOfPage": {{ page.url | absolute_url | jsonify }},
+  "author": [
+    {% for author in scholar_authors %}
+    {
+      "@type": "Person",
+      "name": {{ author.first | append: ' ' | append: author.last | strip | jsonify }}
+    }{% unless forloop.last %},{% endunless %}
+    {% endfor %}
+  ]
+  {% if scholar_entry.year %},"datePublished": {{ scholar_entry.year | jsonify }}{% endif %}
+  {% if scholar_entry.journal %}
+  ,"isPartOf": {"@type": "Periodical", "name": {{ scholar_entry.journal | replace: '&amp;', '&' | jsonify }}}
+  {% elsif scholar_entry.booktitle %}
+  ,"isPartOf": {"@type": "Book", "name": {{ scholar_entry.booktitle | replace: '&amp;', '&' | jsonify }}}
+  {% endif %}
+  {% if scholar_entry.pages %},"pagination": {{ scholar_entry.pages | jsonify }}{% endif %}
+  {% if scholar_entry.publisher %},"publisher": {"@type": "Organization", "name": {{ scholar_entry.publisher | replace: '&amp;', '&' | jsonify }} }{% endif %}
+  {% if scholar_entry.abstract %},"abstract": {{ scholar_abstract | strip_html | normalize_whitespace | jsonify }}{% endif %}
+  {% if scholar_language != blank %},"inLanguage": {{ scholar_language | jsonify }}{% endif %}
+  {% if scholar_doi %},"identifier": {"@type": "PropertyValue", "propertyID": "DOI", "value": {{ scholar_doi | jsonify }} }{% endif %}
+  {% if scholar_pdf %},"encoding": {"@type": "MediaObject", "encodingFormat": "application/pdf", "contentUrl": {{ scholar_pdf_url | jsonify }} }{% endif %}
+}
+</script>

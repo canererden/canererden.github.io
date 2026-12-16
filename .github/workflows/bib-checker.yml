@@ -20,23 +20,47 @@ jobs:
           python-version: '3.x'
           
       - name: Install bibtexparser
-        run: pip install bibtexparser
+        run: pip install "bibtexparser<2"
         
-      - name: Verify Bibliography Format
+      - name: Verify bibliography format and citation keys
         run: |
-          python -c "
-          import bibtexparser, sys, glob
+          python - <<'PY'
+          import bibtexparser
+          import glob
+          from pathlib import Path
+          import sys
+
           success = True
-          for f in glob.glob('_bibliography/**/*.bib', recursive=True):
+          seen_keys = {}
+          for path in glob.glob('_bibliography/**/*.bib', recursive=True):
               try:
-                  with open(f, encoding='utf-8') as bibtex_file:
-                      bib_database = bibtexparser.load(bibtex_file)
-                      if not bib_database.entries:
-                          print(f'Warning: No entries found in {f}')
-              except Exception as e:
-                  print(f'Error parsing {f}: {e}')
+                  with open(path, encoding='utf-8') as bibtex_file:
+                      database = bibtexparser.load(bibtex_file)
+                  if not database.entries:
+                      print(f'Warning: No entries found in {path}')
+                  for entry in database.entries:
+                      key = entry.get('ID', '').casefold()
+                      if key in seen_keys:
+                          print(
+                              f'Duplicate citation key "{entry.get("ID")}" '
+                              f'in {path} (also in {seen_keys[key]})'
+                          )
+                          success = False
+                      else:
+                          seen_keys[key] = path
+                      scholar_pdf = entry.get('scholar_pdf')
+                      if scholar_pdf:
+                          pdf_path = Path('assets/pdf') / scholar_pdf
+                          if not pdf_path.is_file():
+                              print(f'Scholar PDF not found: {pdf_path} (entry {entry.get("ID")})')
+                              success = False
+                          elif pdf_path.stat().st_size > 5_000_000:
+                              print(f'Scholar PDF exceeds 5 MB: {pdf_path}')
+                              success = False
+              except Exception as error:
+                  print(f'Error parsing {path}: {error}')
                   success = False
           if not success:
               sys.exit(1)
-          print('All bibliography files parsed successfully.')
-          "
+          print('All bibliography files parsed; citation keys are unique.')
+          PY
