@@ -1,4 +1,5 @@
 ---
+layout: project
 lang: en
 title: "Policy Recommendations for Revising Export Incentives from the Perspective of Foreign Trade Entrepreneurship"
 description: A TÜBİTAK 3005 project evaluating public export incentives and developing policy recommendations informed by foreign-trade entrepreneurship.

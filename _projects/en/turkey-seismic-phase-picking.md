@@ -1,4 +1,5 @@
 ---
+layout: project
 lang: en
 title: "Development of a Transformer-Based Domain-Generalizable Phase Picking Model Tailored to the Turkish Seismic Network"
 description: A TÜBİTAK 3501 project developing a Transformer-based seismic phase picker adapted to the characteristics of the Turkish seismic network.

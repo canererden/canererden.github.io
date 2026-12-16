@@ -1,4 +1,5 @@
 ---
+layout: project
 lang: en
 title: "Development of a Machine Learning-Based System for Determining Earthquake Source Parameters (QuakeMLab)"
 description: A TÜBİTAK 1001-UDAP project integrating automated seismic phase picking, event association, earthquake location, and magnitude estimation.

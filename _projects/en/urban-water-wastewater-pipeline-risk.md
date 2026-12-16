@@ -1,4 +1,5 @@
 ---
+layout: project
 lang: en
 title: "Risk Assessment of Urban Water and Wastewater Pipelines Using an Updated Seismic Hazard Model, Real Earthquake Damage and Explainable Machine Learning: The Case of Sakarya Province"
 description: A TÜBİTAK 1001-UDAP project developing an integrated seismic-risk assessment framework for Sakarya's water and wastewater networks.
