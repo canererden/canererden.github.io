@@ -94,5 +94,5 @@ description: Blog yazılarını konu etiketlerine göre bulun; etiketleri arayı
     <a href="{{ '/blog/' | relative_url }}">← Blog yazılarına dön</a>
   </p>
 
-  <script defer src="{{ '/assets/js/blog-tag-index.js' | relative_url }}"></script>
+  <script defer src="{{ '/assets/js/blog-tag-index.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
 </div>
