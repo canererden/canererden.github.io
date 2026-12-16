@@ -1,4 +1,5 @@
 ---
+layout: project
 lang: en
 title: "An Explainable AI-Based Early Warning Framework for Drought Prediction in Sakarya Province Using Transformer Architecture"
 description: An ADEP project developing multi-horizon drought forecasts for Sakarya using Transformer models and explainable AI.

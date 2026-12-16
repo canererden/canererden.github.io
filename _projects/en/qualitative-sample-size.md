@@ -1,4 +1,5 @@
 ---
+layout: project
 lang: en
 title: "The Problem of Sample Size Determination in Qualitative Research: Designing a Machine Learning-Based Model"
 description: A TÜBİTAK 3005 project developing a machine-learning decision-support tool for sample-size estimation across qualitative research designs.
