@@ -1,16 +1,14 @@
 ---
 layout: post
-title: 4- Zaman Yönetimi ve Verimlilik için Kullanılabiecek Yapay Zeka Araçları
+title: 4- Zaman Yönetimi ve Verimlilik için Kullanılabilecek Yapay Zekâ Araçları
 date: 2023-09-25
 giscus_comments: true
 tags:
-- yapay zeka
+- yapay zekâ
 - akademik çalışma
-- araçlar
-- yapay zeka araçları
-- literatür tarama
-- araştırma
-- belge okuma
+- dijital araçlar
+- zaman yönetimi
+- verimlilik
 description: 'Zaman yönetimi ve verimlilik için yapay zekâ araçları: toplantı özetleme, görev planlama ve odaklanma uygulamaları.'
 categories:
 - Yapay Zekâ

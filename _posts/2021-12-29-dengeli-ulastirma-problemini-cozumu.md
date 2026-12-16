@@ -1,11 +1,13 @@
 ---
 layout: post
-title: Dengeli Ulaştırma Problemini Çözümü
+title: Dengeli Ulaştırma Probleminin Çözümü
 date: 2021-12-29
 giscus_comments: true
 permalink: /2021/12/29/dengeli-ulastirma-problemini-cozumu
 tags:
 - yöneylem araştırması
+- optimizasyon
+- ulaştırma problemi
 description: Dengeli ulaştırma problemlerinin yapısı ve en düşük maliyetli taşıma planının adım adım nasıl kurulacağı; kuzeybatı köşesi, en küçük maliyet ve VAM yöntemleriyle çözüm.
 categories:
 - Yöneylem Araştırması

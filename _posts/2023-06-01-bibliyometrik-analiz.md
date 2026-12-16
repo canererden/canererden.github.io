@@ -4,13 +4,10 @@ title: Bibliyometrik Analiz
 date: 2023-06-01
 giscus_comments: true
 tags:
-- bibliyometrik
-- akademik
-- literatür
-- tarama
-- kaynak bulma
-- bibliometrix
-- vosviewer
+- bibliyometrik analiz
+- akademik çalışma
+- literatür taraması
+- araştırma
 description: Bibliyometrik analiz nedir, hangi sorulara yanıt verir ve bir alanın yayın haritasını çıkarmak için hangi ölçütler kullanılır? Yönteme kapsamlı bir giriş.
 categories:
 - Akademik Çalışma

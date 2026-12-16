@@ -7,6 +7,8 @@ permalink: /2023/02/11/bilimsel-yayinlarda-latex-ve-r-kullanimi
 redirect_from: /bilimsel-yayinlarda-latex-ve-r-kullanimi/
 tags:
 - akademik çalışma
+- LaTeX
+- R
 description: Bilimsel yayınlarda LaTeX ve R kullanımı üzerine not. (Bu yazının içeriği yenilenmeyi bekliyor.)
 categories:
 - Akademik Çalışma

@@ -1,10 +1,12 @@
 
           <div class="news">
             {% if site.latest_posts != blank -%}
-            {%- assign latest_posts_size = site.posts | size -%}
+            {%- assign latest_posts_lang = page.lang | default: 'tr' -%}
+            {%- assign latest_posts = site.posts | where: 'lang', latest_posts_lang -%}
+            {%- assign latest_posts_size = latest_posts | size -%}
             <div class="table-responsive{% if site.latest_posts.scrollable and latest_posts_size > 3 %} scroll-box{% endif %}">
+            {% if latest_posts_size > 0 %}
               <table class="table table-sm table-borderless">
-              {%- assign latest_posts = site.posts -%}
               {% if site.latest_posts.limit %}
               {% assign latest_posts_limit = site.latest_posts.limit %}
               {% else %}
@@ -12,13 +14,16 @@
               {% endif %}
               {% for item in latest_posts limit: latest_posts_limit %}
                 <tr>
-                  <th scope="row">{{ item.date | date: "%b %-d, %Y" }}</th>
+                  <th scope="row">{% if latest_posts_lang == 'en' %}{{ item.date | date: "%b %-d, %Y" }}{% else %}{{ item.date | date: "%d.%m.%Y" }}{% endif %}</th>
                   <td>
                     <a class="news-title" href="{{ item.url | relative_url }}">{{ item.title }}</a>
                   </td>
                 </tr>
               {%- endfor %}
               </table>
+            {% else %}
+              <p>{% if latest_posts_lang == 'en' %}No recent English posts. Browse the full blog for more writing.{% else %}Bu dilde henüz yazı yok. Blogdaki tüm yazılara göz atın.{% endif %}</p>
+            {% endif %}
             </div>
           {%- else -%}
             <p>No posts so far...</p>

@@ -1,14 +1,14 @@
 ---
 layout: post
-title: Akademik Hayatta Kullanılabiecek Diğer Yapay Zeka Araçları
+title: Akademik Hayatta Kullanılabilecek Diğer Yapay Zekâ Araçları
 date: 2023-09-25
 giscus_comments: true
 tags:
-- yapay zeka
+- yapay zekâ
 - akademik çalışma
-- araçlar
-- yapay zeka araçları
-- tools
+- dijital araçlar
+- akademik yazım
+- literatür taraması
 description: 'Akademik hayatta işinizi kolaylaştıracak diğer yapay zekâ araçları: sunum, görselleştirme, transkripsiyon ve çeviri alanlarından bir seçki.'
 categories:
 - Yapay Zekâ

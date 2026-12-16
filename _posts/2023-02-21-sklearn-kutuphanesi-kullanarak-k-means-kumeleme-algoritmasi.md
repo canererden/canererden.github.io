@@ -7,6 +7,9 @@ permalink: /2023/02/21/sklearn-kutuphanesi-kullanarak-k-means-kumeleme-algoritma
 redirect_from: /sklearn-kutuphanesi-kullanarak-k-means-kumeleme-algoritmasi/
 tags:
 - veri bilimi
+- makine öğrenmesi
+- kümeleme
+- scikit-learn
 description: Gözetimsiz öğrenmenin temel yöntemlerinden K-Means kümeleme algoritmasının çalışma mantığı ve scikit-learn ile uçtan uca Python uygulaması.
 categories:
 - Veri Bilimi

@@ -25,11 +25,11 @@ last_modified_at: 2026-07-23
 <div class="row">
     <div class="col-sm-12 mt-3 mt-md-0">
         <h2>Veri Analizi için Python Kütüphaneleri</h2>
-        <p><strong>Author:</strong> Caner Erden</p>
-        <p><strong>Access Link:</strong> <a href="https://canererden.com/veri-analizi-python/intro.html" target="_blank" rel="noopener noreferrer">https://canererden.com/veri-analizi-python/intro.html</a></p>
+        <p><strong>Yazar:</strong> Caner Erden</p>
+        <p><strong>Erişim adresi:</strong> <a href="https://canererden.com/veri-analizi-python/intro.html" target="_blank" rel="noopener noreferrer">Kitabı çevrimiçi okuyun</a></p>
         
         <p>
-            <a href="https://canererden.com/veri-analizi-python/intro.html" class="btn btn-outline-primary" target="_blank" rel="noopener noreferrer">Read Book</a>
+            <a href="https://canererden.com/veri-analizi-python/intro.html" class="btn btn-outline-primary" target="_blank" rel="noopener noreferrer">Kitabı oku</a>
         </p>
     </div>
 </div>
@@ -42,7 +42,7 @@ last_modified_at: 2026-07-23
         <p>Kitap, her bölümün sonunda uygulama örnekleri ve egzersizler içermektedir. Bu sayede okuyucular, öğrendiklerini pratik yaparak pekiştirebilirler.</p>
         <p>Bu kitap, veri analizi yapmak isteyen öğrenciler, araştırmacılar, veri bilimcileri ve endüstriyel uygulayıcılar için ideal bir kaynak olacaktır. Okuyucular, bu kaynak sayesinde, verileri doğru şekilde manipüle edip analiz edebilecek, sonuçlarını görselleştirebilecek ve bu sonuçları yorumlayabileceklerdir.</p>
 
-        <h5 class="mt-4">Table of Contents</h5>
+        <h5 class="mt-4">İçindekiler</h5>
         <ul>
             <li>NumPy ile Çok Boyutlu Diziler</li>
             <li>Pandas ile Veri Analizi ve İşleme</li>
@@ -52,8 +52,8 @@ last_modified_at: 2026-07-23
         
         <div class="card mt-5">
             <div class="card-header d-flex justify-content-between align-items-center font-weight-bold">
-                <span>Cite (BibTeX)</span>
-                <button class="btn btn-sm btn-outline-secondary" onclick="navigator.clipboard.writeText(document.getElementById('bibtex-content').innerText); this.innerText='Copied!'; setTimeout(() => this.innerText='Copy', 2000);">Copy</button>
+                <span>BibTeX kaydı</span>
+                <button class="btn btn-sm btn-outline-secondary" onclick="navigator.clipboard.writeText(document.getElementById('bibtex-content').innerText); this.innerText='Kopyalandı!'; setTimeout(() => this.innerText='Kopyala', 2000);">Kopyala</button>
             </div>
             <div class="card-body bg-light p-3">
                 <pre id="bibtex-content" class="mb-0" style="font-size: 0.85em; white-space: pre-wrap;">

@@ -6,6 +6,8 @@ giscus_comments: true
 permalink: /2024/01/06/ucretsiz-olarak-cevrimici-alabileceginiz-harvard-universitesi-nin-kurslari
 tags:
 - akademik çalışma
+- ücretsiz kurslar
+- Harvard
 description: Harvard Üniversitesi'nin edX üzerinden ücretsiz sunduğu çevrimiçi kurslar. (Güncel sürümü için 2024-05-01 tarihli yazıya bakınız.)
 categories:
 - Akademik Çalışma

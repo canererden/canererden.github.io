@@ -17,37 +17,109 @@ pagination:
 {%- assign lang = page.lang | default: 'tr' -%}
 {%- assign t = site.data.i18n[lang] -%}
 
-<div class="post">
+<div class="post blog-index">
 
-  <div class="header-bar">
-    <h1>{{ site.blog_name | default: t.blog_title }}</h1>
-    <h2>{{ site.blog_description | default: t.blog_desc }}</h2>
-  </div>
+  <header class="blog-hero">
+    <div class="blog-hero__copy">
+      <p class="blog-hero__eyebrow">CANER ERDEN <span aria-hidden="true">&middot;</span> BLOG</p>
+      <h1>{{ site.blog_name | default: t.blog_title }}</h1>
+      <p>{{ site.blog_description | default: t.blog_desc }}</p>
+    </div>
+    <div class="blog-hero__count" aria-label="{{ site.posts | size }} {% if lang == 'en' %}posts{% else %}yazı{% endif %}">
+      <span class="blog-hero__count-number">{{ site.posts | size }}</span>
+      <span>{% if lang == 'en' %}posts{% else %}yazı{% endif %}</span>
+    </div>
+  </header>
 
   {% if site.display_tags %}
-  <nav class="topic-nav" aria-label="{{ t.topics }}">
-    {% for tag in site.display_tags %}
-      {% case tag %}
-        {% when 'yapay zeka' %}{% assign icon = 'fas fa-brain' %}
-        {% when 'veri bilimi' %}{% assign icon = 'fas fa-database' %}
-        {% when 'araçlar' %}{% assign icon = 'fas fa-tools' %}
-        {% when 'akademik çalışma' %}{% assign icon = 'fas fa-graduation-cap' %}
-        {% when 'chatgpt' %}{% assign icon = 'fas fa-robot' %}
-        {% else %}{% assign icon = 'fas fa-hashtag' %}
-      {% endcase %}
-      <a class="topic-nav__item" href="{{ tag | slugify | prepend: '/blog/tag/' | relative_url }}">
-        <i class="{{ icon }}" aria-hidden="true"></i>{{ tag | capitalize }}
+  <section class="blog-topics" aria-labelledby="blog-topics-title">
+    <div class="blog-section-heading">
+      <div>
+        <h2 id="blog-topics-title">{{ t.topics }}</h2>
+        <p>{% if lang == 'en' %}Explore posts by topic.{% else %}İlginizi çeken konuya göre yazılara göz atın.{% endif %}</p>
+      </div>
+    </div>
+    <nav class="topic-nav" aria-label="{{ t.topics }}">
+      {% for tag in site.display_tags %}
+        {% case tag %}
+          {% when 'yapay zekâ' %}{% assign icon = 'fas fa-brain' %}
+          {% when 'veri bilimi' %}{% assign icon = 'fas fa-database' %}
+          {% when 'makine öğrenmesi' %}{% assign icon = 'fas fa-robot' %}
+          {% when 'akademik çalışma' %}{% assign icon = 'fas fa-graduation-cap' %}
+          {% when 'literatür taraması' %}{% assign icon = 'fas fa-book-open' %}
+          {% when 'optimizasyon' %}{% assign icon = 'fas fa-sliders-h' %}
+          {% when 'verimlilik' %}{% assign icon = 'fas fa-bolt' %}
+          {% when 'dijital araçlar' %}{% assign icon = 'fas fa-tools' %}
+          {% when 'proje' %}{% assign icon = 'fas fa-project-diagram' %}
+          {% else %}{% assign icon = 'fas fa-hashtag' %}
+        {% endcase %}
+        {% assign topic_count = 0 %}
+        {% for available_tag in site.tags %}
+          {% assign available_tag_name = available_tag | first %}
+          {% if available_tag_name == tag %}
+            {% assign topic_posts = available_tag | last %}
+            {% assign topic_count = topic_posts | size %}
+            {% break %}
+          {% endif %}
+        {% endfor %}
+        <a class="topic-nav__item" href="{{ tag | slugify | prepend: '/blog/tag/' | append: '/' | relative_url }}" aria-label="{{ tag | capitalize }}: {{ topic_count }} {% if lang == 'en' %}posts{% else %}yazı{% endif %}">
+          <i class="{{ icon }}" aria-hidden="true"></i>
+          <span>{{ tag | capitalize }}</span>
+          <span class="topic-nav__count" aria-hidden="true">{{ topic_count }}</span>
+        </a>
+      {% endfor %}
+      <a class="topic-nav__all" href="{{ '/blog/tags/' | relative_url }}">
+        {% if lang == 'en' %}All tags{% else %}Tüm etiketler{% endif %}
+        <i class="fas fa-arrow-right" aria-hidden="true"></i>
       </a>
-    {% endfor %}
-  </nav>
+    </nav>
+  </section>
   {% endif %}
 
-  <div class="card-grid">
+  <section class="blog-search" aria-labelledby="blog-search-label">
+    <label class="blog-search__label" id="blog-search-label" for="blog-search-input">
+      {% if lang == 'en' %}Search all posts{% else %}Tüm yazılarda ara{% endif %}
+    </label>
+    <div class="blog-search__control">
+      <i class="fas fa-search" aria-hidden="true"></i>
+      <input
+        id="blog-search-input"
+        type="search"
+        placeholder="{% if lang == 'en' %}Title, topic, or keyword{% else %}Başlık, konu veya anahtar kelime{% endif %}"
+        autocomplete="off"
+        aria-describedby="blog-search-status"
+        data-result-singular="{% if lang == 'en' %}result{% else %}yazı{% endif %}"
+        data-result-plural="{% if lang == 'en' %}results{% else %}yazı{% endif %}"
+        data-total-suffix="{% if lang == 'en' %}posts available{% else %}yazı mevcut{% endif %}"
+        data-no-results="{% if lang == 'en' %}No posts match your search.{% else %}Aramanızla eşleşen yazı bulunamadı.{% endif %}">
+      <button class="blog-search__clear" id="blog-search-clear" type="button" aria-label="{% if lang == 'en' %}Clear search{% else %}Aramayı temizle{% endif %}" hidden>
+        <i class="fas fa-times" aria-hidden="true"></i>
+      </button>
+    </div>
+    <p class="blog-search__status" id="blog-search-status" role="status" aria-live="polite" aria-atomic="true">
+      {{ site.posts | size }} {% if lang == 'en' %}posts. Search titles, descriptions, and tags.{% else %}yazı. Başlık, açıklama ve etiketlerde arayın.{% endif %}
+    </p>
+  </section>
+
+  <div class="card-grid" id="blog-post-grid">
     {% for post in paginator.posts %}
       {% include post_card.html post=post t=t %}
     {% endfor %}
   </div>
 
-  {% include pagination.html %}
+  <div class="card-grid" id="blog-search-results" hidden></div>
+  <p class="blog-search__empty" id="blog-search-empty" hidden></p>
+
+  <div id="blog-pagination">
+    {% include pagination.html %}
+  </div>
+
+  <template id="blog-search-index">
+    {% for post in site.posts %}
+      {% include post_card.html post=post t=t %}
+    {% endfor %}
+  </template>
+
+  <script defer src="{{ '/assets/js/blog-search.js' | relative_url }}"></script>
 
 </div>

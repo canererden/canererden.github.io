@@ -11,6 +11,10 @@ layout: default
     <h1 class="post-title"> {{ page.title }}
     </h1>
     <p class="desc">{% if lang == 'en' %}Posts tagged with this keyword{% else %}Bu etiketle ilgili yazılar{% endif %} &middot; {{ page.posts | size }}</p>
+    <nav class="archive-shortcuts" aria-label="{% if lang == 'en' %}Blog navigation{% else %}Blog gezinme bağlantıları{% endif %}">
+      <a href="{{ '/blog/' | relative_url }}">{% if lang == 'en' %}All posts{% else %}Tüm yazılar{% endif %}</a>
+      <a href="{{ '/blog/tags/' | relative_url }}">{% if lang == 'en' %}Browse all tags{% else %}Tüm etiketler{% endif %}</a>
+    </nav>
   </header>
 
   <div class="card-grid">

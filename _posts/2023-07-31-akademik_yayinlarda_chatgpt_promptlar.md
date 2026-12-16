@@ -4,10 +4,10 @@ title: Akademik Yayınlarda ChatGPT Komutları
 date: 2023-07-31
 giscus_comments: true
 tags:
-- chatgpt
-- akademik yayın
+- yapay zekâ
+- akademik yazım
+- ChatGPT
 - prompt
-- pratik kullanım
 description: 'Akademik yayın sürecinin her aşamasında kullanabileceğiniz ChatGPT komut (prompt) örnekleri: literatür taraması, taslak yazımı, dil düzeltme ve hakem yanıtları.'
 categories:
 - Yapay Zekâ

@@ -1,0 +1,35 @@
+---
+layout: default
+---
+{%- assign news_lang = page.lang | default: 'tr' -%}
+{%- assign related_project_url = '/projects/' | append: page.project_id | append: '/' -%}
+{%- if news_lang == 'en' -%}{%- assign related_project_url = '/en/projects/' | append: page.project_id | append: '/' -%}{%- endif -%}
+<article class="news-article">
+  <nav class="project-breadcrumb" aria-label="{% if news_lang == 'en' %}Breadcrumb{% else %}Sayfa konumu{% endif %}">
+    <a href="{% if news_lang == 'en' %}{{ '/en/news/' | relative_url }}{% else %}{{ '/news/' | relative_url }}{% endif %}">{% if news_lang == 'en' %}News{% else %}Haberler{% endif %}</a>
+    <span aria-hidden="true">/</span>
+    <span>{% if news_lang == 'en' %}Announcement{% else %}Duyuru{% endif %}</span>
+  </nav>
+  <header class="news-article__header">
+    <div class="news-archive__meta">
+      <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%d.%m.%Y" }}</time>
+      {% if page.event_label %}<span class="news-archive__event">{{ page.event_label }}</span>{% endif %}
+    </div>
+    <h1>{{ page.title }}</h1>
+    <p>{{ page.description }}</p>
+  </header>
+  {% if page.thumbnail %}
+  <figure class="news-article__image">
+    <img src="{{ page.thumbnail | relative_url }}" alt="{{ page.title | escape }}" loading="eager">
+  </figure>
+  {% endif %}
+  <div class="news-article__content">
+    {{ content }}
+  </div>
+  {% if page.project_id %}
+  <aside class="news-article__project">
+    <p>{% if news_lang == 'en' %}Related project{% else %}İlgili proje{% endif %}</p>
+    <a class="link-arrow" href="{{ related_project_url | relative_url }}">{% if news_lang == 'en' %}View project page{% else %}Proje sayfasını incele{% endif %} <span aria-hidden="true">→</span></a>
+  </aside>
+  {% endif %}
+</article>

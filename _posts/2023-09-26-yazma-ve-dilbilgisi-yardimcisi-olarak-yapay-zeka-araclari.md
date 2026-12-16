@@ -4,12 +4,10 @@ title: 2- Yazma ve Dilbilgisi Yardımcısı olarak Kullanılabilecek Yapay Zeka 
 date: 2023-09-25
 giscus_comments: true
 tags:
-- yapay zeka
+- yapay zekâ
 - akademik çalışma
-- araçlar
-- yapay zeka araçları
-- yazma
-- dilbilgisi yardımcısı
+- akademik yazım
+- dil araçları
 description: 'Yazma ve dilbilgisi desteği sağlayan yapay zekâ araçları: Grammarly, DeepL Write, QuillBot ve akademik yazımda doğru kullanım biçimleri.'
 categories:
 - Yapay Zekâ

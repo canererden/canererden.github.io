@@ -4,10 +4,10 @@ title: 1- Akademik Alanda Kullanılabilecek Yapay Zeka Araçları
 date: 2023-09-25
 giscus_comments: true
 tags:
-- yapay zeka
+- yapay zekâ
 - akademik çalışma
-- araçlar
-- yapay zeka araçları
+- dijital araçlar
+- üniversite
 description: Akademisyenlerin ve öğrencilerin günlük işlerinde kullanabileceği yapay zekâ araçlarına genel bakış; serinin giriş yazısı.
 categories:
 - Yapay Zekâ
@@ -34,7 +34,7 @@ Bu araçlar, çeşitli kullanım amaçlarına hizmet etmek üzere tasarlanmış 
 5. **Kişiselleştirilmiş Öğrenme Deneyimi:**
    - Tutor AI ve RAx gibi uygulamalar, öğrencilere kişiselleştirilmiş öğrenme deneyimleri sunar. Kullanıcıların belirli konuları öğrenmelerine ve öğrenme hızlarını ayarlamalarına olanak tanır. Okumak için şu linki takip edebilirsiniz: [Kişiselleştirilmiş Öğrenme Deneyimi için Yapay Zeka Araçları](https://canererden.com/blog/2023/kisisellestirilmis-ogrenme-deneyimi-icin-yapay-zeka-araclari/)
 6. **Diğer Yapay Zeka Araçları:**
-   - Diğer araçları burada listeledim: [Akademik Hayatta Kullanılabiecek Diğer Yapay Zeka Araçları](https://canererden.com/blog/2023/diger-yapay-zeka-araclari/)
+   - Diğer araçları burada listeledim: [Akademik Hayatta Kullanılabilecek Diğer Yapay Zekâ Araçları](https://canererden.com/blog/2023/diger-yapay-zeka-araclari/)
 
 ## Popüler Chatbot Uygulamaları
 

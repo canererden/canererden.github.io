@@ -1,25 +1,19 @@
 ---
-layout: post
+layout: project
 lang: tr
-title: "ADEP Projemiz Kabul Edildi: Transformer Tabanlı Açıklanabilir Kuraklık Erken Uyarı Çerçevesi"
-description: Sakarya ili için Transformer mimarileri ve açıklanabilir yapay zekâ ile çok adımlı kuraklık tahmini yapacak projemiz, Araştırma Üniversitesi Destek Programı (ADEP 2026 2. Dönem) kapsamında desteklenmeye hak kazandı.
-date: 2026-10-20 10:00:00 +0300
-author: Caner Erden
-categories:
-- Haberler
-tags:
-- proje
-- ADEP
-- kuraklık tahmini
-- Transformer
-- açıklanabilir yapay zekâ
+title: "Sakarya İli İçin Kuraklık Tahmininde Transformer Mimarisi Kullanılarak Açıklanabilir Yapay Zekâ Tabanlı Bir Erken Uyarı Çerçevesi"
+description: Sakarya ili için Transformer mimarileri ve açıklanabilir yapay zekâ kullanarak çok adımlı kuraklık tahmini geliştirmeye yönelik araştırma projesi.
+project_id: adep-drought-early-warning
+project_status: ongoing
+status_label: Devam ediyor
+program: Araştırma Üniversitesi Destek Programı (ADEP 2026 2. Dönem)
+role: Araştırmacı
+period: 15.11.2026 – 15.05.2028
 thumbnail: /assets/img/news/adep-kuraklik.webp
-permalink: /haberler/adep-kuraklik-erken-uyari-projesi/
+permalink: /projects/adep-drought-early-warning/
 ---
 
-![ADEP 2026 – Transformer ile açıklanabilir kuraklık erken uyarı çerçevesi](/assets/img/news/adep-kuraklik.webp){: .img-fluid .rounded .mb-4}
-
-**Sakarya İli İçin Kuraklık Tahmininde Transformer Mimarisi Kullanılarak Açıklanabilir Yapay Zekâ Tabanlı Bir Erken Uyarı Çerçevesi** başlıklı projemiz, Araştırma Üniversitesi Destek Programı (ADEP 2026 2. Dönem) kapsamında desteklenmeye hak kazandı. Projede araştırmacı olarak görev alıyorum.
+Proje, Sakarya ili için Transformer tabanlı modeller ve açıklanabilir yapay zekâ yöntemleriyle çok adımlı meteorolojik kuraklık tahmini geliştirmeyi amaçlıyor. Projede araştırmacı olarak görev alıyorum.
 
 ### Proje Künyesi
 
@@ -41,5 +35,3 @@ Proje, Standartlaştırılmış Yağış İndeksi (SPI) temelinde Sakarya ili i�
 Projenin özgün katkısı, uzun süreli zaman serisi tahmininde öne çıkan Transformer tabanlı mimarilerin (Temporal Fusion Transformer, Informer, Autoformer) kuraklık tahmini bağlamında sistematik biçimde değerlendirilmesi ve yinelemeli derin öğrenme modelleri (RNN, LSTM, GRU) ile hibrit modellere (CNN-LSTM, LSTM-GRU) karşı kıyaslanmasıdır. Modeller farklı geriye bakış pencereleri (12, 18, 24 ay), çoklu tahmin ufukları ve farklı girdi kombinasyonları altında MAE, RMSE, R² ve Nash–Sutcliffe Verimliliği (NSE) ile değerlendirilecektir.
 
 SHAP analizi ve dikkat (attention) ağırlıklarının yorumlanmasıyla açıklanabilir yapay zekâ yaklaşımı benimsenecek, kuraklığı yönlendiren meteorolojik etkenler belirlenecektir. Bulgular, tarımsal planlama ve su yönetimi için bir karar destek sistemine ve erken uyarı çerçevesine dönüştürülecektir. Proje, en az iki yüksek etkili (Q1) uluslararası yayın üretmeyi hedeflemektedir.
-
-İlgili proje: [ADEP kuraklık erken uyarı projesi]({{ '/projects/#project-adep-drought-early-warning' | relative_url }}).

@@ -11,6 +11,7 @@ categories:
 tags:
 - VS Code
 - Continue
+- yapay zekâ
 - üretken yapay zekâ
 - büyük dil modelleri
 - araştırma etiği

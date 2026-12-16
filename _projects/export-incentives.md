@@ -1,25 +1,20 @@
 ---
-layout: post
+layout: project
 lang: tr
-title: "TÜBİTAK 3005 Projemiz Tamamlandı: İhracat Teşviklerinin Dış Ticaret Girişimciliği Perspektifiyle Revizyonu"
-description: İhracata yönelik kamu teşviklerini dış ticaret girişimciliği perspektifiyle ele alan ve politika önerileri geliştiren 424K054 numaralı TÜBİTAK 3005 projemiz tamamlandı.
-date: 2026-12-04 10:00:00 +0300
-author: Caner Erden
-categories:
-- Haberler
-tags:
-- proje
-- TÜBİTAK 3005
-- dış ticaret girişimciliği
-- ihracat teşvikleri
-- çok kriterli karar verme
+title: "İhracat Teşviklerinin Dış Ticaret Girişimciliği Perspektifiyle Revize Edilmesine Yönelik Politika Önerileri"
+description: İhracata yönelik kamu teşviklerini dış ticaret girişimciliği perspektifinden değerlendirerek politika önerileri geliştiren TÜBİTAK 3005 projesi.
+project_id: export-incentives
+project_status: completed
+status_label: Tamamlandı
+program: TÜBİTAK 3005 Sosyal ve Beşeri Bilimlerde Yenilikçi Çözümler Araştırma Projeleri
+project_number: 424K054
+role: Araştırmacı
+period: 03.07.2025 – 03.09.2026
 thumbnail: /assets/img/news/3005-ihracat.webp
-permalink: /haberler/tubitak-3005-ihracat-tesvikleri-projesi/
+permalink: /projects/export-incentives/
 ---
 
-![TÜBİTAK 3005 – Dış ticaret girişimciliği ve ihracat teşvikleri](/assets/img/news/3005-ihracat.webp){: .img-fluid .rounded .mb-4}
-
-**İhracat Teşviklerinin Dış Ticaret Girişimciliği Perspektifiyle Revize Edilmesine Yönelik Politika Önerileri** başlıklı TÜBİTAK 3005 projemiz tamamlandı. Projede araştırmacı olarak görev aldım.
+Bu proje, Türkiye'deki ihracat teşviklerinin dış ticaret girişimciliği açısından değerlendirilmesi ve politika önerileri geliştirilmesine odaklanıyor. Projede araştırmacı olarak görev aldım.
 
 ### Proje Künyesi
 
@@ -50,5 +45,3 @@ Nitel ve nicel araştırmanın bir arada kullanıldığı karma yöntem benimsen
 ### Katkı
 
 Proje, yürürlükteki ihracat destek araçlarının girişimcilerin görüş ve önerileri doğrultusunda; On Birinci ve On İkinci Kalkınma Planlarındaki Rekabetçi Üretim ve Verimlilik ekseniyle uyumlu, yenilikçi ve yüksek katma değerli ürün ihracatını önceleyecek biçimde güncellenebilmesi için politika yapıcılara bilimsel altyapı sunuyor.
-
-İlgili proje: [TÜBİTAK 3005 ihracat teşvikleri (Proje No: 424K054)]({{ '/projects/#project-tubitak-3005-export-incentives' | relative_url }}).

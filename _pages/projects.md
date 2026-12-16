@@ -46,10 +46,10 @@ last_modified_at: 2026-12-15
 
 <div class="card mb-3 hoverable" id="project-tubitak-3501-phase-picking">
   <div class="card-body">
-    <h5 class="card-title mb-2">Türkiye Sismik Ağına Özgü Transformer Tabanlı Alan-Genellenebilir Faz Yakalama Modelinin Geliştirilmesi</h5>
+    <h5 class="card-title mb-2"><a href="{{ '/projects/turkey-seismic-phase-picking/' | relative_url }}">Türkiye Sismik Ağına Özgü Transformer Tabanlı Alan-Genellenebilir Faz Yakalama Modelinin Geliştirilmesi</a></h5>
     <p class="card-text mb-2"><span class="badge badge-primary">Yürütücü</span> <span class="badge badge-success">Kabul edildi (Aralık 2026)</span></p>
     <p class="card-text text-muted mb-0">TÜBİTAK 3501 Kariyer Geliştirme Programı · Proje No: 226E279</p>
-    <p class="card-text mt-2 mb-0"><a href="{{ '/haberler/tubitak-3501-faz-yakalama-projesi/' | relative_url }}">Haberi oku →</a></p>
+    <p class="card-text mt-2 mb-0"><a href="{{ '/projects/turkey-seismic-phase-picking/' | relative_url }}">Proje sayfasını incele →</a></p>
   </div>
 </div>
 <div class="card mb-3 hoverable">
@@ -61,38 +61,38 @@ last_modified_at: 2026-12-15
 </div>
 <div class="card mb-3 hoverable" id="project-tubitak-1001-udap-water-pipeline">
   <div class="card-body">
-    <h5 class="card-title mb-2">Güncel Sismik Tehlike Modeli, Gerçek Deprem Hasarları ve Açıklanabilir Makine Öğrenmesi ile Kentsel Su ve Atıksu Boru Hatlarının Risk Değerlendirmesi: Sakarya İli Uygulaması</h5>
+    <h5 class="card-title mb-2"><a href="{{ '/projects/urban-water-wastewater-pipeline-risk/' | relative_url }}">Güncel Sismik Tehlike Modeli, Gerçek Deprem Hasarları ve Açıklanabilir Makine Öğrenmesi ile Kentsel Su ve Atıksu Boru Hatlarının Risk Değerlendirmesi: Sakarya İli Uygulaması</a></h5>
     <p class="card-text mb-2"><span class="badge badge-secondary">Araştırmacı</span> <span class="badge badge-info">Desteklendi (Aralık 2026)</span></p>
     <p class="card-text text-muted mb-0">TÜBİTAK 1001-UDAP Ulusal Deprem Araştırmaları Programı · Proje No: 226M811 · 24 ay</p>
     <p class="card-text small mb-0 mt-1">Ekip: Osman Kırtel (Yürütücü), Elif Toplu, Rüstem Keleş, Caner Erden</p>
-    <p class="card-text mt-2 mb-0"><a href="{{ '/haberler/udap-su-atiksu-boru-hatlari-deprem-riski/' | relative_url }}">Haberi oku →</a></p>
+    <p class="card-text mt-2 mb-0"><a href="{{ '/projects/urban-water-wastewater-pipeline-risk/' | relative_url }}">Proje sayfasını incele →</a></p>
   </div>
 </div>
 <div class="card mb-3 hoverable" id="project-tubitak-1001-udap-quakemlab">
   <div class="card-body">
-    <h5 class="card-title mb-2">Makine Öğrenmesi Tabanlı Deprem Odak Parametrelerinin Belirlenmesine Yönelik Bir Sistemin Geliştirilmesi (QuakeMLab)</h5>
+    <h5 class="card-title mb-2"><a href="{{ '/projects/quakemlab-earthquake-source-parameters/' | relative_url }}">Makine Öğrenmesi Tabanlı Deprem Odak Parametrelerinin Belirlenmesine Yönelik Bir Sistemin Geliştirilmesi (QuakeMLab)</a></h5>
     <p class="card-text mb-2"><span class="badge badge-secondary">Araştırmacı</span> <span class="badge badge-success">Tamamlandı</span></p>
     <p class="card-text text-muted mb-0">TÜBİTAK 1001-UDAP Ulusal Deprem Araştırmaları Programı · Proje No: 124E294</p>
     <p class="card-text small mb-0 mt-1">Ekip: Timur Tezel (Yürütücü), Murat Utkucu, Caner Erden, Muhammed Yusuf Küçükkara, Kenan Yanık</p>
-    <p class="card-text mt-2 mb-0"><a href="{{ '/haberler/udap-quakemlab-deprem-odak-parametreleri/' | relative_url }}">Haberi oku →</a></p>
+    <p class="card-text mt-2 mb-0"><a href="{{ '/projects/quakemlab-earthquake-source-parameters/' | relative_url }}">Proje sayfasını incele →</a></p>
   </div>
 </div>
 <div class="card mb-3 hoverable" id="project-tubitak-3005-export-incentives">
   <div class="card-body">
-    <h5 class="card-title mb-2">İhracat Teşviklerinin Dış Ticaret Girişimciliği Perspektifiyle Revize Edilmesine Yönelik Politika Önerileri</h5>
+    <h5 class="card-title mb-2"><a href="{{ '/projects/export-incentives/' | relative_url }}">İhracat Teşviklerinin Dış Ticaret Girişimciliği Perspektifiyle Revize Edilmesine Yönelik Politika Önerileri</a></h5>
     <p class="card-text mb-2"><span class="badge badge-secondary">Araştırmacı</span> <span class="badge badge-success">Tamamlandı</span></p>
     <p class="card-text text-muted mb-0">TÜBİTAK 3005 Sosyal ve Beşeri Bilimlerde Yenilikçi Çözümler Araştırma Projeleri · Proje No: 424K054 · 03.07.2025 – 03.09.2026</p>
     <p class="card-text small mb-0 mt-1">Ekip: Ahmet Yağmur Ersoy (Yürütücü), Caner Erden, Metin Saygılı, Çağdaş Ateş, Semanur Yalçın</p>
-    <p class="card-text mt-2 mb-0"><a href="{{ '/haberler/tubitak-3005-ihracat-tesvikleri-projesi/' | relative_url }}">Haberi oku →</a></p>
+    <p class="card-text mt-2 mb-0"><a href="{{ '/projects/export-incentives/' | relative_url }}">Proje sayfasını incele →</a></p>
   </div>
 </div>
 <div class="card mb-3 hoverable" id="project-tubitak-3005-qualitative-sample-size">
   <div class="card-body">
-    <h5 class="card-title mb-2">Nitel Araştırmalarda Örneklem Büyüklüğü Belirleme Sorunsalı: Makine Öğrenmesi Tabanlı Bir Model Tasarımı</h5>
+    <h5 class="card-title mb-2"><a href="{{ '/projects/qualitative-sample-size/' | relative_url }}">Nitel Araştırmalarda Örneklem Büyüklüğü Belirleme Sorunsalı: Makine Öğrenmesi Tabanlı Bir Model Tasarımı</a></h5>
     <p class="card-text mb-2"><span class="badge badge-secondary">Araştırmacı</span> <span class="badge badge-success">Tamamlandı</span></p>
     <p class="card-text text-muted mb-0">TÜBİTAK 3005 Sosyal ve Beşeri Bilimlerde Yenilikçi Çözümler Araştırma Projeleri · Proje No: 124K233 · 25.10.2024 – 25.07.2026</p>
     <p class="card-text small mb-0 mt-1">Ekip: Hasan Tutar (Yürütücü), Caner Erden, Ümit Şentürk</p>
-    <p class="card-text mt-2 mb-0"><a href="{{ '/haberler/tubitak-3005-nitel-arastirma-orneklem-projesi/' | relative_url }}">Haberi oku →</a></p>
+    <p class="card-text mt-2 mb-0"><a href="{{ '/projects/qualitative-sample-size/' | relative_url }}">Proje sayfasını incele →</a></p>
   </div>
 </div>
 <div class="card mb-3 hoverable">
@@ -107,11 +107,11 @@ last_modified_at: 2026-12-15
 
 <div class="card mb-3 hoverable" id="project-adep-drought-early-warning">
   <div class="card-body">
-    <h5 class="card-title mb-2">Sakarya İli İçin Kuraklık Tahmininde Transformer Mimarisi Kullanılarak Açıklanabilir Yapay Zekâ Tabanlı Bir Erken Uyarı Çerçevesi</h5>
+    <h5 class="card-title mb-2"><a href="{{ '/projects/adep-drought-early-warning/' | relative_url }}">Sakarya İli İçin Kuraklık Tahmininde Transformer Mimarisi Kullanılarak Açıklanabilir Yapay Zekâ Tabanlı Bir Erken Uyarı Çerçevesi</a></h5>
     <p class="card-text mb-2"><span class="badge badge-secondary">Araştırmacı</span> <span class="badge badge-info">Devam ediyor</span></p>
     <p class="card-text text-muted mb-0">Araştırma Üniversitesi Destek Programı (ADEP 2026 2. Dönem) · 15.11.2026 – 15.05.2028 (18 ay) · Bütçe: 988.000 ₺</p>
     <p class="card-text small mb-0 mt-1">Ekip: Beytullah Eren (Yürütücü), Caner Erden, Emin Güney, Muhammad Yaqub</p>
-    <p class="card-text mt-2 mb-0"><a href="{{ '/haberler/adep-kuraklik-erken-uyari-projesi/' | relative_url }}">Haberi oku →</a></p>
+    <p class="card-text mt-2 mb-0"><a href="{{ '/projects/adep-drought-early-warning/' | relative_url }}">Proje sayfasını incele →</a></p>
   </div>
 </div>
 

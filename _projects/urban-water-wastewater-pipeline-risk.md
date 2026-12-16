@@ -1,25 +1,20 @@
 ---
-layout: post
+layout: project
 lang: tr
-title: "TÜBİTAK 1001-UDAP Projemiz Desteklenmeye Hak Kazandı: Kentsel Su ve Atıksu Boru Hatlarının Deprem Riski"
-description: Sakarya ili içme suyu ve atıksu şebekelerinin deprem riskini güncel sismik tehlike modeli, gerçek deprem hasarları ve açıklanabilir makine öğrenmesiyle değerlendirecek 226M811 numaralı projemiz TÜBİTAK 1001-UDAP kapsamında desteklenecek.
-date: 2026-12-12 10:00:00 +0300
-author: Caner Erden
-categories:
-- Haberler
-tags:
-- proje
-- TÜBİTAK 1001
-- UDAP
-- deprem riski
-- açıklanabilir makine öğrenmesi
+title: "Güncel Sismik Tehlike Modeli, Gerçek Deprem Hasarları ve Açıklanabilir Makine Öğrenmesi ile Kentsel Su ve Atıksu Boru Hatlarının Risk Değerlendirmesi: Sakarya İli Uygulaması"
+description: Sakarya ili içme suyu ve atıksu şebekelerinin deprem riskini sismik tehlike, gerçek hasar kayıtları ve açıklanabilir makine öğrenmesiyle değerlendiren TÜBİTAK 1001-UDAP projesi.
+project_id: urban-water-wastewater-pipeline-risk
+project_status: funded
+status_label: Desteklenmeye hak kazandı
+program: TÜBİTAK 1001-UDAP Ulusal Deprem Araştırmaları Programı Ortak Çağrısı
+project_number: 226M811
+role: Araştırmacı
+period: 24 ay
 thumbnail: /assets/img/news/udap-boru-hatlari.webp
-permalink: /haberler/udap-su-atiksu-boru-hatlari-deprem-riski/
+permalink: /projects/urban-water-wastewater-pipeline-risk/
 ---
 
-![TÜBİTAK 1001-UDAP – Su ve atıksu boru hatlarında deprem riski](/assets/img/news/udap-boru-hatlari.webp){: .img-fluid .rounded .mb-4}
-
-**Güncel Sismik Tehlike Modeli, Gerçek Deprem Hasarları ve Açıklanabilir Makine Öğrenmesi ile Kentsel Su ve Atıksu Boru Hatlarının Risk Değerlendirmesi: Sakarya İli Uygulaması** başlıklı projemiz, 1001-UDAP Ulusal Deprem Araştırmaları Programı Ortak Çağrısı kapsamında desteklenmeye hak kazandı. Sonuçlar 12 Aralık 2026'da açıklandı. Projede araştırmacı olarak görev alıyorum.
+Bu proje, Sakarya ili içme suyu ve atıksu şebekelerinin deprem riskini sismik tehlike, gerçek hasar kayıtları ve açıklanabilir makine öğrenmesiyle değerlendiren bütünleşik bir çerçeve geliştiriyor. Projede araştırmacı olarak görev alıyorum.
 
 ### Proje Künyesi
 
@@ -50,5 +45,3 @@ Rassal orman ve XGBoost gibi topluluk öğrenmesi algoritmaları, olay, kurum ve
 5. Web-CBS karar destek sisteminin oluşturulması
 
 Geliştirilecek Web-CBS platformunda sismik tehlike, zemin özellikleri, boru envanteri, kırılganlık sonuçları ve makine öğrenmesi tabanlı risk tahminleri görselleştirilebilecek ve sorgulanabilecektir.
-
-İlgili proje: [TÜBİTAK 1001-UDAP su ve atıksu boru hatları (Proje No: 226M811)]({{ '/projects/#project-tubitak-1001-udap-water-pipeline' | relative_url }}).
