@@ -19,10 +19,30 @@ ilk sayfada başlık ve yazar adı açıkça yer almalı, sonda kaynakça bulunm
 Sayfa, anasayfadan en fazla on basit HTML bağlantısıyla erişilebilir olmalı ve
 `robots.txt` engellememelidir. İkisi de bu sitede sağlanıyor.
 
-## Bu depoda hazır olan altyapı
+## Yayın kayıtlarının ayrı sayfaları
 
-`_includes/metadata.html`, `citation_title` tanımlı her sayfa için Highwire Press,
-Dublin Core ve schema.org etiketlerini üretir. Tanınan front matter alanları:
+Jekyll-Scholar, `_bibliography/papers.bib` içindeki her kayıt için
+`/bibliography/<citation-key>.html` adresinde ayrı bir yayın sayfası üretir.
+`_layouts/bibtex.html` bu sayfada başlığı, tüm yazarları, yayının künyesini,
+varsa özeti ve tam metin/yayıncı bağlantılarını görünür olarak sunar.
+`_includes/scholar_entry_metadata.html` Highwire Press, Dublin Core ve
+schema.org metadata'sını aynı kayıttan üretir.
+
+Bir kayıt yalnızca başlık, yıl ve en az bir yazarı varsa; ayrıca özeti veya
+Scholar için onaylanmış PDF'si mevcutsa indekslenebilir. Scholar PDF'si
+`scholar_pdf` alanıyla belirtilmeli, yerel dosya `assets/pdf/` altında
+bulunmalı ve 5 MB'ı aşmamalıdır. Yayındaki eski `pdf` alanı kullanıcıya
+indirme bağlantısı verir; tek başına Scholar PDF'si olarak beyan edilmez.
+Bu alanlardan biri eksikse sayfa `noindex, follow` alır. Eksik yayın bilgisini
+veya özeti tahmin ederek tamamlamayın; yayıncı/yazar kaynağından doğrulayın.
+Kayıt anahtarları benzersiz ve URL için güvenli olmalıdır;
+`scripts/sync_orcid.py` yeni ORCID kayıtlarında çakışmaları önler,
+`bib-checker.yml` ise yinelenen anahtarları CI'da reddeder.
+
+## Diğer sayfalar için hazır metadata altyapısı
+
+`_includes/metadata.html`, `citation_title` tanımlı sayfalar için de Highwire
+Press, Dublin Core ve schema.org etiketleri üretir. Tanınan front matter alanları:
 
 ```yaml
 citation_title:        "Başlık"

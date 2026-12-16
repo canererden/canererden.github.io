@@ -1,12 +1,18 @@
 <!DOCTYPE html>
-{%- assign page_lang = page.lang -%}
+{%- assign page_lang = page.lang | default: page.entry.language | default: page.entry.langid -%}
 {%- unless page_lang -%}
-  {%- if page.url contains '/en/' -%}
+  {%- if page.entry -%}
+    {%- assign page_lang = 'en' -%}
+  {%- elsif page.url contains '/en/' -%}
     {%- assign page_lang = 'en' -%}
   {%- else -%}
     {%- assign page_lang = 'tr' -%}
   {%- endif -%}
 {%- endunless -%}
+{%- assign normalized_page_lang = page_lang | downcase -%}
+{%- if normalized_page_lang == 'english' or normalized_page_lang == 'en' -%}{%- assign page_lang = 'en' -%}
+{%- elsif normalized_page_lang == 'turkish' or normalized_page_lang == 'tr' -%}{%- assign page_lang = 'tr' -%}
+{%- endif -%}
 <html lang="{{ page_lang }}">
 
   <!-- Head -->

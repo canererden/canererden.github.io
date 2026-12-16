@@ -25,6 +25,10 @@
     {%- endif -%}
     {% if page.url == '/blog/index.html' %}
         {{ site.blog_nav_title }} | {{ title }}
+    {%- elsif page.entry.title -%}
+        {{ page.entry.title }} | {{ title }}
+    {%- elsif page.citation_title -%}
+        {{ page.citation_title }} | {{ title }}
     {%- elsif page.title != "blank" and page.url != "/" -%}
         {%- if page.title == nil or page.title == "" -%}
             {{ page.date | date: "%Y" }} | {{ title }}
@@ -35,14 +39,22 @@
         {{ title }}
     {%- endif -%}
     </title>
-    <meta name="author" content="{{ site.first_name }} {{ site.middle_name }} {{ site.last_name }}" />
-    <meta name="description" content="{%- if page.description -%}{{ page.description }}{%- else -%}{{ site.description }}{%- endif -%}" />
+    {% assign meta_description = page.description | default: page.entry.abstract | default: page.citation_abstract | default: page.book_abstract | default: page.excerpt | default: site.description | replace: '&amp;', '&' %}
+    <meta name="author" content="{% if page.entry.author_array %}{% for author in page.entry.author_array %}{% unless forloop.first %}; {% endunless %}{{ author.first }} {{ author.last }}{% endfor %}{% else %}{{ site.first_name }} {{ site.last_name }}{% endif %}" />
+    <meta name="description" content="{{ meta_description | strip_html | normalize_whitespace | truncate: 250 | escape }}" />
 {%- if page.keywords or site.keywords %}
-    <meta name="keywords" content="{%- if page.keywords -%}{{ page.keywords }}{%- else -%}{{ site.keywords }}{%- endif -%}" />
+    <meta name="keywords" content="{%- if page.keywords -%}{{ page.keywords | escape }}{%- else -%}{{ site.keywords | escape }}{%- endif -%}" />
 {%- endif %}
 
-{% if page.url contains '/blog/tag/' or page.url contains '/blog/category/' or page.url contains '/blog/page/' or page.url contains '/blog/20' %}
+{% if page.url contains '/blog/tag/' or page.url contains '/blog/category/' or page.url contains '/blog/page/' %}
     <meta name="robots" content="noindex, follow" />
+{% endif %}
+{% if page.entry %}
+  {% assign scholar_author_count = page.entry.author_array | size %}
+  {% assign scholar_entry_pdf = page.entry.scholar_pdf %}
+  {% if page.entry.title == blank or page.entry.year == blank or scholar_author_count == 0 or page.entry.abstract == blank and scholar_entry_pdf == blank %}
+    <meta name="robots" content="noindex, follow" />
+  {% endif %}
 {% endif %}
 
 {%- if site.serve_og_meta %}
@@ -50,39 +62,51 @@
     <!-- OpenGraph -->
     <meta property="og:site_name" content="{{ title }}" />
     {% if page.citation_title %}
+      {% if page.citation_type == 'Article' or page.citation_type == 'Report' or page.citation_type == 'Thesis' %}
+    <meta property="og:type" content="article" />
+      {% else %}
     <meta property="og:type" content="book" />
+      {% endif %}
     {% if page.citation_isbn %}<meta property="book:isbn" content="{{ page.citation_isbn }}" />{% endif %}
+    {% elsif page.entry %}
+    <meta property="og:type" content="article" />
+    {% if page.entry.year %}<meta property="article:published_time" content="{{ page.entry.year }}" />{% endif %}
+    {% for author in page.entry.author_array %}<meta property="article:author" content="{{ author.first }} {{ author.last }}" />{% endfor %}
     {% elsif page.layout == 'post' and page.date %}
     <meta property="og:type" content="article" />
     <meta property="article:published_time" content="{{ page.date | date_to_xmlschema }}" />
     {% if page.last_modified_at %}<meta property="article:modified_time" content="{{ page.last_modified_at | date_to_xmlschema }}" />{% endif %}
-    <meta property="article:author" content="{{ site.first_name }} {{ site.last_name }}" />
+    {% if page.entry.author_array %}{% for author in page.entry.author_array %}<meta property="article:author" content="{{ author.first }} {{ author.last }}" />{% endfor %}{% else %}
+    <meta property="article:author" content="{{ site.first_name }} {{ site.last_name }}" />{% endif %}
     {% for tag in page.tags %}<meta property="article:tag" content="{{ tag }}" />
     {% endfor %}
     {% else %}
     <meta property="og:type" content="website" />
     {% endif %}
-    <meta property="og:title" content="{%- if page.title -%}{{ title }} | {{ page.title }}{%- else -%}{{ title }}{%- endif -%}" />
+    <meta property="og:title" content="{%- if page.entry.title -%}{{ page.entry.title | replace: '&amp;', '&' | escape }} | {{ title }}{%- elsif page.citation_title -%}{{ page.citation_title | replace: '&amp;', '&' | escape }} | {{ title }}{%- elsif page.title -%}{{ page.title | escape }} | {{ title }}{%- else -%}{{ title }}{%- endif -%}" />
     <meta property="og:url" content="{{ page.url | prepend: site.baseurl | prepend: site.url | remove_first: 'index.html' }}" />
-    <meta property="og:description" content="{%- if page.description -%}{{ page.description }}{%- else -%}{{ site.description }}{%- endif -%}" />
+    <meta property="og:description" content="{{ meta_description | strip_html | normalize_whitespace | truncate: 250 | escape }}" />
     {% if page.og_image or site.og_image -%}
     <meta property="og:image" content="{%- if page.og_image -%}{{ page.og_image | absolute_url }}{%- else -%}{{ site.og_image | absolute_url }}{%- endif -%}" />
     <meta property="og:image:alt" content="{{ site.first_name }} {{ site.last_name }}" />
     {%- endif %}
-    {%- assign metadata_lang = page.lang -%}
+    {%- assign metadata_lang = page.lang | default: page.entry.language | default: page.entry.langid -%}
     {%- unless metadata_lang -%}
       {%- if page.url contains '/en/' -%}
+        {%- assign metadata_lang = 'en' -%}
+      {%- elsif page.entry -%}
         {%- assign metadata_lang = 'en' -%}
       {%- else -%}
         {%- assign metadata_lang = 'tr' -%}
       {%- endif -%}
     {%- endunless -%}
-    <meta property="og:locale" content="{% if metadata_lang == 'tr' %}tr_TR{% else %}en_US{% endif %}" />
+    {%- assign metadata_lang = metadata_lang | downcase -%}
+    <meta property="og:locale" content="{% if metadata_lang == 'tr' or metadata_lang == 'turkish' %}tr_TR{% else %}en_US{% endif %}" />
 
     <!-- Twitter card -->
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="{%- if page.title -%}{{ page.title }}{%- else -%}{{ title }}{%- endif -%}" />
-    <meta name="twitter:description" content="{%- if page.description -%}{{ page.description }}{%- else -%}{{ site.description }}{%- endif -%}" />
+    <meta name="twitter:title" content="{%- if page.entry.title -%}{{ page.entry.title | replace: '&amp;', '&' | escape }}{%- elsif page.citation_title -%}{{ page.citation_title | replace: '&amp;', '&' | escape }}{%- elsif page.title -%}{{ page.title | escape }}{%- else -%}{{ title }}{%- endif -%}" />
+    <meta name="twitter:description" content="{{ meta_description | strip_html | normalize_whitespace | truncate: 250 | escape }}" />
     {% if page.og_image or site.og_image -%}
     <meta name="twitter:image" content="{%- if page.og_image -%}{{ page.og_image | absolute_url }}{%- else -%}{{ site.og_image | absolute_url }}{%- endif -%}" />
     {%- endif %}
@@ -209,26 +233,17 @@
         {%- capture link -%}https://discord.com/users/{{ site.discord_id }}{%- endcapture -%}
         {%- assign sameaslinks = sameaslinks | push: link -%}
     {%- endif -%}
-    {%- if sameaslinks != blank -%}
-        {%- assign sameaslinks = sameaslinks | split: "" -%}
-    {%- endif -%}
-
     <script type="application/ld+json">
       {
-        "author":
-        {
-          "@type": "Person",
-          "name": "{{ site.first_name }} {{ site.middle_name }} {{ site.last_name }}"
-        },
-        "url": "{{ page.url | prepend: site.baseurl | prepend: site.url }}",
+        "@context": "https://schema.org",
         "@type": "WebSite",
-        "description": {{ page.description | default: site.description | jsonify }},
-        "headline": {{ page.title | default: site.title | jsonify }},
-        {% if sameaslinks != blank -%}
-        "sameAs": {{ sameaslinks }},
-        {%- endif %}
-        "name": "{{ site.first_name }} {{ site.middle_name }} {{ site.last_name }}",
-        "@context": "https://schema.org"
+        "@id": {{ site.url | append: '/#website' | jsonify }},
+        "url": {{ site.url | append: '/' | jsonify }},
+        "name": {{ title | jsonify }},
+        "description": {{ site.description | jsonify }},
+        "publisher": {
+          "@id": {{ site.url | append: '/#person' | jsonify }}
+        }
       }
     </script>
 {%- endif %}
@@ -239,29 +254,34 @@
       {
         "@context": "https://schema.org",
         "@type": "Person",
+        "@id": {{ site.url | append: '/#person' | jsonify }},
         "name": "Caner Erden",
         "honorificPrefix": "Doç. Dr.",
         "jobTitle": "Associate Professor",
         "worksFor": {
-          "@type": "Organization",
+          "@type": "CollegeOrUniversity",
           "name": "Sakarya University of Applied Sciences"
         },
         "url": "{{ site.url }}",
         "image": "{{ site.og_image | absolute_url }}",
         {% if sameaslinks != blank -%}
-        "sameAs": {{ sameaslinks }}
+        "sameAs": {{ sameaslinks | jsonify }}
         {%- endif %}
       }
     </script>
+    {% endif %}
+    {% if page.entry %}
+    {% include scholar_entry_metadata.html %}
     {% endif %}
     <!-- ------------------------------------------------------------------
          Scholarly metadata (Google Scholar Highwire Press tags, Dublin Core
          and schema.org). Emitted for any page that sets `citation_title`.
 
          Google Scholar indexes scholarly articles, technical reports, theses
-         and preprints - not book landing pages - and it needs a full-text PDF
-         it can fetch. Set `citation_pdf_url` to a searchable PDF under 5 MB on
-         this domain for a page you want Scholar to pick up.
+         and preprints - not book landing pages. Each record page is kept
+         indexable only when it has a year, an author, and an abstract or PDF.
+         Set `citation_pdf_url` to a searchable PDF under 5 MB on this domain
+         for a page you want Scholar to pick up.
 
          Recognised front matter:
            citation_title, citation_authors (list) or citation_author (string)
