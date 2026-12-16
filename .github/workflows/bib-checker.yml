@@ -28,10 +28,12 @@ jobs:
           import bibtexparser
           import glob
           from pathlib import Path
+          import re
           import sys
 
           success = True
           seen_keys = {}
+          seen_dois = {}
           for path in glob.glob('_bibliography/**/*.bib', recursive=True):
               try:
                   with open(path, encoding='utf-8') as bibtex_file:
@@ -48,6 +50,17 @@ jobs:
                           success = False
                       else:
                           seen_keys[key] = path
+                      doi = (entry.get('doi') or entry.get('DOI') or '').strip()
+                      doi = re.sub(r'^https?://(?:dx\.)?doi\.org/', '', doi, flags=re.IGNORECASE).rstrip('.').casefold()
+                      if doi:
+                          if doi in seen_dois:
+                              print(
+                                  f'Duplicate DOI "{doi}" in {path} '
+                                  f'(also in {seen_dois[doi]})'
+                              )
+                              success = False
+                          else:
+                              seen_dois[doi] = path
                       scholar_pdf = entry.get('scholar_pdf')
                       if scholar_pdf:
                           pdf_path = Path('assets/pdf') / scholar_pdf

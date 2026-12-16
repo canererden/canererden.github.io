@@ -30,9 +30,16 @@ layout: default
     <p class="post-description">{{ scholar_entry.booktitle }}</p>
     {% endif %}
     <h1 class="post-title citation_title">{{ scholar_entry.title }}</h1>
+    {% if scholar_entry.author_array %}
     <p class="citation_author">
       {% for author in scholar_entry.author_array %}{{ author.first }} {{ author.last }}{% unless forloop.last %}; {% endunless %}{% endfor %}
     </p>
+    {% elsif scholar_entry.editor_array %}
+    <p class="citation_author">
+      {% if is_english %}Editors: {% else %}Editörler: {% endif %}
+      {% for editor in scholar_entry.editor_array %}{{ editor.first }} {{ editor.last }}{% unless forloop.last %}; {% endunless %}{% endfor %}
+    </p>
+    {% endif %}
     <p class="citation_publication_date text-muted">
       {{ scholar_entry.year }}
       {% if scholar_entry.volume %} · {{ scholar_entry.volume }}{% endif %}
