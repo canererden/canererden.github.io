@@ -35,6 +35,8 @@ bulunmalı ve 5 MB'ı aşmamalıdır. Yayındaki eski `pdf` alanı kullanıcıya
 indirme bağlantısı verir; tek başına Scholar PDF'si olarak beyan edilmez.
 Bu alanlardan biri eksikse sayfa `noindex, follow` alır. Eksik yayın bilgisini
 veya özeti tahmin ederek tamamlamayın; yayıncı/yazar kaynağından doğrulayın.
+`noindex` alan yayın detayları sitemap'e eklenmez; tam metadata ve özet veya
+Scholar PDF'si olan kayıtlar sitemap'te yer alır.
 Kayıt anahtarları benzersiz ve URL için güvenli olmalıdır;
 `scripts/sync_orcid.py` yeni ORCID kayıtlarında çakışmaları önler;
 `bib-checker.yml` yinelenen anahtarları ve DOI kayıtlarını CI'da reddeder.
