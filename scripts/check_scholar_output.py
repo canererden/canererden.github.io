@@ -1,6 +1,7 @@
 from html.parser import HTMLParser
 from pathlib import Path
 import sys
+from urllib.parse import unquote, urlsplit
 import xml.etree.ElementTree as ET
 
 
@@ -62,6 +63,23 @@ sitemap_urls = {
     for node in sitemap_root.findall(f"{SITEMAP_NS}url/{SITEMAP_NS}loc")
     if node.text and node.text.strip()
 }
+
+for sitemap_url in sitemap_urls:
+    site_path = unquote(urlsplit(sitemap_url).path).lstrip("/")
+    html_path = SITE_DIR / site_path
+    if site_path.endswith("/"):
+        html_path = html_path / "index.html"
+    if not html_path.is_file() or html_path.suffix.lower() not in {".htm", ".html"}:
+        continue
+
+    parser = PublicationPageParser()
+    try:
+        parser.feed(html_path.read_text(encoding="utf-8"))
+    except (OSError, UnicodeError) as error:
+        fail(f"cannot read sitemap page {html_path}: {error}")
+    robots = ",".join(parser.meta.get("robots", [])).lower()
+    if "noindex" in robots:
+        fail(f"noindex page must not appear in sitemap: {sitemap_url}")
 
 eligible_count = 0
 for page_file in page_files:

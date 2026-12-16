@@ -4,6 +4,11 @@ module Jekyll
 
     def generate(site)
       site.pages.each do |page|
+        if excluded_route?(page)
+          page.data["sitemap"] = false
+          next
+        end
+
         next unless page.url.start_with?("/bibliography/")
 
         entry = page.data["entry"]
@@ -14,6 +19,12 @@ module Jekyll
     end
 
     private
+
+    def excluded_route?(page)
+      page.data["redirect_to"] ||
+        page.data["layout"] == "redirect" ||
+        page.url.start_with?("/blog/tag/", "/blog/category/", "/blog/page/")
+    end
 
     def indexable?(entry)
       authors = entry["author_array"]
