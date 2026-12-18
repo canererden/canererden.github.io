@@ -12,54 +12,44 @@ nav_order: 1
 {% include section_nav.html current='publications' %}
 
 <div class="publications">
-
-{%- for y in page.years %}
-  {% capture bib_output %}{% bibliography -f papers -q @*[year={{y}}]* %}{% endcapture %}
-  {% assign bib_output_stripped = bib_output | strip %}
-  {% if bib_output_stripped != "" %}
-    <h2 class="year">{{y}}</h2>
-    {{ bib_output }}
-  {% endif %}
-{% endfor %}
-
+  <div class="publication-toolbar" aria-label="Publication filters">
+    <label class="publication-search">
+      <span>Search by title</span>
+      <input id="publication-search" type="search" placeholder="Article title..." autocomplete="off">
+    </label>
+    <label>
+      <span>Year</span>
+      <select id="publication-year"><option value="">All years</option></select>
+    </label>
+    <label>
+      <span>Publication type</span>
+      <select id="publication-type">
+        <option value="">All types</option>
+        <option value="article">Journal article</option>
+        <option value="inproceedings">Conference paper</option>
+        <option value="misc">Preprint / Other</option>
+        <option value="book">Book</option>
+        <option value="incollection">Book chapter</option>
+      </select>
+    </label>
+    <label>
+      <span>Research area</span>
+      <select id="publication-area"><option value="">All areas</option></select>
+    </label>
+  </div>
+  <p id="publication-results" class="publication-results" role="status" aria-live="polite"></p>
+  <section id="featured-publications" class="featured-publications" aria-labelledby="featured-heading">
+    <h2 id="featured-heading" class="publication-section-heading">Featured publications</h2>
+  </section>
+  <div class="publication-list">
+    {%- for y in page.years %}
+      {% capture bib_output %}{% bibliography -f papers -q @*[year={{y}}]* %}{% endcapture %}
+      {% assign bib_output_stripped = bib_output | strip %}
+      {% if bib_output_stripped != "" %}
+        <h2 class="year">{{y}}</h2>
+        {{ bib_output }}
+      {% endif %}
+    {% endfor %}
+  </div>
 </div>
-
-<button id="showMorePubs" class="btn-show-more">Show All Publications <i class="fas fa-chevron-down"></i></button>
-
-<script>
-document.addEventListener("DOMContentLoaded", function() {
-  const limit = 5; // Hide after 5
-  const pubs = document.querySelectorAll('ol.bibliography li');
-  const years = document.querySelectorAll('h2.year');
-  const showMoreBtn = document.getElementById('showMorePubs');
-  
-  if (pubs.length <= limit) {
-    showMoreBtn.style.display = 'none';
-    return;
-  }
-  
-  // Hide publications beyond the limit
-  pubs.forEach((pub, index) => {
-    if (index >= limit) {
-      pub.classList.add('pub-hidden');
-    }
-  });
-  
-  // Hide year headers if all their publications are hidden
-  years.forEach(year => {
-    let nextEl = year.nextElementSibling;
-    if (nextEl && nextEl.tagName === 'OL' && nextEl.classList.contains('bibliography')) {
-      let allHidden = Array.from(nextEl.children).every(li => li.classList.contains('pub-hidden'));
-      if (allHidden) {
-        year.classList.add('pub-hidden');
-      }
-    }
-  });
-  
-  showMoreBtn.addEventListener('click', function() {
-    pubs.forEach(pub => pub.classList.remove('pub-hidden'));
-    years.forEach(year => year.classList.remove('pub-hidden'));
-    showMoreBtn.style.display = 'none';
-  });
-});
-</script>
+<script src="{{ '/assets/js/publications.js' | relative_url }}" defer></script>

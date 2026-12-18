@@ -3,7 +3,13 @@
 {%- assign is_en = false -%}
 {%- if page.lang == 'en' or page.url contains '/en/' -%}{%- assign is_en = true -%}{%- endif -%}
 <!-- _layouts/bib.html -->
-<div class="row">
+<div class="row publication-card"
+  data-year="{{ entry.year }}"
+  data-type="{{ entry.type }}"
+  data-selected="{% if entry.selected == 'true' or entry.selected == true %}true{% else %}false{% endif %}"
+  data-title="{{ entry.title | strip_html | normalize_whitespace | escape }}"
+  data-keywords="{{ entry.keywords | default: '' | escape }}"
+  data-area="{% if entry.research_area %}{{ entry.research_area | escape }}{% else %}{% endif %}">
   <div class="col-sm-2 {% if entry.preview %}preview{% else %}abbr{% endif %}">
     {%- if entry.preview -%}
     {% if entry.preview contains '://' -%}
@@ -146,6 +152,9 @@
     <!-- Links -->
     
     <div class="links mt-3 mb-2">
+      {%- if entry.selected == "true" or entry.selected == true %}
+      <span class="pub-btn pub-btn--featured"><i class="fas fa-star"></i> {% if is_en %}Featured{% else %}Öne çıkan{% endif %}</span>
+      {%- endif %}
       {%- if entry.award %}
       <span class="pub-btn pub-btn--award"><i class="fas fa-trophy"></i> {{ entry.award }}</span> <br>
       {%- endif %}
@@ -170,6 +179,12 @@
       <a href="{{ entry.pdf }}" class="pub-btn pub-btn-danger" target="_blank"><i class="fas fa-file-pdf"></i> PDF</a>
       {%- else -%}
       <a href="{{ entry.pdf | prepend: '/assets/pdf/' | relative_url }}" class="pub-btn pub-btn-danger" target="_blank"><i class="fas fa-file-pdf"></i> PDF</a>
+      {%- endif %}
+      {%- elsif entry.scholar_pdf %}
+      {% if entry.scholar_pdf contains '://' -%}
+      <a href="{{ entry.scholar_pdf }}" class="pub-btn pub-btn-danger" target="_blank"><i class="fas fa-file-pdf"></i> {% if is_en %}Open PDF{% else %}Açık PDF{% endif %}</a>
+      {%- else -%}
+      <a href="{{ entry.scholar_pdf | prepend: '/assets/pdf/' | relative_url }}" class="pub-btn pub-btn-danger" target="_blank"><i class="fas fa-file-pdf"></i> {% if is_en %}Open PDF{% else %}Açık PDF{% endif %}</a>
       {%- endif %}
       {%- endif %}
       {%- if entry.supp %}
@@ -226,11 +241,22 @@
 
     <!-- Hidden bibtex block -->
     <div class="bibtex hidden bib-panel">
-      <h6 class="bib-panel__title"><i class="fas fa-quote-left"></i> APA Citation</h6>
-      <div class="apa-citation mb-4">
+      <div class="citation-format-header">
+        <h6 class="bib-panel__title"><i class="fas fa-quote-left"></i> APA Citation</h6>
+        <button type="button" class="copy-citation" data-citation-format="apa" aria-label="{% if is_en %}Copy APA citation{% else %}APA atıfını kopyala{% endif %}"><i class="far fa-copy"></i> {% if is_en %}Copy{% else %}Kopyala{% endif %}</button>
+      </div>
+      <div class="apa-citation mb-4 citation-copy-source">
         {{ reference | replace: 'https://doi.org/https://doi.org/', 'https://doi.org/' | replace: 'https://doi.org/http://doi.org/', 'https://doi.org/' }}
       </div>
-      <h6 class="bib-panel__title"><i class="fas fa-code"></i> BibTeX</h6>
+      <div class="citation-format-header">
+        <h6 class="bib-panel__title"><i class="fas fa-list-ol"></i> IEEE Citation</h6>
+        <button type="button" class="copy-citation" data-citation-format="ieee" aria-label="{% if is_en %}Copy IEEE citation{% else %}IEEE atıfını kopyala{% endif %}"><i class="far fa-copy"></i> {% if is_en %}Copy{% else %}Kopyala{% endif %}</button>
+      </div>
+      <div class="ieee-citation mb-4"></div>
+      <div class="citation-format-header">
+        <h6 class="bib-panel__title"><i class="fas fa-code"></i> BibTeX</h6>
+        <button type="button" class="copy-citation" data-citation-format="bibtex" aria-label="{% if is_en %}Copy BibTeX citation{% else %}BibTeX atıfını kopyala{% endif %}"><i class="far fa-copy"></i> {% if is_en %}Copy{% else %}Kopyala{% endif %}</button>
+      </div>
       <div class="bib-bibtex-block">
         {% highlight bibtex %}{{ entry.bibtex | hideCustomBibtex }}{% endhighlight %}
       </div>
@@ -268,6 +294,10 @@
       },
       {% endif %}
       {% if entry.pages %}"pagination": {{ entry.pages | jsonify }},{% endif %}
+      {% if entry.volume %}"volumeNumber": {{ entry.volume | jsonify }},{% endif %}
+      {% if entry.number %}"issueNumber": {{ entry.number | jsonify }},{% endif %}
+      {% if entry.abstract %}"abstract": {{ entry.abstract | strip_html | normalize_whitespace | jsonify }},{% endif %}
+      {% if entry.keywords %}"keywords": {{ entry.keywords | jsonify }},{% endif %}
       {% if entry.publisher %}"publisher": {"@type": "Organization", "name": {{ entry.publisher | jsonify }}},{% endif %}
       {% if entry.doi %}"@id": "https://doi.org/{{ doi_value }}",{% endif %}
       {% if entry.url or entry.html or entry.pdf %}

@@ -2760,6 +2760,142 @@ h2.year {
   }
 }
 
+.publication-toolbar {
+  display: grid;
+  grid-template-columns: minmax(260px, 2fr) repeat(3, minmax(150px, 1fr));
+  gap: 0.75rem;
+  padding: 1rem;
+  margin-bottom: 1rem;
+  border: 1px solid var(--global-card-border-color);
+  border-radius: var(--radius);
+  background: var(--global-surface-color);
+}
+
+.publication-toolbar label {
+  display: grid;
+  gap: 0.4rem;
+  margin: 0;
+  font-size: var(--fs-xs);
+  font-weight: 700;
+  color: var(--global-text-color-light);
+}
+
+.publication-toolbar input,
+.publication-toolbar select {
+  width: 100%;
+  min-height: 42px;
+  border: 1px solid var(--global-card-border-color);
+  border-radius: 0.5rem;
+  padding: 0.55rem 0.75rem;
+  background: var(--global-bg-color);
+  color: var(--global-text-color);
+}
+
+.publication-results {
+  margin: 0 0 0.5rem;
+  color: var(--global-text-color-light);
+  font-size: var(--fs-sm);
+}
+
+.publication-section-heading {
+  margin: 2rem 0 0.75rem;
+  font-family: var(--font-sans);
+  font-size: var(--fs-lg);
+  letter-spacing: var(--tracking-tight);
+}
+
+.featured-publications {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.75rem;
+  margin-bottom: 1.5rem;
+}
+
+.featured-publications .publication-section-heading {
+  grid-column: 1 / -1;
+}
+
+.featured-publication-card {
+  min-width: 0;
+  padding: 1.15rem;
+  border: 1px solid var(--global-card-border-color);
+  border-radius: var(--radius);
+  background: var(--global-surface-color);
+}
+
+.featured-publication-card .col-sm-2 {
+  display: none;
+}
+
+.featured-publication-card .col-sm-8 {
+  width: 100%;
+  max-width: 100%;
+}
+
+.featured-publication-card .bibtex.hidden {
+  display: none;
+}
+
+.publication-card .title {
+  line-height: 1.35;
+}
+
+.pub-btn--featured {
+  color: var(--global-theme-color);
+  background: var(--global-theme-soft-color);
+  border-color: transparent;
+}
+
+.citation-format-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.copy-citation {
+  border: 1px solid var(--global-card-border-color);
+  border-radius: 999px;
+  padding: 0.35rem 0.65rem;
+  background: var(--global-bg-color);
+  color: var(--global-text-color);
+  font-size: var(--fs-xs);
+  white-space: nowrap;
+}
+
+@media (max-width: 991.98px) {
+  .publication-toolbar {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .publication-search {
+    grid-column: 1 / -1;
+  }
+  .featured-publications {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .publication-toolbar {
+    grid-template-columns: 1fr;
+  }
+  .publication-search {
+    grid-column: auto;
+  }
+  .publications ol.bibliography li,
+  .featured-publication-card {
+    padding: 1rem;
+  }
+  .publication-card .col-sm-2,
+  .publication-card .col-sm-8 {
+    width: 100%;
+    max-width: 100%;
+  }
+  .publication-card .col-sm-2 {
+    margin-bottom: 0.75rem;
+  }
+}
+
 /* -----------------------------------------------------------------------------
  * 24. Odds and ends
  * -------------------------------------------------------------------------- */
