@@ -4,7 +4,7 @@ ders_kodu: "UTL 306"
 ders_linki: "https://ebs.sabis.subu.edu.tr/DersDetay/DersinDetayliBilgileri/31976/97662?Disaridan="
 title: Benzetim
 title_en: Simulation
-description: [UTL 306 - Kesikli olay simülasyonu ile yönetim sistemlerinin modellenmesi, analiz edilmesi ve yorumlanması]
+description: "UTL 306 - Kesikli olay simülasyonu ile yönetim sistemlerinin modellenmesi, analiz edilmesi ve yorumlanması."
 # img: assets/img/benzetim.jpg
 category: Lisans
 permalink: /teaching/benzetim

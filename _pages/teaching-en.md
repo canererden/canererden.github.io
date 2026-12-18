@@ -10,7 +10,8 @@ nav_order: 3
 
 <!-- pages/teaching-en.md -->
 <div class="teaching">
-{%- if site.enable_project_categories and page.display_categories %}
+<p class="text-muted">Course descriptions and materials are currently provided in Turkish.</p>
+{%- if site.enable_teaching_categories and page.display_categories %}
   <!-- Display categorized teaching -->
   {%- for category in page.display_categories %}
   {%- assign display_cat = category %}

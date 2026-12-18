@@ -2,7 +2,7 @@
 layout: page
 permalink: /teaching/
 title: Dersler
-description: Bu bölümde güncel ders notlarımı ve derslere ilişkin akademik paylaşımlarımı bulabilirsiniz.
+description: Derslerimin kapsamını, ders akışlarını, öğrenme hedeflerini ve ilgili kaynakları bulabilirsiniz.
 nav: true
 display_categories: [Lisans, Lisansüstü]
 nav_order: 3
@@ -10,7 +10,7 @@ nav_order: 3
 
 <!-- pages/teaching.md -->
 <div class="teaching">
-{%- if site.enable_project_categories and page.display_categories %}
+{%- if site.enable_teaching_categories and page.display_categories %}
   <!-- Display categorized teaching -->
   {%- for category in page.display_categories %}
   <h2 class="category">{{ category }}</h2>

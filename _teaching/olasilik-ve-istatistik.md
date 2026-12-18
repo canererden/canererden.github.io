@@ -2,7 +2,7 @@
 layout: course
 title: Olasılık ve İstatistik
 title_en: Probability and Statistics
-description: [TKN 227 Temel istatistiksel teknikler, olasılık hesapları ve değişkenler arası ilişkilerin analizine yönelik uygulamalı bir giriş.]
+description: "TKN 227 - Temel istatistiksel teknikler, olasılık hesapları ve değişkenler arası ilişkilerin analizine yönelik uygulamalı bir giriş."
 category: Lisans
 permalink: /teaching/olasilik-ve-istatistik
 date: 2023-09-01

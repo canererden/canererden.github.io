@@ -4,20 +4,33 @@ layout: default
 <!-- _layouts/course.html -->
 {%- assign is_en = false -%}
 {%- if page.lang == 'en' or page.url contains '/en/' -%}{%- assign is_en = true -%}{%- endif -%}
+{%- assign course_name = page.title -%}
+{%- if is_en and page.title_en -%}{%- assign course_name = page.title_en -%}{%- endif -%}
+{%- assign course_description = page.description -%}
+{%- assign course_provider = page.university | default: page.venue -%}
+{%- assign course_language = page.schema_language | default: page.lang | default: "tr" -%}
+{%- assign course_level = page.category -%}
+{%- if page.category == "Lisans" -%}{%- assign course_level = "Undergraduate" -%}{%- elsif page.category == "Lisansüstü" -%}{%- assign course_level = "Graduate" -%}{%- endif -%}
 
 <div class="course-page">
+
+  <nav class="small text-muted mb-3" aria-label="{% if is_en %}Breadcrumb{% else %}Sayfa konumu{% endif %}">
+    <a href="{% if is_en %}{{ '/en/teaching/' | relative_url }}{% else %}{{ '/teaching/' | relative_url }}{% endif %}">{% if is_en %}Teaching{% else %}Dersler{% endif %}</a>
+    <span aria-hidden="true"> / </span>
+    <span aria-current="page">{{ course_name }}</span>
+  </nav>
 
   <header class="course-hero">
     <div class="chip-row mb-3">
       {%- if page.ders_kodu %}<span class="chip chip--accent">{{ page.ders_kodu }}</span>{% endif -%}
       {%- if page.category %}<span class="chip">{{ page.category }}</span>{% endif -%}
-      {%- if page.venue %}<span class="chip">{{ page.venue }}</span>{% endif -%}
+      {%- if course_provider %}<span class="chip">{{ course_provider }}</span>{% endif -%}
     </div>
 
-    <h1>{% if is_en and page.title_en %}{{ page.title_en }}{% else %}{{ page.title }}{% endif %}</h1>
+    <h1>{{ course_name }}</h1>
 
-    {%- if page.description %}
-    <p class="course-description">{{ page.description | first | default: page.description }}</p>
+    {%- if course_description %}
+    <p class="course-description">{{ course_description }}</p>
     {%- endif %}
 
     {%- if page.ders_linki %}
@@ -64,3 +77,32 @@ layout: default
     {{ content }}
   </article>
 </div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Course",
+  "name": {{ course_name | jsonify }},
+  "description": {{ course_description | strip_html | normalize_whitespace | jsonify }},
+  "url": {{ page.url | absolute_url | jsonify }},
+  "inLanguage": {{ course_language | jsonify }}
+  {% if course_provider %},
+  "provider": {
+    "@type": "CollegeOrUniversity",
+    "name": {{ course_provider | jsonify }}
+  }
+  {% endif %}
+  {% if page.ders_kodu %},
+  "courseCode": {{ page.ders_kodu | jsonify }}
+  {% endif %}
+  {% if course_level %},
+  "educationalLevel": {{ course_level | jsonify }}
+  {% endif %}
+  {% if page.instructor %},
+  "instructor": {
+    "@type": "Person",
+    "name": {{ page.instructor | jsonify }}
+  }
+  {% endif %}
+}
+</script>
