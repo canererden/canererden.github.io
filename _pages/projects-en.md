@@ -7,7 +7,15 @@ nav_order: 2
 last_modified_at: 2026-12-15
 ---
 
-<h2 class="category">International Projects (COST Actions)</h2>
+{% include section_nav.html current='projects' %}
+<nav class="project-jump" aria-label="Project categories">
+  <a href="#international-projects">International projects</a>
+  <a href="#tubitak-projects">TÜBİTAK</a>
+  <a href="#university-projects">University-funded</a>
+  <a href="#other-projects">Other public projects</a>
+</nav>
+
+<h2 class="category" id="international-projects">International Projects (COST Actions)</h2>
 
 <div class="card mb-3 hoverable">
   <div class="card-body">
@@ -42,7 +50,7 @@ last_modified_at: 2026-12-15
   </div>
 </div>
 
-<h2 class="category">TÜBİTAK Projects</h2>
+<h2 class="category" id="tubitak-projects">TÜBİTAK Projects</h2>
 
 <div class="card mb-3 hoverable project-index-card" id="project-tubitak-3501-phase-picking">
   <a class="project-index-card__media" href="{{ '/en/projects/turkey-seismic-phase-picking/' | relative_url }}" aria-label="View project page"><img src="{{ '/assets/img/news/3501-faz-yakalama.webp' | relative_url }}" alt="" loading="lazy" decoding="async"></a>
@@ -108,7 +116,7 @@ last_modified_at: 2026-12-15
   </div>
 </div>
 
-<h2 class="category">University-Funded Projects</h2>
+<h2 class="category" id="university-projects">University-Funded Projects</h2>
 
 <div class="card mb-3 hoverable project-index-card" id="project-adep-drought-early-warning">
   <a class="project-index-card__media" href="{{ '/en/projects/adep-drought-early-warning/' | relative_url }}" aria-label="View project page"><img src="{{ '/assets/img/news/adep-kuraklik.webp' | relative_url }}" alt="" loading="lazy" decoding="async"></a>
@@ -121,7 +129,7 @@ last_modified_at: 2026-12-15
   </div>
 </div>
 
-<h2 class="category">Projects Funded by Other Public Institutions</h2>
+<h2 class="category" id="other-projects">Projects Funded by Other Public Institutions</h2>
 
 <div class="card mb-3 hoverable">
   <div class="card-body">

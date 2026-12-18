@@ -42,6 +42,8 @@ layout: default
       {{ content }}
     </div>
 
+    {% include section_nav.html %}
+
     <!-- Selected publications -->
     {% if page.selected_papers -%}
     <section class="home-section">
@@ -69,6 +71,7 @@ layout: default
     <section class="home-section">
       <div class="section-heading">
         <h2>{{ t.news }}</h2>
+        <a class="section-heading__link link-arrow" href="{% if lang == 'en' %}/en/news/{% else %}/news/{% endif %}">{% if lang == 'en' %}All news{% else %}Tüm haberler{% endif %} <i class="fas fa-arrow-right"></i></a>
       </div>
       {%- include news.html %}
     </section>

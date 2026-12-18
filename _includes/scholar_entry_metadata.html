@@ -6,6 +6,8 @@
 {%- assign scholar_abstract = scholar_entry.abstract | replace: '&amp;', '&' -%}
 {%- assign scholar_doi = scholar_entry.doi | default: scholar_entry.DOI -%}
 {%- assign scholar_doi = scholar_doi | remove: 'https://doi.org/' | remove: 'http://doi.org/' | remove: 'https://dx.doi.org/' | remove: 'http://dx.doi.org/' -%}
+{%- assign scholar_issns = scholar_entry.issn | split: ',' -%}
+{%- assign scholar_isbns = scholar_entry.isbn | replace: ' ', ',' | split: ',' -%}
 {%- assign scholar_pdf = scholar_entry.scholar_pdf -%}
 {%- assign scholar_language = scholar_entry.language | default: scholar_entry.langid | downcase -%}
 {%- if scholar_language == 'english' -%}{%- assign scholar_language = 'en' -%}{%- elsif scholar_language == 'turkish' -%}{%- assign scholar_language = 'tr' -%}{%- endif -%}
@@ -28,11 +30,12 @@
 {% if scholar_entry.type == 'inproceedings' and scholar_entry.booktitle %}<meta name="citation_conference_title" content="{{ scholar_entry.booktitle | replace: '&amp;', '&' | strip_html | normalize_whitespace | escape }}">{% endif %}
 {% if scholar_entry.volume %}<meta name="citation_volume" content="{{ scholar_entry.volume | escape }}">{% endif %}
 {% if scholar_entry.number %}<meta name="citation_issue" content="{{ scholar_entry.number | escape }}">{% endif %}
+{% for issn in scholar_issns %}{% assign issn = issn | strip %}{% if issn != blank %}<meta name="citation_issn" content="{{ issn | escape }}">{% endif %}{% endfor %}
 {% if scholar_entry.pages %}
 <meta name="citation_firstpage" content="{{ scholar_pages.first | strip | escape }}">
 <meta name="citation_lastpage" content="{{ scholar_pages.last | strip | escape }}">
 {% endif %}
-{% if scholar_entry.isbn %}<meta name="citation_isbn" content="{{ scholar_entry.isbn | escape }}">{% endif %}
+{% for isbn in scholar_isbns %}{% assign isbn = isbn | strip %}{% if isbn != blank %}<meta name="citation_isbn" content="{{ isbn | escape }}">{% endif %}{% endfor %}
 {% if scholar_entry.publisher %}<meta name="citation_publisher" content="{{ scholar_entry.publisher | replace: '&amp;', '&' | strip_html | normalize_whitespace | escape }}">{% endif %}
 {% if scholar_doi %}<meta name="citation_doi" content="{{ scholar_doi | escape }}">{% endif %}
 {% if scholar_pdf %}

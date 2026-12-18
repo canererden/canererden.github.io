@@ -9,6 +9,7 @@ nav_order: 1
 ---
 <!-- _pages/publications.md -->
 
+{% include section_nav.html current='publications' %}
 
 <div class="publications">
 

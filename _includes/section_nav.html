@@ -1,0 +1,18 @@
+{%- assign is_en = false -%}
+{%- if page.lang == 'en' or page.url contains '/en/' or page.url == '/' -%}
+  {%- assign is_en = true -%}
+{%- endif -%}
+{%- if is_en -%}
+  {%- assign projects_url = '/en/projects/' -%}
+  {%- assign news_url = '/en/news/' -%}
+  {%- assign publications_url = '/en/publications/' -%}
+{%- else -%}
+  {%- assign projects_url = '/projects/' -%}
+  {%- assign news_url = '/news/' -%}
+  {%- assign publications_url = '/publications/' -%}
+{%- endif -%}
+<nav class="section-nav" aria-label="{% if is_en %}Explore the site{% else %}Sitede gezin{% endif %}">
+  <a class="section-nav__link{% if include.current == 'projects' %} is-current{% endif %}" href="{{ projects_url | relative_url }}"{% if include.current == 'projects' %} aria-current="page"{% endif %}>{% if is_en %}Projects{% else %}Projeler{% endif %}</a>
+  <a class="section-nav__link{% if include.current == 'news' %} is-current{% endif %}" href="{{ news_url | relative_url }}"{% if include.current == 'news' %} aria-current="page"{% endif %}>{% if is_en %}News{% else %}Haberler{% endif %}</a>
+  <a class="section-nav__link{% if include.current == 'publications' %} is-current{% endif %}" href="{{ publications_url | relative_url }}"{% if include.current == 'publications' %} aria-current="page"{% endif %}>{% if is_en %}Publications{% else %}Yayınlar{% endif %}</a>
+</nav>

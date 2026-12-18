@@ -296,7 +296,7 @@
            citation_technical_report_institution,
            citation_technical_report_number                         (reports)
            citation_dissertation_institution                        (theses)
-           citation_journal_title, citation_volume, citation_issue,
+           citation_journal_title, citation_issn, citation_volume, citation_issue,
            citation_firstpage, citation_lastpage                    (articles)
          --------------------------------------------------------------- -->
     {% if page.citation_title %}
@@ -322,6 +322,7 @@
     {% if page.citation_technical_report_number %}<meta name="citation_technical_report_number" content="{{ page.citation_technical_report_number | escape }}">{% endif %}
     {% if page.citation_dissertation_institution %}<meta name="citation_dissertation_institution" content="{{ page.citation_dissertation_institution | escape }}">{% endif %}
     {% if page.citation_journal_title %}<meta name="citation_journal_title" content="{{ page.citation_journal_title | escape }}">{% endif %}
+    {% if page.citation_issn %}<meta name="citation_issn" content="{{ page.citation_issn | escape }}">{% endif %}
     {% if page.citation_volume %}<meta name="citation_volume" content="{{ page.citation_volume }}">{% endif %}
     {% if page.citation_issue %}<meta name="citation_issue" content="{{ page.citation_issue }}">{% endif %}
     {% if page.citation_firstpage %}<meta name="citation_firstpage" content="{{ page.citation_firstpage }}">{% endif %}
