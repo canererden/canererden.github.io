@@ -63,7 +63,7 @@ citation_abstract_html_url: /sayfa/
 citation_isbn:, citation_publisher:                       # kitap
 citation_technical_report_institution:, citation_technical_report_number:
 citation_dissertation_institution:                        # tez
-citation_journal_title:, citation_volume:, citation_issue:,
+citation_journal_title:, citation_issn:, citation_volume:, citation_issue:,
 citation_firstpage:, citation_lastpage:                   # makale
 citation_doi:
 ```

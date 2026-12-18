@@ -7,7 +7,15 @@ nav_order: 2
 last_modified_at: 2026-12-15
 ---
 
-<h2 class="category">Uluslararası Projeler (COST Aksiyonları)</h2>
+{% include section_nav.html current='projects' %}
+<nav class="project-jump" aria-label="Proje kategorileri">
+  <a href="#international-projects">Uluslararası projeler</a>
+  <a href="#tubitak-projects">TÜBİTAK</a>
+  <a href="#university-projects">Üniversite destekli</a>
+  <a href="#other-projects">Diğer kamu projeleri</a>
+</nav>
+
+<h2 class="category" id="international-projects">Uluslararası Projeler (COST Aksiyonları)</h2>
 
 <div class="card mb-3 hoverable">
   <div class="card-body">
@@ -42,7 +50,7 @@ last_modified_at: 2026-12-15
   </div>
 </div>
 
-<h2 class="category">TÜBİTAK Projeleri</h2>
+<h2 class="category" id="tubitak-projects">TÜBİTAK Projeleri</h2>
 
 <div class="card mb-3 hoverable project-index-card" id="project-tubitak-3501-phase-picking">
   <a class="project-index-card__media" href="{{ '/projects/turkey-seismic-phase-picking/' | relative_url }}" aria-label="Proje sayfasını incele"><img src="{{ '/assets/img/news/3501-faz-yakalama.webp' | relative_url }}" alt="" loading="lazy" decoding="async"></a>
@@ -108,7 +116,7 @@ last_modified_at: 2026-12-15
   </div>
 </div>
 
-<h2 class="category">Üniversite Destekli Projeler</h2>
+<h2 class="category" id="university-projects">Üniversite Destekli Projeler</h2>
 
 <div class="card mb-3 hoverable project-index-card" id="project-adep-drought-early-warning">
   <a class="project-index-card__media" href="{{ '/projects/adep-drought-early-warning/' | relative_url }}" aria-label="Proje sayfasını incele"><img src="{{ '/assets/img/news/adep-kuraklik.webp' | relative_url }}" alt="" loading="lazy" decoding="async"></a>
@@ -121,7 +129,7 @@ last_modified_at: 2026-12-15
   </div>
 </div>
 
-<h2 class="category">Diğer Kamu Kuruluşları Destekli Projeler</h2>
+<h2 class="category" id="other-projects">Diğer Kamu Kuruluşları Destekli Projeler</h2>
 
 <div class="card mb-3 hoverable">
   <div class="card-body">

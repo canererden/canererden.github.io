@@ -181,8 +181,8 @@ collections:
 
 news:
   enabled: true
-  scrollable: true # adds a vertical scroll bar if there are more than 3 news items
-  limit: # leave blank to include all the news in the `_news` folder
+  scrollable: false
+  limit: 4
 
 latest_posts:
   enabled: true

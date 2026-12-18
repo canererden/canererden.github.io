@@ -1,4 +1,5 @@
 {%- assign news_items = site.news | sort: "date" | reverse -%}
+{% include section_nav.html current='news' %}
 <div class="news-archive">
   <header class="news-archive__hero">
     <p class="blog-hero__eyebrow">CANER ERDEN <span aria-hidden="true">&middot;</span> {% if page.lang == 'en' %}UPDATES{% else %}GÜNCEL GELİŞMELER{% endif %}</p>
