@@ -13,9 +13,10 @@
         {% if is_en and project.title_en %}{{ project.title_en }}{% else %}{{ project.title }}{% endif %}
       </a>
     </h3>
-    <p class="entry-card__excerpt">{{ project.description | first | default: project.description | strip_html | truncatewords: 24 }}</p>
+    <p class="entry-card__excerpt">{{ project.description | strip_html | truncatewords: 24 }}</p>
     <div class="entry-card__footer">
-      {%- if project.venue %}<span>{{ project.venue | truncate: 32 }}</span>{% else %}<span></span>{% endif %}
+      {%- assign teaching_provider = project.university | default: project.venue -%}
+      {%- if teaching_provider %}<span>{{ teaching_provider | truncate: 32 }}</span>{% else %}<span></span>{% endif %}
       <span class="link-arrow">{% if is_en %}View details{% else %}İncele{% endif %} <i class="fas fa-arrow-right" aria-hidden="true"></i></span>
     </div>
   </div>

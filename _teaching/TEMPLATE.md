@@ -8,12 +8,13 @@ title: Ders Adı
 title_en: Course Name
 ders_kodu: "XXX 000"
 ders_linki: ""
-description: [Bir cümlelik ders tanımı.]
+description: "Bir cümlelik ders tanımı."
 category: Lisans          # Lisans | Lisansüstü
 permalink: /teaching/ders-adi
 venue: Sakarya Uygulamalı Bilimler Üniversitesi
 date: 2026-01-01
 location: Sakarya, Turkey
+schema_language: tr
 
 # ---------------------------------------------------------------------------
 # Google Scholar
@@ -22,6 +23,9 @@ location: Sakarya, Turkey
 # tam metin PDF'leri indeksler. Ders notlarınızı PDF olarak yayınlıyorsanız
 # aşağıdaki alanları doldurun; meta etiketler otomatik üretilir ve sayfada
 # indirme bağlantısı görünür.
+# Ders sayfasındaki Course yapılandırılmış verisi genel arama motorları içindir;
+# tek başına Google Scholar indekslemesi sağlamaz. Gerçek PDF olmadan citation_*
+# alanlarını eklemeyin.
 #
 # PDF koşulları: metni aranabilir olmalı (taranmış görüntü değil), 5 MB'ı
 # geçmemeli, ilk sayfada başlık ve yazar adı açıkça yer almalı, sonunda

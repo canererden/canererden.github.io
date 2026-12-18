@@ -2,7 +2,7 @@
 layout: course
 title: Üretim Yönetimi
 title_en: Production Management
-description: [UTF 307 - Kuruluş yeri seçimi, işyeri düzenleme, iş analizi, tahmin yöntemleri ve stok yönetim sistemleri.]
+description: "UTF 307 - Kuruluş yeri seçimi, işyeri düzenleme, iş analizi, tahmin yöntemleri ve stok yönetim sistemleri."
 category: Lisans
 permalink: /teaching/uretim-yonetimi
 date: 2023-09-01
