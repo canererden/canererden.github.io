@@ -21,8 +21,26 @@ def get_existing_dois():
     # also extract from url fields just in case: url = {https://doi.org/10...}
     urls = re.findall(r'url\s*=\s*[\{"]https?://doi\.org/(10\.[^\}"]+)[\}"]', content, re.IGNORECASE)
     
-    all_dois = set(d.lower() for d in dois + urls)
+    all_dois = {normalize_doi(d) for d in dois + urls if normalize_doi(d)}
     return all_dois
+
+
+def normalize_doi(value):
+    if not value:
+        return ""
+    value = value.strip()
+    value = re.sub(r'^https?://(?:dx\.)?doi\.org/', '', value, flags=re.I)
+    value = re.sub(r'^doi:\s*', '', value, flags=re.I)
+    return value.rstrip('.)').casefold()
+
+
+def normalize_title(value):
+    value = re.sub(r'[\{\}\\]', '', value or "")
+    value = re.sub(r'[^a-zA-Z0-9\u00c0-\u024f]+', ' ', value)
+    return " ".join(value.casefold().split())
+
+
+
 
 def get_existing_keys():
     if not os.path.exists(BIB_FILE):
@@ -39,7 +57,11 @@ def get_existing_keys():
 def get_orcid_works():
     url = f"https://pub.orcid.org/v3.0/{ORCID_ID}/works"
     headers = {"Accept": "application/json"}
-    response = requests.get(url, headers=headers)
+    try:
+        response = requests.get(url, headers=headers, timeout=(5, 20))
+    except requests.RequestException as error:
+        print(f"ORCID could not be reached: {error}")
+        return []
     if response.status_code != 200:
         print(f"Failed to fetch ORCID: {response.status_code}")
         return []
@@ -54,20 +76,29 @@ def get_orcid_works():
                 if ext_id.get("external-id-type") == "doi":
                     doi_val = ext_id.get("external-id-value")
                     if doi_val:
-                        dois.append(doi_val.lower())
+                        dois.append(normalize_doi(doi_val))
                         break # Only need one DOI per work
     return list(set(dois))
 
 def get_bibtex_from_doi(doi):
+    doi = normalize_doi(doi)
     url = f"https://doi.org/{doi}"
     headers = {"Accept": "application/x-bibtex"}
-    response = requests.get(url, headers=headers)
-    if response.status_code == 200:
+    try:
+        response = requests.get(url, headers=headers, timeout=(5, 20))
+    except requests.RequestException as error:
+        print(f"BibTeX DOI request failed: {error}")
+        response = None
+    if response is not None and response.status_code == 200:
         return response.text
     
     # Fallback to crossref api
     crossref_url = f"https://api.crossref.org/works/{doi}/transform/application/x-bibtex"
-    response = requests.get(crossref_url)
+    try:
+        response = requests.get(crossref_url, timeout=(5, 20))
+    except requests.RequestException as error:
+        print(f"Crossref request failed: {error}")
+        return None
     if response.status_code == 200:
         return response.text
         
@@ -140,7 +171,8 @@ def main():
     orcid_dois = get_orcid_works()
     print(f"Found {len(orcid_dois)} DOIs on ORCID.")
 
-    new_dois = [d for d in orcid_dois if d not in existing_dois]
+    new_dois = [normalize_doi(d) for d in orcid_dois if normalize_doi(d) not in existing_dois]
+    new_dois = list(dict.fromkeys(new_dois))
     print(f"Found {len(new_dois)} new DOIs to fetch.")
 
     if not new_dois:
