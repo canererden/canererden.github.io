@@ -29,7 +29,7 @@ Bu araçlar, araştırmacılara farklı ihtiyaçlarına uygun şekillerde yardı
 
 7. **OpenRead:** Veri çıkartma, not alma ve soru-cevap sistemi gibi özellikleri ile araştırma materyalleriyle etkileşim kurmayı kolaylaştırır. [https://openread.ai/](https://openread.ai/)
 
-8. **HeyScience:** Bilimsel araştırmaları analiz etmek ve önemli bilgileri hızlıca çıkarmak istiyorsanız bu platformu düşünebilirsiniz. [https://www.heyscience.com/](https://www.heyscience.com/)
+8. **HeyScience:** Akademik yazım için geliştirilen araç, çalışmalarına [Thesify](https://www.heyscience.ai/) adıyla devam ediyor.
 
 9. **Rayyan:** Sistematik literatür incelemeleri yapmak için idealdir. Referansları düzenlemek, filtrelemek ve işbirliği yapmak için kullanabilirsiniz. [https://www.rayyan.ai/](https://www.rayyan.ai/)
 

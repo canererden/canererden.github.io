@@ -102,7 +102,7 @@ Replika AI, öğrenciler ve diğer kullanıcılar için kişisel bir yapay zeka 
 Replika AI, özellikle kişisel yardım ve duygusal destek amacıyla kullanılmak üzere tasarlanmış bir uygulamadır. Kullanıcılar, yapay zeka ile konuşarak duygusal ihtiyaçlarını karşılayabilirler.
 
 ## Tome.app
-[https://tome.app/](https://tome.app/)
+Bu yazıda tanıtılan Tome sunum aracı artık kullanılamıyor.
 
 Tome, yapay zekanın gücünü kullanarak sunumlar oluşturmanızı kolaylaştıran sezgisel bir araçtır. Tome, sunum oluşturma sürecini kolaylaştırarak akademik ve profesyonel sunumlarınızı daha etkili hale getirmenize yardımcı olabilir.
 

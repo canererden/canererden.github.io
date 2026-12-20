@@ -132,7 +132,7 @@ Copysmith offers various pricing plans, and there is a free trial available for 
 
 ### AI21 Labs — ChatGPT Content
 
-[https://blog.ai21.com/](https://blog.ai21.com/)
+[AI21 Labs blog](https://www.ai21.com/blog/)
 
 AI21 Labs offers AI-generated content for various purposes, including blog posts, articles, and creative writing. The platform uses advanced language models to assist writers in generating high-quality content efficiently. Key features of AI21 Labs include:
 
@@ -156,7 +156,7 @@ These tools can help researchers in ways that suit their different needs. Depend
 5.   **ResearchRabbit:** You can use it to create literature collections and receive recommendations based on your interests. It’s also useful for visually exploring connections between fields, authors, and camps. [https://www.researchrabbit.ai/](https://www.researchrabbit.ai/)
 6.   **Bit.ai:** Suitable for organizing online research and presenting content in various formats. It can be especially beneficial for content-focused businesses and blog writers. [https://bit.ai/](https://bit.ai/)
 7.   **OpenRead:** Facilitates interaction with research materials with features like data extraction, note-taking, and a question-answer system. [https://openread.ai/](https://openread.ai/)
-8.   **HeyScience:** If you want to analyze scientific research and extract important information quickly, you can consider this platform. [https://www.heyscience.com/](https://www.heyscience.com/)
+8.   **HeyScience:** This academic writing tool has continued as [Thesify](https://www.heyscience.ai/).
 9.   **Rayyan:** Ideal for conducting systematic literature reviews. You can use it to organize, filter, and collaborate on references. [https://www.rayyan.ai/](https://www.rayyan.ai/)
 10.   **RAx:** Useful for creating research projects and collaboration. It offers features for notes, comments, and collaboration. [https://rax.ai/](https://rax.ai/)
 11.   **Jenni AI:** An artificial intelligence writing assistant that assists with content creation and writing. It’s useful for content-focused tasks and blog writing. [https://jenni.ai/](https://jenni.ai/)
@@ -435,7 +435,7 @@ Replika AI is primarily designed for personal assistance and emotional support. 
 
 ### Tome.app
 
-[https://tome.app/](https://tome.app/)
+The Tome presentation tool described here is no longer available.
 
 
 ![Image 23](https://miro.medium.com/v2/resize:fit:700/0*aDUBoFmxd7pVIBaQ.png)

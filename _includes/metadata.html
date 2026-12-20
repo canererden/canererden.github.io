@@ -50,7 +50,7 @@
     <meta name="keywords" content="{%- if page.keywords -%}{{ page.keywords | escape }}{%- else -%}{{ site.keywords | escape }}{%- endif -%}" />
 {%- endif %}
 
-{% if page.url contains '/blog/tag/' or page.url contains '/blog/category/' or page.url contains '/blog/page/' %}
+{% if page.url == '/404.html' or page.url contains '/blog/tag/' or page.url contains '/blog/category/' or page.url contains '/blog/page/' %}
     <meta name="robots" content="noindex, follow" />
 {% endif %}
 {% if page.entry %}
