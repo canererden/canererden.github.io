@@ -67,22 +67,6 @@ document.addEventListener("DOMContentLoaded", () => {
       && (!area || card.dataset.inferredArea === area);
   }
 
-  function updateYearHeadings() {
-    document.querySelectorAll(".publication-list h2.year").forEach((heading) => {
-      let sibling = heading.nextElementSibling;
-      let visible = false;
-      while (sibling && !sibling.classList.contains("year")) {
-        if (sibling.matches("ol.bibliography")) {
-          visible = visible || Array.from(sibling.querySelectorAll(":scope > li")).some((li) =>
-            li.querySelector(".publication-card") && !li.classList.contains("pub-hidden")
-          );
-        }
-        sibling = sibling.nextElementSibling;
-      }
-      heading.classList.toggle("pub-hidden", !visible);
-    });
-  }
-
   function applyFilters() {
     let visibleCount = 0;
     publicationCards.forEach((card) => {
@@ -94,7 +78,6 @@ document.addEventListener("DOMContentLoaded", () => {
     featuredSection.querySelectorAll(".featured-publication-card").forEach((card) => {
       card.classList.toggle("pub-hidden", !matches(card));
     });
-    updateYearHeadings();
     results.textContent = visibleCount
       ? `${visibleCount} ${pageText.results}`
       : pageText.noResults;

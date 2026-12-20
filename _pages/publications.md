@@ -3,7 +3,6 @@ layout: page
 permalink: /publications/
 title: Yayınlar
 description: Dr. Caner Erden'in hakemli dergilerde yayımlanan makaleleri, konferans bildirileri ve akademik yayınları.
-years: [2028, 2027, 2026, 2025, 2024, 2023, 2022, 2021, 2020, 2019, 2018, 2017, 2016, 2015, 2014, 2013, 2012, 2011, 2010, 2009]
 nav: true
 nav_order: 1
 ---
@@ -48,14 +47,7 @@ nav_order: 1
   </section>
 
   <div class="publication-list">
-    {%- for y in page.years %}
-      {% capture bib_output %}{% bibliography -f papers -q @*[year={{y}}]* %}{% endcapture %}
-      {% assign bib_output_stripped = bib_output | strip %}
-      {% if bib_output_stripped != "" %}
-        <h2 class="year">{{y}}</h2>
-        {{ bib_output }}
-      {% endif %}
-    {% endfor %}
+    {% bibliography -f papers -q @* %}
   </div>
 </div>
 <script src="{{ '/assets/js/publications.js' | relative_url }}" defer></script>
