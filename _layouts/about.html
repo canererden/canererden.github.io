@@ -66,17 +66,6 @@ layout: default
     </section>
     {%- endif %}
 
-    <!-- News -->
-    {% if page.news -%}
-    <section class="home-section">
-      <div class="section-heading">
-        <h2>{{ t.news }}</h2>
-        <a class="section-heading__link link-arrow" href="{% if lang == 'en' %}/en/news/{% else %}/news/{% endif %}">{% if lang == 'en' %}All news{% else %}Tüm haberler{% endif %} <i class="fas fa-arrow-right"></i></a>
-      </div>
-      {%- include news.html %}
-    </section>
-    {%- endif %}
-
     <!-- YouTube -->
     {% if page.youtube and site.youtube_id -%}
     <section class="home-section">

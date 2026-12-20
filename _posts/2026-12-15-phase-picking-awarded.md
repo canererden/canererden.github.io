@@ -1,5 +1,5 @@
 ---
-layout: news
+layout: post
 lang: tr
 title: "TÜBİTAK 3501 faz yakalama projesi desteklenmeye hak kazandı"
 title_en: "The TÜBİTAK 3501 phase-picking project was awarded funding"
@@ -10,7 +10,10 @@ project_id: turkey-seismic-phase-picking
 event_label: Destek kararı
 event_label_en: Funding awarded
 thumbnail: /assets/img/news/3501-faz-yakalama.webp
-permalink: /haberler/tubitak-3501-faz-yakalama-projesi/
+categories:
+  - Haberler
+redirect_from:
+  - /haberler/tubitak-3501-faz-yakalama-projesi/
 ---
 
 Türkiye sismik ağına özgü alan-genellenebilir Transformer tabanlı faz yakalama modeli geliştirecek TÜBİTAK 3501 projesi desteklenmeye hak kazandı. Sözleşme süreci devam ediyor.

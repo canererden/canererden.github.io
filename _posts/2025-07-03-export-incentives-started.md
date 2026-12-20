@@ -1,5 +1,5 @@
 ---
-layout: news
+layout: post
 lang: tr
 title: "İhracat teşvikleri projesi başladı"
 title_en: "The export incentives project began"
@@ -9,7 +9,10 @@ date: 2025-07-03 10:00:00 +0300
 project_id: export-incentives
 event_label: Başlangıç
 event_label_en: Project start
-permalink: /haberler/tubitak-3005-ihracat-tesvikleri-projesi-basladi/
+categories:
+  - Haberler
+redirect_from:
+  - /haberler/tubitak-3005-ihracat-tesvikleri-projesi-basladi/
 ---
 
 İhracat teşviklerini dış ticaret girişimciliği perspektifinden ele alan TÜBİTAK 3005 projesinin çalışma dönemi başladı.

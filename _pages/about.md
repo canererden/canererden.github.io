@@ -13,7 +13,6 @@ profile:
   image_circular: false
   address: Sakarya Uygulamalı Bilimler Üniversitesi<br>Teknoloji Fakültesi T3 Blok<br>Esentepe Kampüsü, Serdivan / Sakarya
 
-news: true
 latest_posts: true
 selected_papers: false
 youtube: false

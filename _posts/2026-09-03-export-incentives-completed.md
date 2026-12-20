@@ -1,5 +1,5 @@
 ---
-layout: news
+layout: post
 lang: tr
 title: "İhracat teşvikleri projesi tamamlandı"
 title_en: "The export incentives project was completed"
@@ -10,7 +10,10 @@ project_id: export-incentives
 event_label: Tamamlandı
 event_label_en: Completed
 thumbnail: /assets/img/news/3005-ihracat.webp
-permalink: /haberler/tubitak-3005-ihracat-tesvikleri-projesi/
+categories:
+  - Haberler
+redirect_from:
+  - /haberler/tubitak-3005-ihracat-tesvikleri-projesi/
 ---
 
 İhracata yönelik kamu teşviklerini inceleyerek politika önerileri geliştiren TÜBİTAK 3005 projesi tamamlandı.

@@ -165,11 +165,6 @@ external_sources:
 # -----------------------------------------------------------------------------
 
 collections:
-  news:
-    defaults:
-      layout: post
-    output: true
-    permalink: /news/:path/
   projects:
     defaults:
       layout: project
@@ -178,11 +173,6 @@ collections:
   teaching:
     output: true
     permalink: /teaching/:path/
-
-news:
-  enabled: true
-  scrollable: false
-  limit: 4
 
 latest_posts:
   enabled: true
@@ -325,7 +315,7 @@ scholar:
 
   source: /_bibliography/
   bibliography: papers.bib
-  bibliography_template: bib
+  bibliography_template: publication_list
   # Note: if you have latex math in your bibtex, the latex filter
   # preprocessing may conflict with MathJAX if the latter is enabled.
   # See https://github.com/alshedivat/al-folio/issues/357.

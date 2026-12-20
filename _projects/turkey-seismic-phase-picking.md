@@ -16,7 +16,7 @@ permalink: /projects/turkey-seismic-phase-picking/
 
 Faz yakalama, sismolojide en önemli ve en çok emek gerektiren işlemlerden biridir. Sismik kayıtlardaki P ve S fazlarının güvenilir biçimde belirlenmesi; deprem köken zamanı, hiposantr ve büyüklük hesaplarının temel girdisidir. Hazır derin öğrenme modellerinin başarımı farklı ağ, sensör, tektonik bölge ve gürültü koşullarına aktarıldıklarında belirgin biçimde değişebilmektedir.
 
-Araştırmacı olarak yer aldığım [124E294 numaralı TÜBİTAK 1001-UDAP projesi]({{ '/haberler/udap-quakemlab-deprem-odak-parametreleri/' | relative_url }}) kapsamında yayımlanan çalışmamız (Tezel vd., 2026), bu sorunu Marmara Bölgesi sismik ağında nicel olarak ortaya koydu. 2015–2025 arasında kaydedilen 389 depreme ait yaklaşık 1,7 milyon faz seçimi üzerinde yedi model ve çok sayıda ön-eğitim kontrol noktası, bölgesel yeniden eğitim olmaksızın karşılaştırıldı:
+Araştırmacı olarak yer aldığım [124E294 numaralı TÜBİTAK 1001-UDAP projesi]({{ '/blog/2026/quakemlab-completed/' | relative_url }}) kapsamında yayımlanan çalışmamız (Tezel vd., 2026), bu sorunu Marmara Bölgesi sismik ağında nicel olarak ortaya koydu. 2015–2025 arasında kaydedilen 389 depreme ait yaklaşık 1,7 milyon faz seçimi üzerinde yedi model ve çok sayıda ön-eğitim kontrol noktası, bölgesel yeniden eğitim olmaksızın karşılaştırıldı:
 
 - P seçimlerinin güveni 0,85–1,00 aralığında yoğunlaşırken S seçimlerinin büyük bölümü 0,60'ın altında kaldı.
 - P-fazı MAE değerleri çoğu kontrol noktasında 2 saniyenin altındayken, bazı yapılandırmalarda S-fazı MAE değeri 4–6 saniyeyi aştı.
