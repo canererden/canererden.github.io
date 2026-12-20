@@ -37,9 +37,9 @@ module Jekyll
       raise 'Publication page number is missing' if number < 1
 
       offset = (number - 1) * PublicationPagination::PER_PAGE
-      Jekyll::Scholar::BibliographyTag.new(
-        'bibliography', "-f papers -q @* --offset #{offset} --max #{PublicationPagination::PER_PAGE}", []
-      ).render(context)
+      Liquid::Template.parse(
+        "{% bibliography -f papers -q @* --offset #{offset} --max #{PublicationPagination::PER_PAGE} %}"
+      ).render!(context)
     end
   end
 end
