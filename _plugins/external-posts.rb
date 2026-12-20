@@ -41,6 +41,8 @@ module ExternalPosts
             doc.data['description'] = entry.summary
             doc.data['date'] = entry.published
             doc.data['redirect'] = entry.url
+            doc.data['layout'] = 'redirect'
+            doc.data['sitemap'] = false
             site.collections['posts'].docs << doc
           end
         rescue StandardError => e

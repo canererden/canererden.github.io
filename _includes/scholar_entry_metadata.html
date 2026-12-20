@@ -12,11 +12,7 @@
 {%- assign scholar_language = scholar_entry.language | default: scholar_entry.langid | downcase -%}
 {%- if scholar_language == 'english' -%}{%- assign scholar_language = 'en' -%}{%- elsif scholar_language == 'turkish' -%}{%- assign scholar_language = 'tr' -%}{%- endif -%}
 {%- if scholar_pdf -%}
-  {%- if scholar_pdf contains '://' -%}
-    {%- assign scholar_pdf_url = scholar_pdf -%}
-  {%- else -%}
-    {%- assign scholar_pdf_url = scholar_pdf | prepend: '/assets/pdf/' | absolute_url -%}
-  {%- endif -%}
+  {%- assign scholar_pdf_url = page.url | append: scholar_pdf | absolute_url -%}
 {%- endif -%}
 
 <meta name="citation_title" content="{{ scholar_title | strip_html | normalize_whitespace | escape }}">

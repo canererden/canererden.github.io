@@ -40,6 +40,9 @@
     {%- endif -%}
     </title>
     {% assign meta_description = page.description | default: page.entry.abstract | default: page.citation_abstract | default: page.book_abstract | default: page.excerpt | replace: '&amp;', '&' %}
+    {% if meta_description == blank and page.layout == 'archive-year' %}
+        {% capture meta_description %}{{ page.title }} yılında Caner Erden'in blogunda yayımlanan yazılar.{% endcapture %}
+    {% endif %}
     {% if meta_description == blank and page.entry %}
         {% capture meta_description %}{{ page.entry.title }}{% if page.entry.author_array %}. {% for author in page.entry.author_array %}{{ author.first }} {{ author.last }}{% unless forloop.last %}; {% endunless %}{% endfor %}{% endif %}{% if page.entry.journal %}. {{ page.entry.journal }}{% elsif page.entry.booktitle %}. {{ page.entry.booktitle }}{% endif %}{% if page.entry.year %} ({{ page.entry.year }}){% endif %}.{% endcapture %}
     {% endif %}
@@ -50,7 +53,7 @@
     <meta name="keywords" content="{%- if page.keywords -%}{{ page.keywords | escape }}{%- else -%}{{ site.keywords | escape }}{%- endif -%}" />
 {%- endif %}
 
-{% if page.url == '/404.html' or page.url contains '/blog/tag/' or page.url contains '/blog/category/' or page.url contains '/blog/page/' %}
+{% if page.noindex or page.url == '/404.html' or page.url contains '/blog/tag/' or page.url contains '/blog/category/' or page.url contains '/blog/page/' %}
     <meta name="robots" content="noindex, follow" />
 {% endif %}
 {% if page.entry %}
