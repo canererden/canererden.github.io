@@ -1,6 +1,6 @@
 // Has to be in the head tag, otherwise a flicker effect will occur.
 
-let determineComputedTheme = () =>
+window.determineComputedTheme = () =>
   document.documentElement.getAttribute("data-theme") || "light";
 
 let toggleTheme = (theme) => {
