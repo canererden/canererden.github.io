@@ -1747,6 +1747,10 @@ pre {
 }
 
 .pagination {
+  .pagination-icon {
+    display: none;
+  }
+
   .page-item .page-link {
     font-family: var(--font-sans);
     font-size: 0.9375rem;
@@ -2820,6 +2824,7 @@ h2.year {
     color: var(--global-text-color-light);
     font-size: var(--fs-sm);
     line-height: var(--lh-relaxed);
+    overflow-wrap: anywhere;
   }
 
   &__content {
@@ -2872,6 +2877,35 @@ h2.year {
 }
 
 @media (max-width: 575.98px) {
+  #blog-pagination .pagination {
+    flex-wrap: wrap;
+  }
+
+  #blog-pagination .pagination .page-item .page-link {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 2rem;
+    min-height: 2rem;
+    padding: 0.35rem 0.5rem;
+    font-size: 0.8125rem;
+    line-height: 1.25;
+  }
+
+  #blog-pagination .pagination .page-item:first-child .page-link,
+  #blog-pagination .pagination .page-item:last-child .page-link {
+    width: 2rem;
+    padding: 0.35rem;
+  }
+
+  #blog-pagination .pagination-label {
+    display: none;
+  }
+
+  #blog-pagination .pagination-icon {
+    display: inline-block;
+  }
+
   .publication-toolbar {
     grid-template-columns: 1fr;
   }
