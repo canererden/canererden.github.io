@@ -25,9 +25,9 @@ Nowadays, everyone is talking about COVID19 which has been identified as pandemi
 
 Artificial intelligence tools has been used for i) early warnings and alerts, ii) tracking and prediction, iii) data dashboards, iv) diagnosis and prognosis, v) treatments, and cures, and vi) social control against COVID-19 so far. This study can be classified in ii)tracking and prediction. Here, COVID19 data from Turkey is collected for a data analysis and modelling study until the date of April 21, 2020.
 
-> First of all, I should state that I am not a healthcare professional or epidemiologist. This study is based on data science and machine learning studies only. You can learn more about coronavirus pandemic from [here](https://slack-redir.net/link?url=https%3A%2F%2Fwww.who.int%2Femergencies%2Fdiseases%2Fnovel-coronavirus-2019).
+> First of all, I should state that I am not a healthcare professional or epidemiologist. This study is based on data science and machine learning studies only. You can learn more about the coronavirus pandemic from the [World Health Organization](https://www.who.int/emergencies/diseases/novel-coronavirus-2019).
 
-The data were combined with the data from [here](https://www.worldometers.info/coronavirus/) (Worldometer) and data from the Ministry of Health of Turkey and transferred to the table. The data table is shown as follows. New data will be added to the model as it arrives. Also, the data set used from [here](https://drive.google.com/uc?export=view&id=11SJRu_ghaKQCmKTNP6avuSgOr_RqB7tx) can be downloaded as a csv file.
+The data were combined with the data from [here](https://www.worldometers.info/coronavirus/) (Worldometer) and data from the Ministry of Health of Turkey and transferred to the table. The data table is shown as follows. New data will be added to the model as it arrives. The original CSV file is no longer available at its former link.
 
 ![Image 3](https://miro.medium.com/v2/resize:fit:473/1*gi-cF-oorShJVQi7vXF2_A.png)
 
@@ -64,13 +64,13 @@ r2_score: 0.9619569390759679
 > Artificial Intelligence against COVID-19: An Early Review
 > 
 > 
-> “| COVID-19 Türkiye Web Portalı.” Accessed April 18, 2020. [https://covid19.tubitak.gov.tr/offline](https://covid19.tubitak.gov.tr/offline).
+> “COVID-19 Türkiye Web Portalı.” Accessed April 18, 2020. The original page is no longer available.
 > 
 > 
 > “1.17. Neural Network Models (Supervised) — Scikit-Learn 0.22.2 Documentation.” Accessed April 18, 2020. [https://scikit-learn.org/stable/modules/neural_networks_supervised.html](https://scikit-learn.org/stable/modules/neural_networks_supervised.html).
 > 
 > 
-> Springboard Blog. “A Beginner’s Guide to Neural Networks in Python,” March 21, 2017. [https://www.springboard.com/blog/beginners-guide-neural-network-in-python-scikit-learn-0-18/](https://www.springboard.com/blog/beginners-guide-neural-network-in-python-scikit-learn-0-18/).
+> Springboard Blog. [“A Beginner’s Guide to Neural Networks in Python,”](https://www.springboard.com/blog/data-science/beginners-guide-neural-network-in-python-scikit-learn-0-18/) March 21, 2017.
 > 
 > 
 > _Coronavirus Outbreak Prediction Using Machine Learning | Covid-19 Outbreak Prediction | Simplilearn_. Accessed April 18, 2020. [https://www.youtube.com/watch?v=sHWKN5dakPw](https://www.youtube.com/watch?v=sHWKN5dakPw).

@@ -51,6 +51,10 @@ jobs:
           JEKYLL_ENV: production
       - name: Validate scholarly pages and sitemap
         run: python3 scripts/check_scholar_output.py
+      - name: Validate internal links
+        run: |
+          python3 -m unittest discover -s scripts -p 'test_check_internal_links.py'
+          python3 scripts/check_internal_links.py
       - name: Upload artifact
         # Automatically uploads an artifact from the './_site' directory by default
         uses: actions/upload-pages-artifact@v4

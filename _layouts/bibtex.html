@@ -73,9 +73,15 @@ layout: default
       </a>
     {% endif %}
     {% if scholar_doi %}
+      {% if scholar_entry.doi_resolution_problem %}
+      <a class="btn-solid" href="{{ scholar_doi | prepend: 'https://api.crossref.org/works/' | escape }}" target="_blank" rel="noopener noreferrer">
+        {% if is_english %}Crossref record{% else %}Crossref kaydı{% endif %}: {{ scholar_doi }}
+      </a>
+      {% else %}
       <a class="btn-solid" href="{{ scholar_doi_url | escape }}" target="_blank" rel="noopener noreferrer">
         DOI: {{ scholar_doi }}
       </a>
+      {% endif %}
     {% endif %}
     {% if scholar_entry.html %}
       <a class="btn-solid" href="{{ scholar_publication_url | escape }}" target="_blank" rel="noopener noreferrer">
@@ -87,6 +93,9 @@ layout: default
       </a>
     {% endif %}
   </nav>
+  {% endif %}
+  {% if scholar_entry.doi_resolution_problem %}
+  <p class="text-muted">{% if is_english %}This DOI is registered with Crossref, but currently resolves to a different article on the publisher's site.{% else %}Bu DOI Crossref'te kayıtlıdır; ancak yayınevinin sitesinde şu anda farklı bir makaleye yönlenmektedir.{% endif %}</p>
   {% endif %}
 
     <section class="publication-record__citations" aria-labelledby="publication-citations-title">

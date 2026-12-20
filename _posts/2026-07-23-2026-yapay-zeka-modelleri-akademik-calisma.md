@@ -306,7 +306,7 @@ Büyük dil modellerinin temel mekanizmalarını ve sıfırdan model geliştirme
 
 - [Continue — Özelleştirme ve model sağlayıcıları](https://docs.continue.dev/customize/overview)
 - [Continue — `config.yaml` başvuru dokümanı](https://docs.continue.dev/reference)
-- [Continue — Model rolleri](https://docs.continue.dev/customize/model-roles/intro)
+- [Continue — Model rolleri](https://docs.continue.dev/reference#models)
 - [Google AI for Developers — Gemini modelleri](https://ai.google.dev/gemini-api/docs/models)
 - [GroqCloud — Desteklenen modeller](https://console.groq.com/docs/models)
 - [Mistral AI — Dokümantasyon](https://docs.mistral.ai/)

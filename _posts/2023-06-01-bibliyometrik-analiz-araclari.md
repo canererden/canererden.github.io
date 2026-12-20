@@ -59,7 +59,7 @@ Bibliometrik analiz ile sorulacak sorular:
 
 ## Bibliometrix
 
-Bibliometrix, Massimo Aria ve Corrado Cuccurullo tarafından geliştirilmiştir ve tüm ana bibliyometrik analiz yöntemlerini içeren scientometrics ve bibliyometrikte kantitatif araştırmalar için açık kaynaklı bir araçtır ([makale](https://www.sciencedirect.com/science/article/pii/S1751157717300500)). Bu paket, SCOPUS, Clarivate Analytics'in Web of Science, PubMed ve Cochrane veritabanlarından bibliyografik verileri içe aktarmak, bibliyometrik analiz yapmak ve ortak alıntı, birleştirme, bilimsel işbirliği analizi ve eş kelime analizi için veri matrisleri oluşturmak için çeşitli rutinler sağlar. Bu paket ile birlikte [Bibiloshiny](https://www.bibliometrix.org/home/index.php/layout/biblioshiny) paketi de bir arayüz olarak yüklenebilir.
+Bibliometrix, Massimo Aria ve Corrado Cuccurullo tarafından geliştirilmiştir ve tüm ana bibliyometrik analiz yöntemlerini içeren scientometrics ve bibliyometrikte kantitatif araştırmalar için açık kaynaklı bir araçtır ([makale](https://www.sciencedirect.com/science/article/pii/S1751157717300500)). Bu paket, SCOPUS, Clarivate Analytics'in Web of Science, PubMed ve Cochrane veritabanlarından bibliyografik verileri içe aktarmak, bibliyometrik analiz yapmak ve ortak alıntı, birleştirme, bilimsel işbirliği analizi ve eş kelime analizi için veri matrisleri oluşturmak için çeşitli rutinler sağlar. Bu paket ile birlikte [Biblioshiny](https://www.bibliometrix.org/biblioshiny/) de bir arayüz olarak kullanılabilir.
 
 **biblioshiny**: bibliometrix için bir web arayüzü sağlayan bir uygulamadır. Bibliometrix'in temel özelliklerinin kolay kullanımında akademisyenleri destekler:
 
@@ -81,7 +81,7 @@ Dört farklı düzey metriği için Analitikler ve Grafikler:
 - Sosyal Yapı
 
 ### Nasıl Kurulur?
-Kurulum için [şuradaki](https://bibliometrix.org/biblioshiny/biblioshiny1.html) link takip edilebilir.
+Kurulum için [resmî yönergeler](https://www.bibliometrix.org/download/) takip edilebilir.
 
 1. R'yi indirin ve yükleyin: [Kapsamlı R Arşiv Ağı'ndan](https://cran.r-project.org/bin/windows/base/) R'yi indirin. İndirilen dosyaya çift tıklayın ve kurun (varsayılanları kabul edin).
 2. RStudio'yu İndirin ve Kurun: [RStudio Desktop](https://www.rstudio.com/products/rstudio/#rstudio-desktop)'ı indirin ve kurun. Open Source Edition veya RStudio Desktop Pro çalışacaktır.

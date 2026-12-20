@@ -99,6 +99,7 @@ DocLime, PDF belgelerinden ilgili verileri ve çözümleri hızlı ve kolay bir 
 DocLime, özellikle belge analizi ve bilgi çıkarma süreçlerini hızlandırmak isteyenler için kullanışlı bir araç olarak öne çıkıyor. Yapay zeka sayesinde, belgelerdeki verilere daha hızlı ve kolay bir şekilde erişmek mümkün olur.
 
 <video src="https://doclime.com/videos/doclime_4k.mp4" controls="controls" style="max-width: 90%;">
+</video>
 
 ## Docalysis
 [https://docalysis.com/](https://docalysis.com/)

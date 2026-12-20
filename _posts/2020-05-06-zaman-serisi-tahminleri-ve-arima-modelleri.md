@@ -36,7 +36,7 @@ Durağanlık zaman serisi analizlerinde önemli bir yer tutar. Çünkü durağan
 
 Şekilde 3 tip zaman serisi ortalama ve varyans değerlendirmesi var. Birinci grafikte ortalamaların belirli bir çerçeve içerisinde hareket etmiş. Burada hem ortalama hem de varyanslar durağan şekildedir. Ancak ortadaki grafikte ortalamanın değişken hareketler sergilemiş. Diğer grafikte de ortalama ve varyans ikisi birlikte durağan bir yapıda değil. Durağanlığın grafikler üzerinden görülebileceği gibi bazı testler ile de testi mümkündür. Örneğin Dickey-Fuller Testi durağanlığın test edilmesi için geliştirilmiştir. Ya da otokorelasyon fonksiyonu grafikleri de çizilerek durağanlık veya durağan olmayan yapı görülebilir. Durağanlık konusuna tahmin modellerinde tekrar geleceğiz. Tanımları kısaca gördükten sonra bir zaman serisi üzerinde bu tanımları ve zaman serisi analizlerini birlikte görelim.
 
-Uygulama için kullanılacak olan veri setini [şu adresten](https://drive.google.com/a/sakarya.edu.tr/file/d/1GkuXTBnNoS3SMZkTLHxRC9Ebxq4VmR-Q/view?usp=sharing) indirebirip Minitab ile açabilirsiniz. Stat>>Time Series>>Plot ile grafiğini çizelim.
+Bu uygulamada kullanılan özgün veri seti artık erişilebilir değil. Elinizdeki bir zaman serisi veri setini Minitab ile açıp Stat>>Time Series>>Plot ile grafiğini çizebilirsiniz; sonuçlar kullanılan verilere göre değişir.
 
 
 ![Image 3](https://miro.medium.com/v2/resize:fit:700/0*dZ-zABUF_fE5e9OL.png)
