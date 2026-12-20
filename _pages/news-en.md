@@ -1,10 +1,8 @@
 ---
-layout: default
-title: News
+layout: redirect
+title: Blog
 permalink: /en/news/
 lang: en
-nav_en: true
-nav_order: 4
+redirect: /blog/category/haberler/
+sitemap: false
 ---
-
-{% include news_archive.html %}

@@ -3,7 +3,7 @@ layout: default
 ---
 {% assign scholar_entry = page.entry %}
 {% assign scholar_language = scholar_entry.language | default: scholar_entry.langid | downcase %}
-{% if scholar_language == 'english' or scholar_language == 'en' %}
+{% if scholar_language == blank or scholar_language == 'english' or scholar_language == 'en' %}
   {% assign is_english = true %}
 {% else %}
   {% assign is_english = false %}
@@ -11,9 +11,19 @@ layout: default
 {% assign scholar_pdf = scholar_entry.pdf | default: scholar_entry.scholar_pdf %}
 {% assign scholar_doi = scholar_entry.doi | default: scholar_entry.DOI %}
 {% assign scholar_doi = scholar_doi | remove: 'https://doi.org/' | remove: 'http://doi.org/' | remove: 'https://dx.doi.org/' | remove: 'http://dx.doi.org/' %}
-{% assign scholar_publication_url = scholar_entry.url %}
-{% if scholar_doi %}
-  {% assign scholar_publication_url = scholar_doi | prepend: 'https://doi.org/' %}
+{% assign scholar_doi_url = scholar_doi | prepend: 'https://doi.org/' %}
+{% assign scholar_publication_url = scholar_entry.html | default: scholar_entry.url %}
+{% assign scholar_pdf_url = scholar_pdf %}
+{% if scholar_pdf %}
+  {% unless scholar_pdf contains '://' %}
+    {% if scholar_pdf contains '/assets/pdf/' %}
+      {% assign scholar_pdf_url = scholar_pdf | relative_url %}
+    {% elsif scholar_pdf contains 'assets/pdf/' %}
+      {% assign scholar_pdf_url = scholar_pdf | prepend: '/' | relative_url %}
+    {% else %}
+      {% assign scholar_pdf_url = scholar_pdf | prepend: '/assets/pdf/' | relative_url %}
+    {% endif %}
+  {% endunless %}
 {% endif %}
 
 <article class="publication-record">
@@ -55,22 +65,79 @@ layout: default
   </section>
   {% endif %}
 
+  {% if scholar_pdf or scholar_doi or scholar_entry.html or scholar_entry.url %}
   <nav class="publication-record__links" aria-label="{% if is_english %}Publication links{% else %}Yayın bağlantıları{% endif %}">
     {% if scholar_pdf %}
-      {% if scholar_pdf contains '://' %}
-        <a class="btn-solid" href="{{ scholar_pdf | escape }}" rel="noopener">
-          {% if is_english %}Full text (PDF){% else %}Tam metin (PDF){% endif %}
-        </a>
-      {% else %}
-        <a class="btn-solid" href="{{ scholar_pdf | prepend: '/assets/pdf/' | relative_url | escape }}" rel="noopener">
-          {% if is_english %}Full text (PDF){% else %}Tam metin (PDF){% endif %}
-        </a>
-      {% endif %}
+      <a class="btn-solid" href="{{ scholar_pdf_url | escape }}" target="_blank" rel="noopener noreferrer">
+        {% if is_english %}Full text (PDF){% else %}Tam metin (PDF){% endif %}
+      </a>
     {% endif %}
-    {% if scholar_publication_url %}
-    <a class="btn-solid" href="{{ scholar_publication_url | escape }}" rel="noopener">
-      {% if is_english %}Publisher / DOI{% else %}Yayıncı / DOI{% endif %}
-    </a>
+    {% if scholar_doi %}
+      <a class="btn-solid" href="{{ scholar_doi_url | escape }}" target="_blank" rel="noopener noreferrer">
+        DOI: {{ scholar_doi }}
+      </a>
+    {% endif %}
+    {% if scholar_entry.html %}
+      <a class="btn-solid" href="{{ scholar_publication_url | escape }}" target="_blank" rel="noopener noreferrer">
+        {% if is_english %}Publisher page{% else %}Yayıncı sayfası{% endif %}
+      </a>
+    {% elsif scholar_entry.url and scholar_doi == blank %}
+      <a class="btn-solid" href="{{ scholar_publication_url | escape }}" target="_blank" rel="noopener noreferrer">
+        {% if is_english %}Publication page{% else %}Yayın sayfası{% endif %}
+      </a>
     {% endif %}
   </nav>
+  {% endif %}
+
+    <section class="publication-record__citations" aria-labelledby="publication-citations-title">
+      <h2 id="publication-citations-title">{% if is_english %}Citation information{% else %}Atıf bilgileri{% endif %}</h2>
+
+      <div class="publication-citation" data-publication-citation>
+        <div class="publication-citation__heading">
+          <h3>APA</h3>
+          <button class="copy-publication-citation" type="button" aria-label="{% if is_english %}Copy APA citation{% else %}APA atıfını kopyala{% endif %}">
+            <i class="far fa-copy" aria-hidden="true"></i> {% if is_english %}Copy{% else %}Kopyala{% endif %}
+          </button>
+        </div>
+        <div class="publication-citation__text apa-citation">{{ page.reference }}</div>
+      </div>
+
+      {% capture ieee_citation -%}
+        {% if scholar_entry.author_array %}{% for author in scholar_entry.author_array %}{{ author.first }} {{ author.last }}{% unless forloop.last %}, {% endunless %}{% endfor %}{% elsif scholar_entry.editor_array %}{% for editor in scholar_entry.editor_array %}{{ editor.first }} {{ editor.last }}{% unless forloop.last %}, {% endunless %}{% endfor %}, eds.{% endif %}{% if scholar_entry.author_array or scholar_entry.editor_array %}, {% endif %}
+        "{{ scholar_entry.title }},"
+        {% if scholar_entry.journal %}{{ scholar_entry.journal }}{% elsif scholar_entry.booktitle %}in {{ scholar_entry.booktitle }}{% elsif scholar_entry.publisher %}{{ scholar_entry.publisher }}{% endif %}
+        {% if scholar_entry.volume %}, vol. {{ scholar_entry.volume }}{% endif %}
+        {% if scholar_entry.number %}, no. {{ scholar_entry.number }}{% endif %}
+        {% if scholar_entry.pages %}, pp. {{ scholar_entry.pages }}{% endif %}
+        {% if scholar_entry.year %}, {{ scholar_entry.year }}{% endif %}
+        {% if scholar_doi %}, doi: {{ scholar_doi }}{% endif %}.
+      {%- endcapture %}
+      <details class="publication-citation publication-citation--collapsed">
+        <summary>{% if is_english %}Show IEEE citation{% else %}IEEE atıfını göster{% endif %}</summary>
+        <div class="publication-citation__content" data-publication-citation>
+          <div class="publication-citation__heading">
+            <h3>IEEE</h3>
+            <button class="copy-publication-citation" type="button" aria-label="{% if is_english %}Copy IEEE citation{% else %}IEEE atıfını kopyala{% endif %}">
+              <i class="far fa-copy" aria-hidden="true"></i> {% if is_english %}Copy{% else %}Kopyala{% endif %}
+            </button>
+          </div>
+          <p class="publication-citation__text ieee-citation">{{ ieee_citation | normalize_whitespace | strip }}</p>
+        </div>
+      </details>
+
+      <details class="publication-citation publication-citation--collapsed">
+        <summary>{% if is_english %}Show BibTeX{% else %}BibTeX'i göster{% endif %}</summary>
+        <div class="publication-citation__content" data-publication-citation>
+          <div class="publication-citation__heading">
+            <h3>BibTeX</h3>
+            <button class="copy-publication-citation" type="button" aria-label="{% if is_english %}Copy BibTeX{% else %}BibTeX'i kopyala{% endif %}">
+              <i class="far fa-copy" aria-hidden="true"></i> {% if is_english %}Copy{% else %}Kopyala{% endif %}
+            </button>
+          </div>
+          <pre class="publication-citation__text bibtex-citation"><code>{{ scholar_entry.bibtex | hideCustomBibtex | escape }}</code></pre>
+        </div>
+      </details>
+      <p class="publication-copy-status" role="status" aria-live="polite" aria-atomic="true"></p>
+    </section>
 </article>
+<script src="{{ '/assets/js/publication-citations.js' | relative_url }}" defer></script>

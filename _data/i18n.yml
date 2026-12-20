@@ -1,6 +1,6 @@
 # UI strings. Look up with: site.data.i18n[lang].key
 en:
-  news: News
+  categories: Categories
   latest_posts: Latest posts
   selected_publications: Selected publications
   all_posts: Browse the blog (mostly Turkish)
@@ -19,7 +19,7 @@ en:
   updated_on: Updated on
   connect: Elsewhere
 tr:
-  news: Haberler
+  categories: Kategoriler
   latest_posts: Son yazılar
   selected_publications: Seçili yayınlar
   all_posts: Tüm yazılar

@@ -1,5 +1,5 @@
 ---
-layout: news
+layout: post
 lang: tr
 title: "ADEP kuraklık erken uyarı projesi desteklenmeye hak kazandı"
 title_en: "The ADEP drought early-warning project was awarded funding"
@@ -10,7 +10,10 @@ project_id: adep-drought-early-warning
 event_label: Destek kararı
 event_label_en: Funding awarded
 thumbnail: /assets/img/news/adep-kuraklik.webp
-permalink: /haberler/adep-kuraklik-erken-uyari-projesi/
+categories:
+  - Haberler
+redirect_from:
+  - /haberler/adep-kuraklik-erken-uyari-projesi/
 ---
 
 Sakarya ili için açıklanabilir yapay zekâ tabanlı kuraklık erken uyarı çerçevesi geliştirecek ADEP projesi desteklenmeye hak kazandı.

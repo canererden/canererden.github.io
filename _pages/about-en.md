@@ -15,7 +15,6 @@ profile:
   image_circular: false
   address: Sakarya University of Applied Sciences<br>Faculty of Technology, Block T3<br>Esentepe Campus, Serdivan / Sakarya, Türkiye
 
-news: true
 latest_posts: true
 selected_papers: false
 youtube: false

@@ -1,5 +1,5 @@
 ---
-layout: news
+layout: post
 lang: tr
 title: "TÜBİTAK 1001-UDAP QuakeMLab projesi tamamlandı"
 title_en: "The TÜBİTAK 1001-UDAP QuakeMLab project was completed"
@@ -10,7 +10,10 @@ project_id: quakemlab-earthquake-source-parameters
 event_label: Tamamlandı
 event_label_en: Completed
 thumbnail: /assets/img/news/udap-quakemlab.webp
-permalink: /haberler/udap-quakemlab-deprem-odak-parametreleri/
+categories:
+  - Haberler
+redirect_from:
+  - /haberler/udap-quakemlab-deprem-odak-parametreleri/
 ---
 
 QuakeMLab; sismik faz belirleme, deprem konumu ve büyüklüğünü hesaplama, sonuçları gerçek zamanlı yayımlama adımlarını bir araya getiren sistemiyle tamamlandı.

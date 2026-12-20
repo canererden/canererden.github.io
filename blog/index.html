@@ -31,6 +31,27 @@ pagination:
     </div>
   </header>
 
+  {% if site.categories.size > 0 %}
+  <section class="blog-topics blog-categories" aria-labelledby="blog-categories-title">
+    <div class="blog-section-heading">
+      <div>
+        <h2 id="blog-categories-title">{{ t.categories }}</h2>
+        <p>{% if lang == 'en' %}Browse posts by category.{% else %}Blog yazılarını kategorilerine göre keşfedin.{% endif %}</p>
+      </div>
+    </div>
+    <nav class="topic-nav" aria-label="{{ t.categories }}">
+      {% for category in site.categories %}
+        {% assign category_name = category | first %}
+        {% assign category_posts = category | last %}
+        <a class="topic-nav__item" href="{{ category_name | slugify | prepend: '/blog/category/' | append: '/' | relative_url }}" aria-label="{{ category_name }}: {{ category_posts.size }} {% if lang == 'en' %}posts{% else %}yazı{% endif %}">
+          <span>{{ category_name }}</span>
+          <span class="topic-nav__count" aria-hidden="true">{{ category_posts.size }}</span>
+        </a>
+      {% endfor %}
+    </nav>
+  </section>
+  {% endif %}
+
   {% if site.display_tags %}
   <section class="blog-topics" aria-labelledby="blog-topics-title">
     <div class="blog-section-heading">
