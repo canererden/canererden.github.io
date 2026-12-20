@@ -1,11 +1,24 @@
 {%- if paginator.total_pages > 1 -%}
+{% if page.lang == 'en' %}
+  {% assign newer_label = 'Newer posts' %}
+  {% assign older_label = 'Older posts' %}
+{% else %}
+  {% assign newer_label = 'Daha yeni yazılar' %}
+  {% assign older_label = 'Daha eski yazılar' %}
+{% endif %}
 <nav aria-label="{% if page.lang == 'en' %}Blog pagination{% else %}Blog sayfaları{% endif %}">
   <ul class="pagination pagination-lg justify-content-center">
     <li class="page-item {% unless paginator.previous_page %}disabled{% endunless %}">
       {% if paginator.previous_page %}
-        <a class="page-link" href="{{ paginator.previous_page_path | relative_url }}">{% if page.lang == 'en' %}Newer{% else %}Daha yeni yazılar{% endif %}</a>
+        <a class="page-link" href="{{ paginator.previous_page_path | relative_url }}" aria-label="{{ newer_label }}">
+          <span class="pagination-label">{{ newer_label }}</span>
+          <i class="fas fa-chevron-left pagination-icon" aria-hidden="true"></i>
+        </a>
       {% else %}
-        <span class="page-link" aria-disabled="true">{% if page.lang == 'en' %}Newer{% else %}Daha yeni yazılar{% endif %}</span>
+        <span class="page-link" aria-disabled="true" aria-label="{{ newer_label }}">
+          <span class="pagination-label">{{ newer_label }}</span>
+          <i class="fas fa-chevron-left pagination-icon" aria-hidden="true"></i>
+        </span>
       {% endif %}
     </li>
     {%- if paginator.page_trail -%}
@@ -17,9 +30,15 @@
     {%- endif -%}
     <li class="page-item {% unless paginator.next_page %}disabled{% endunless %}">
       {% if paginator.next_page %}
-        <a class="page-link" href="{{ paginator.next_page_path | relative_url }}">{% if page.lang == 'en' %}Older{% else %}Daha eski yazılar{% endif %}</a>
+        <a class="page-link" href="{{ paginator.next_page_path | relative_url }}" aria-label="{{ older_label }}">
+          <span class="pagination-label">{{ older_label }}</span>
+          <i class="fas fa-chevron-right pagination-icon" aria-hidden="true"></i>
+        </a>
       {% else %}
-        <span class="page-link" aria-disabled="true">{% if page.lang == 'en' %}Older{% else %}Daha eski yazılar{% endif %}</span>
+        <span class="page-link" aria-disabled="true" aria-label="{{ older_label }}">
+          <span class="pagination-label">{{ older_label }}</span>
+          <i class="fas fa-chevron-right pagination-icon" aria-hidden="true"></i>
+        </span>
       {% endif %}
     </li>
   </ul>
