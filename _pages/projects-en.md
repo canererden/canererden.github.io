@@ -2,6 +2,7 @@
 layout: page
 title: Projects
 permalink: /en/projects/
+description: International, TÜBİTAK and university-funded research projects involving Caner Erden in artificial intelligence, data science and other fields.
 nav_en: true
 nav_order: 2
 last_modified_at: 2026-12-15

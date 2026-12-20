@@ -29,7 +29,21 @@
       {%- when '/publications/', '/en/publications/' -%}{%- assign alt_en = '/en/publications/' -%}{%- assign alt_tr = '/publications/' -%}
       {%- when '/books/', '/en/books/' -%}{%- assign alt_en = '/en/books/' -%}{%- assign alt_tr = '/books/' -%}
       {%- when '/teaching/', '/en/teaching/' -%}{%- assign alt_en = '/en/teaching/' -%}{%- assign alt_tr = '/teaching/' -%}
+      {%- when '/projects/', '/en/projects/' -%}{%- assign alt_en = '/en/projects/' -%}{%- assign alt_tr = '/projects/' -%}
     {%- endcase -%}
+    {%- if page.publication_pagination and page.publication_page > 1 -%}
+      {%- capture alt_en -%}/en/publications/page/{{ page.publication_page }}/{%- endcapture -%}
+      {%- capture alt_tr -%}/publications/page/{{ page.publication_page }}/{%- endcapture -%}
+    {%- endif -%}
+    {%- if page.layout == 'project' and page.project_id -%}
+      {%- assign project_translations = site.projects | where: 'project_id', page.project_id -%}
+      {%- assign english_project = project_translations | where: 'lang', 'en' | first -%}
+      {%- assign turkish_project = project_translations | where: 'lang', 'tr' | first -%}
+      {%- if english_project and turkish_project -%}
+        {%- assign alt_en = english_project.url -%}
+        {%- assign alt_tr = turkish_project.url -%}
+      {%- endif -%}
+    {%- endif -%}
     {% if alt_en and alt_tr %}
     <link rel="alternate" hreflang="en" href="{{ alt_en | absolute_url }}">
     <link rel="alternate" hreflang="tr" href="{{ alt_tr | absolute_url }}">

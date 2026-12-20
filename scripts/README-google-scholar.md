@@ -31,7 +31,9 @@ schema.org metadata'sını aynı kayıttan üretir.
 Bir kayıt yalnızca başlık, yıl ve en az bir yazarı varsa; ayrıca özeti veya
 Scholar için onaylanmış PDF'si mevcutsa indekslenebilir. Scholar PDF'si
 `scholar_pdf` alanıyla belirtilmeli, yerel dosya `assets/pdf/` altında
-bulunmalı ve 5 MB'ı aşmamalıdır. Yayındaki eski `pdf` alanı kullanıcıya
+bulunmalı ve 5 MB'ı aşmamalıdır. Sadece dosya adı yazılır; derleme sırasında
+PDF yayın sayfasının kendi dizinine de kopyalanır ve `citation_pdf_url` bu
+kopyayı gösterir. Yayındaki eski `pdf` alanı kullanıcıya
 indirme bağlantısı verir; tek başına Scholar PDF'si olarak beyan edilmez.
 Bu alanlardan biri eksikse sayfa `noindex, follow` alır. Eksik yayın bilgisini
 veya özeti tahmin ederek tamamlamayın; yayıncı/yazar kaynağından doğrulayın.
@@ -55,7 +57,8 @@ citation_publication_date: 2026        # yıl veya yyyy/aa
 citation_type:         Report          # Book | Report | Thesis | Article
 citation_language:     tr
 citation_keywords:     "a; b; c"
-citation_pdf_url:      /assets/pdf/dosya.pdf   # Scholar'ın indekslediği tam metin
+citation_pdf_url:      /sayfa/dosya.pdf        # sayfanın alt dizinindeki tam metin
+scholar_pdf_file:      dosya.pdf               # kaynak: assets/pdf/dosya.pdf
 citation_abstract:     "Bir paragraf özet."
 citation_abstract_html_url: /sayfa/
 
@@ -68,70 +71,33 @@ citation_firstpage:, citation_lastpage:                   # makale
 citation_doi:
 ```
 
-`citation_pdf_url` verildiğinde `citation_fulltext_world_readable` da basılır ve
-ders sayfalarında (`_layouts/course.html`) künyeli bir indirme kartı görünür.
+`scholar_pdf_file` kullanıldığında derleme, kaynak PDF'yi sayfanın kendi
+dizinine kopyalar. `citation_pdf_url` aynı kopyayı göstermelidir; CI dosyanın
+varlığını, boyutunu, dizinini ve sayfadaki bağlantısını denetler. Yalnızca
+yayınlama hakkınız olan, metni aranabilir tam metinleri kullanın.
+`citation_pdf_url` verildiğinde künyeli bir indirme kartı da görünür.
 
 Ders notu için hazır şablon: `_teaching/TEMPLATE.md`.
 
-## Açık web kitabını Scholar'a hazırlamak
+## Açık web kitabı
 
 Kitap ayrı bir depoda: `github.com/canererden/veri-analizi-python` (dal: `master`),
 Jupyter Book ile üretiliyor ve `canererden.com/veri-analizi-python/` altında
 yayınlanıyor.
 
-**1. PDF üret ve yayına koy**
+Bu depodaki `/kitaplar/veri-analizi-python/` sayfası künye ve özeti sunar.
+Kaynak PDF `assets/pdf/veri-analizi-python.pdf` dosyasıdır; derleme onu
+kitap sayfasının altına da yerleştirir. İnternet kitabının kendisi ayrı depoda
+kalmaya devam eder. Google Scholar'ın bir kitabı kabul edeceği veya belirli bir
+sürede indeksleyeceği garanti değildir.
 
-```bash
-jupyter-book build . --builder pdflatex
-mkdir -p _static
-cp _build/latex/book.pdf _static/veri-analizi-python.pdf
-```
+## Yayın sonrası kontrol
 
-`_static/` içeriği siteyle birlikte yayınlanır; dosya
-`https://canererden.com/veri-analizi-python/_static/veri-analizi-python.pdf`
-adresinden erişilebilir olur.
-
-**2. Citation etiketlerini ekle**
-
-Tercih edilen yol, etiketleri yalnızca kitabın giriş sayfasına koymaktır — böylece
-Scholar tek bir eser görür. `intro.md` dosyasının en başına:
-
-```yaml
----
-myst:
-  html_meta:
-    "citation_title": "Veri Analizi için Python Kütüphaneleri"
-    "citation_author": "Erden, Caner"
-    "citation_publication_date": "2023"
-    "citation_language": "tr"
-    "citation_publisher": "Caner Erden"
-    "citation_keywords": "veri analizi; Python; NumPy; Pandas; Matplotlib; scikit-learn"
-    "citation_abstract_html_url": "https://canererden.com/veri-analizi-python/intro.html"
-    "citation_pdf_url": "https://canererden.com/veri-analizi-python/_static/veri-analizi-python.pdf"
-    "citation_fulltext_world_readable": ""
----
-```
-
-Tüm sayfalara birden eklemek isterseniz aynı sözlük `_config.yml` içinde de
-tanımlanabilir:
-
-```yaml
-sphinx:
-  config:
-    myst_html_meta:
-      "citation_title": "Veri Analizi için Python Kütüphaneleri"
-      # ... aynı alanlar
-```
-
-`myst_html_meta` anahtarı MyST-Parser'ın belgelenmiş seçeneğidir; sayfa bazlı
-karşılığı front matter'daki `myst.html_meta`'dır. Eski bir MyST sürümü
-kullanıyorsanız front matter biçimi farklı olabilir — derledikten sonra
-`intro.html` kaynağında `citation_title` etiketinin göründüğünü doğrulayın.
-
-**3. Doğrula**
-
-Yayına aldıktan sonra sayfa kaynağında etiketlerin bulunduğunu kontrol edin, sonra
-Scholar'ın taraması için birkaç hafta bekleyin.
+Google Search Console'da alan adını doğrulayın, `sitemap.xml` gönderin ve
+URL Denetimi ile önemli sayfaları kontrol edin. Scholar ayrı bir hizmettir;
+Search Console'a sitemap göndermek Scholar'da indekslenmeyi garanti etmez.
+Sayfalarda eksik özetleri yalnızca güvenilir bir kaynaktan ve kullanım hakkını
+gözeterek tamamlayın; tarama ve indekslenme kararları Google'a aittir.
 
 ## Kitaplar için gerçek yol
 

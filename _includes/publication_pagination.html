@@ -1,0 +1,26 @@
+{% if page.publication_pages > 1 %}
+  {% assign publication_base = '/publications/' %}
+  {% assign is_english = false %}
+  {% if page.url contains '/en/' %}
+    {% assign publication_base = '/en/publications/' %}
+    {% assign is_english = true %}
+  {% endif %}
+  <nav class="publication-pagination" aria-label="{% if is_english %}Publication pages{% else %}Yayın sayfaları{% endif %}">
+    <ul class="pagination">
+      {% for number in (1..page.publication_pages) %}
+        {% if number == 1 %}
+          {% assign page_path = publication_base %}
+        {% else %}
+          {% capture page_path %}{{ publication_base }}page/{{ number }}/{% endcapture %}
+        {% endif %}
+        <li class="page-item{% if number == page.publication_page %} active{% endif %}">
+          {% if number == page.publication_page %}
+            <span class="page-link" aria-current="page">{{ number }}</span>
+          {% else %}
+            <a class="page-link" href="{{ page_path | relative_url }}" aria-label="{% if is_english %}Page{% else %}Sayfa{% endif %} {{ number }}">{{ number }}</a>
+          {% endif %}
+        </li>
+      {% endfor %}
+    </ul>
+  </nav>
+{% endif %}

@@ -2,6 +2,7 @@
 layout: page
 title: Projeler
 permalink: /projects/
+description: Caner Erden'in yapay zekâ, veri bilimi ve diğer alanlarda yer aldığı uluslararası, TÜBİTAK ve üniversite destekli araştırma projeleri.
 nav: true
 nav_order: 2
 last_modified_at: 2026-12-15

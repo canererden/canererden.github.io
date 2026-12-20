@@ -2757,6 +2757,15 @@ h2.year {
   color: var(--global-text-color);
 }
 
+.publication-pagination {
+  margin: 2rem 0;
+
+  .pagination {
+    flex-wrap: wrap;
+    gap: 0.4rem 0;
+  }
+}
+
 .publication-record {
   max-width: 64rem;
   margin: 0 auto 4rem;

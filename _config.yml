@@ -244,6 +244,10 @@ defaults:
       path: "assets"
     values:
       sitemap: false
+  - scope:
+      path: "google07ab5e019a240a55.html"
+    values:
+      sitemap: false
   # Content language defaults. Individual files may override with `lang:`.
   - scope:
       path: ""
