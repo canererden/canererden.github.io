@@ -6,7 +6,7 @@
   {% assign newer_label = 'Daha yeni yazılar' %}
   {% assign older_label = 'Daha eski yazılar' %}
 {% endif %}
-<nav aria-label="{% if page.lang == 'en' %}Blog pagination{% else %}Blog sayfaları{% endif %}">
+<nav id="blog-pagination" aria-label="{% if page.lang == 'en' %}Blog pagination{% else %}Blog sayfaları{% endif %}">
   <ul class="pagination pagination-lg justify-content-center">
     <li class="page-item {% unless paginator.previous_page %}disabled{% endunless %}">
       {% if paginator.previous_page %}
