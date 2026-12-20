@@ -1819,9 +1819,17 @@ pre {
   a {
     display: inline-block;
     color: var(--global-text-color-light);
+    transition: color 0.18s ease;
 
     &:hover {
       color: var(--global-theme-color);
+    }
+
+    &:focus-visible {
+      color: var(--global-theme-color);
+      outline: 2px solid var(--global-theme-color);
+      outline-offset: 3px;
+      border-radius: 2px;
     }
   }
 }
