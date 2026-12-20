@@ -96,8 +96,11 @@ sürede indeksleyeceği garanti değildir.
 Google Search Console'da alan adını doğrulayın, `sitemap.xml` gönderin ve
 URL Denetimi ile önemli sayfaları kontrol edin. Scholar ayrı bir hizmettir;
 Search Console'a sitemap göndermek Scholar'da indekslenmeyi garanti etmez.
-Sayfalarda eksik özetleri yalnızca güvenilir bir kaynaktan ve kullanım hakkını
-gözeterek tamamlayın; tarama ve indekslenme kararları Google'a aittir.
+Scholar, yalnızca kısa tanıtım metinleri yerine erişilebilir tam metin veya
+yazarın yazdığı eksiksiz özeti ister. Mevcut kısa özetleri yayın kayıtlarıyla
+tek tek karşılaştırın; eksik özetleri yalnızca güvenilir bir kaynaktan ve
+kullanım hakkını gözeterek tamamlayın. Tarama ve indekslenme kararları
+Google'a aittir.
 
 ## Kitaplar için gerçek yol
 
