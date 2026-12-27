@@ -2,9 +2,9 @@
 layout: post
 lang: tr
 title: "Akademisyenler için Kullanışlı Claude Yetenekleri (Skills)"
-description: Literatür taraması, kaynakça kontrolü, analiz kodu ve makale yazımında işe yarayan Claude yeteneklerini, her birinin çıktısını nasıl denetlediğimle birlikte anlatıyorum; sonunda ilk yazacağım iddia denetimi yeteneğini paylaşıyorum.
+description: Akademik çalışma için Claude yeteneklerini nasıl kurduğumu ve kullandığımı adım adım anlatıyorum. GitHub bağlantısından eğik çizgi menüsüne kurulum, örnek istemler ve çıktıyı denetleme yolları.
 date: 2026-12-27 10:00:00 +0300
-last_modified_at: 2026-12-27 10:00:00 +0300
+last_modified_at: 2026-12-28 00:55:00 +0300
 author: Caner Erden
 categories:
 - Yapay Zekâ
@@ -15,7 +15,7 @@ tags:
 - literatür taraması
 - akademik yazım
 - makine öğrenmesi
-keywords: Claude skills, Claude yetenekleri, Claude Code, akademik yapay zekâ, literatür taraması, kaynakça kontrolü, OpenAlex, veri sızıntısı, iddia denetimi
+keywords: Claude skills, Claude yetenekleri, Claude Code, akademik yapay zekâ, literatür taraması, kaynakça kontrolü, OpenAlex, veri sızıntısı, iddia denetimi, yetenek kurulumu, grammar-check, Skillink
 permalink: /akademisyenler-icin-claude-skills/
 thumbnail: /assets/img/blog/akademisyenler-icin-claude-skills.webp
 ---
@@ -24,7 +24,7 @@ thumbnail: /assets/img/blog/akademisyenler-icin-claude-skills.webp
 
 Bir *yetenek* (skill), belirli bir işin nasıl yapılacağını Claude'a anlatan ve tekrar tekrar kullanılabilen bir talimat paketidir. Pakete örnekler ve gerektiğinde çalıştırılacak betikler de eklenebilir. Böylece aynı işi her seferinde baştan anlatmak yerine, bir kez iyi tarif edip sonraki çalışmalarda aynı standartla tekrarlayabilirsiniz.
 
-Aşağıdaki seçkide tek tek yeteneklerle bunları bir arada sunan koleksiyonları birlikte ele aldım. Bağlantılar ağırlıklı olarak **Claude Code** kullanan araştırmacılara yönelik.
+Aşağıdaki seçkide tek tek yeteneklerle bunları bir arada sunan koleksiyonları birlikte ele aldım. Çoğunu hem Claude uygulamasında hem de **Claude Code** içinde kullanabilirsiniz. Önce bunları nasıl kurduğumu ve çağırdığımı, sonra çıktılarını nasıl denetlediğimi anlatıyorum.
 
 "Kullanışlı" derken üç ölçütü esas aldım:
 
@@ -38,6 +38,73 @@ Aşağıdaki seçkide tek tek yeteneklerle bunları bir arada sunan koleksiyonla
 | Kaynakçayı düzenlemek | Scholar Kit içindeki `doi-bibtex` ve `check-refs` | Yayın kaydıyla eşleşmeyen künyeler |
 | Bilimsel analiz için uygun araçları seçmek | [K-Dense Scientific Agent Skills](https://github.com/K-Dense-AI/scientific-agent-skills) | İnceleyip yeniden çalıştırabileceğim analiz kodu |
 | Deneylerle makale taslağını birlikte takip etmek | [Claude Scholar](https://github.com/Galaxy-Dawn/claude-scholar) | Deney kaydı, sonuç tablosu ve metin arasındaki tutarlılık |
+| Metnin dilini düzeltmek | [PM Skills](https://github.com/phuryn/pm-skills) içindeki `grammar-check` | Önerilerin iddiayı değiştirip değiştirmediği |
+
+## Önce kurulum: GitHub bağlantısından `/` menüsüne
+
+Yetenekler GitHub'da duran klasörlerdir. Onları kurmak için terminal bilmeniz gerekmiyor. Ben kurulumu doğrudan Claude'la sohbet ederek yaptım ve dört adım sürdü:
+
+![Dört adımda kurulum: bağlantıyı verin, inceletip paketletin, kartı kabul edin, eğik çizgi ile çağırın](/assets/img/blog/claude-skills-kurulum-akisi.webp){: .img-fluid .rounded .mb-4}
+
+**Adım 1: Bağlantıyı verin.** Kurmak istediğiniz deponun adresini sohbete yapıştırın. Benim ilk mesajım tek satırdı: "https://github.com/yy/scholar-kit bunu kuralım". Siz daha açık yazabilirsiniz:
+
+> https://github.com/yy/scholar-kit deposunu incele. İçinde hangi yetenekler var, betikleri ne yapıyor, verim nereye gidiyor? Sorun yoksa içeriğini değiştirmeden tek bir eklenti dosyası olarak paketle ve bana gönder.
+
+**Adım 2: İnceleme sonucunu okuyun.** Bir yetenek bilgisayarda betik çalıştırabilir. Bu yüzden Claude'un ne bulduğunu okumadan kurmayın. Büyük koleksiyonlarda hepsini de istemeyin. K-Dense'te 177 yetenek var, ben 14 tanesini aldım. İstemek için şu cümle yeterli:
+
+> Bu koleksiyondan yalnızca zaman serisi, optimizasyon ve makine öğrenmesiyle ilgili yetenekleri seç. Bende zaten olanlarla çakışanları alma.
+
+**Adım 3: Kartı kabul edin.** Claude sohbete `.plugin` uzantılı bir dosya gönderir. Dosyanın kartını açıp eklentiyi kabul edin. Tek dosyalık küçük yeteneklerde eklenti yerine kaydetme düğmesi olan bir kart çıkar. `grammar-check` yeteneğini böyle ekledim ve kaydetmeden önce akademik metne uyarlattım.
+
+**Adım 4: Yeni bir sohbet açın ve `/` yazın.** Yeteneğin adını yazmaya başlayınca listede görünür. Örneğin `/gram` yazınca `grammar-check` çıkar.
+
+### "Kurdum ama listede çıkmıyor"
+
+Bu sorunu ben de yaşadım. `grammar-check` yeteneğini kurduğumu sanıyordum, fakat Claude'da `/gram` yazınca hiçbir şey çıkmadı. Nedeni basitti: Her uygulama yetenekleri başka bir yerde arıyor. Ben yeteneği başka araçların klasörüne kurmuştum.
+
+| Nerede kullanacaksınız? | Yetenek nerede durmalı? | Nasıl eklenir? |
+|---|---|---|
+| Claude uygulaması | Claude hesabınızda | Sohbetteki eklenti veya yetenek kartıyla |
+| Claude Code | `~/.claude/skills` klasöründe | [Skillink]({{ '/skillink-kurulum-rehberi/' | relative_url }}) ile ya da eklenti komutuyla |
+| Codex, Gemini CLI, Copilot, Pi | `~/.agents/skills` klasöründe | [Skillink]({{ '/skillink-kurulum-rehberi/' | relative_url }}) ile |
+
+Yalnızca Claude uygulamasını kullanıyorsanız ilk satır size yeter. Birden fazla araç kullanıyorsanız Skillink aynı yetenekleri tek yerden hepsine bağlar.
+
+## Kurduktan sonra nasıl kullanıyorum?
+
+İki yol var. İkisi de aynı sonucu verir.
+
+**Adıyla çağırmak.** Hangi yeteneği istediğinizi biliyorsanız en kesin yol budur:
+
+> /grammar-check Aşağıdaki özeti incele. Amaç: hakemli bir dergi makalesi. Metni yeniden yazma, yalnızca hataları listele.
+
+**Günlük dille istemek.** Adını hatırlamıyorsanız işi tarif edin. Claude, yeteneklerin açıklamalarına bakıp uygun olanı seçer:
+
+> Bu makaledeki kaynakların gerçekten var olup olmadığını kontrol et.
+
+Yanıtın başında hangi yeteneği kullandığını yazmasını isteyebilirsiniz. Böylece beklediğiniz yetenek devreye girmediyse hemen fark edersiniz.
+
+### Bir makale için önerdiğim sıra
+
+| Sıra | İş | Yetenek |
+|---|---|---|
+| 1 | Araştırma sorusunu netleştirmek | `research-ideation` |
+| 2 | Makale aramak | `openalex` veya `paper-lookup` |
+| 3 | Sonuçları çözümlemek | `results-analysis` |
+| 4 | İddiaları denetlemek | `paper-self-review` |
+| 5 | Dili düzeltmek | `grammar-check` |
+| 6 | Kaynakları doğrulamak | `check-refs` |
+| 7 | Göndermeden önce son kontrol | `presubmit-checks` |
+| 8 | Hakeme yanıt yazmak | `review-response` |
+
+Hepsini tek mesajda istemeyin. Her adımın çıktısını okuyup onayladıktan sonra bir sonrakine geçin. Dil düzeltmesinin iddia denetiminden sonra gelmesi de bilinçli bir tercih: Çıkaracağınız bir cümlenin dilini düzeltmek zaman kaybıdır.
+
+### İki küçük uyarı
+
+- **İnternet izni:** `openalex`, `check-refs` ve `doi-bibtex` akademik sitelere bağlanır. Claude "bu adrese erişemiyorum" derse Settings > Capabilities bölümünden izin vermeniz gerekir. Adres listesi [Scholar Kit rehberinde]({{ '/scholar-kit-kullanma-rehberi/' | relative_url }}).
+- **Güncelleme:** Claude'a paketlettiğiniz eklenti, o günkü sürümde kalır. Yenilemek için aynı bağlantıyı tekrar verip güncel paketi isteyin.
+
+Kurulum bu kadar. Aşağıdaki dört bölümde asıl önemli kısma, yani çıktıyı nasıl denetleyeceğinize geçiyorum.
 
 ## 1. Literatür taramasında önce kaçırdığınız makaleyi arayın
 
@@ -117,3 +184,11 @@ Bu talimatı ilk kez denerken yazının başındaki kestirimci bakım örneğini
 Yetenekler işi hızlandırır; ancak asıl kazanç, her seferinde aynı kontrolleri unutmadan uygulayabilmektir. Bir yeteneği değerlendirirken "ne kadar şey üretiyor?" sorusundan çok "ürettiğini neye dayanarak kontrol edebiliyorum?" sorusunu sormayı öneriyorum. Kendi alanınızda en sık tekrarladığınız ve hatasını en geç fark ettiğiniz işi seçip ilk yeteneğinizi oradan başlatabilirsiniz.
 
 Akademik çalışmalarda yapay zekâ kullanımına dair daha kapsamlı bir kurulum rehberi için [2026'da Akademik Çalışmalar için Kişisel Yapay Zekâ Araştırma Ortamı]({{ '/2026-yapay-zeka-modelleri-akademik-calisma/' | relative_url }}) yazıma göz atabilirsiniz.
+
+Bu yazıda geçen yeteneklerin ayrıntılı rehberleri:
+
+- [Scholar Kit: kaynakça, LaTeX ve gönderim için 13 yetenek]({{ '/scholar-kit-kullanma-rehberi/' | relative_url }})
+- [K-Dense: veri bilimi için 14 yetenek]({{ '/k-dense-bilimsel-yetenekler/' | relative_url }})
+- [Claude Scholar: fikirden hakem yanıtına 12 yetenek]({{ '/claude-scholar-rehberi/' | relative_url }})
+- [grammar-check: metni yeniden yazdırmadan düzeltmek]({{ '/grammar-check-rehberi/' | relative_url }})
+- [Skillink: yetenekleri birden fazla araca bağlamak]({{ '/skillink-kurulum-rehberi/' | relative_url }})
