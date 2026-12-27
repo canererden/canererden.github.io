@@ -17,7 +17,10 @@ tags:
 - makine öğrenmesi
 keywords: Claude skills, Claude yetenekleri, Claude Code, akademik yapay zekâ, literatür taraması, kaynakça kontrolü, OpenAlex, veri sızıntısı, iddia denetimi
 permalink: /akademisyenler-icin-claude-skills/
+thumbnail: /assets/img/blog/akademisyenler-icin-claude-skills.webp
 ---
+
+![Akademisyenler için kullanışlı Claude yetenekleri](/assets/img/blog/akademisyenler-icin-claude-skills.webp){: .img-fluid .rounded .mb-4}
 
 Bir *yetenek* (skill), belirli bir işin nasıl yapılacağını Claude'a anlatan ve tekrar tekrar kullanılabilen bir talimat paketidir. Pakete örnekler ve gerektiğinde çalıştırılacak betikler de eklenebilir. Böylece aynı işi her seferinde baştan anlatmak yerine, bir kez iyi tarif edip sonraki çalışmalarda aynı standartla tekrarlayabilirsiniz.
 
