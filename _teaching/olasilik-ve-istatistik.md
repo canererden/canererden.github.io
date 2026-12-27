@@ -2,6 +2,8 @@
 layout: course
 title: Olasılık ve İstatistik
 title_en: Probability and Statistics
+ders_kodu: "TKN 227"
+description_en: "An applied introduction to basic statistical techniques, probability and the analysis of relationships between variables."
 description: "TKN 227 - Temel istatistiksel teknikler, olasılık hesapları ve değişkenler arası ilişkilerin analizine yönelik uygulamalı bir giriş."
 category: Lisans
 permalink: /teaching/olasilik-ve-istatistik

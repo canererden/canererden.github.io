@@ -21,7 +21,7 @@
     {%- if site.title == "blank" -%}
         {%- capture title -%}{{ site.first_name }} {{ site.middle_name }} {{ site.last_name }}{%- endcapture -%}
     {%- else -%}
-        {%- capture title -%}{{ site.title }}{%- endcapture -%}
+        {%- capture title -%}{%- if page.lang == 'en' or page.url == '/' or page.url contains '/en/' -%}{{ site.title_en | default: site.title }}{%- else -%}{{ site.title }}{%- endif -%}{%- endcapture -%}
     {%- endif -%}
     {% if page.url == '/blog/index.html' %}
         {{ site.blog_nav_title }} | {{ title }}
@@ -93,9 +93,19 @@
     <meta property="og:title" content="{%- if page.entry.title -%}{{ page.entry.title | replace: '&amp;', '&' | escape }} | {{ title }}{%- elsif page.citation_title -%}{{ page.citation_title | replace: '&amp;', '&' | escape }} | {{ title }}{%- elsif page.title -%}{{ page.title | escape }} | {{ title }}{%- else -%}{{ title }}{%- endif -%}" />
     <meta property="og:url" content="{{ page.url | prepend: site.baseurl | prepend: site.url | remove_first: 'index.html' }}" />
     <meta property="og:description" content="{{ meta_description | strip_html | normalize_whitespace | truncate: 250 | escape }}" />
-    {% if page.og_image or site.og_image -%}
-    <meta property="og:image" content="{%- if page.og_image -%}{{ page.og_image | absolute_url }}{%- else -%}{{ site.og_image | absolute_url }}{%- endif -%}" />
-    <meta property="og:image:alt" content="{{ site.first_name }} {{ site.last_name }}" />
+    {%- comment -%}
+      Share image: explicit og_image, then the page thumbnail, then the site default.
+      Some networks do not preview WebP, so a JPG with the same name is preferred when it exists.
+    {%- endcomment -%}
+    {%- assign share_image = page.og_image | default: page.thumbnail | default: site.og_image -%}
+    {%- if share_image contains '.webp' -%}
+      {%- assign share_image_jpg = share_image | replace: '.webp', '.jpg' -%}
+      {%- assign share_image_file = site.static_files | where: 'path', share_image_jpg | first -%}
+      {%- if share_image_file -%}{%- assign share_image = share_image_jpg -%}{%- endif -%}
+    {%- endif %}
+    {% if share_image -%}
+    <meta property="og:image" content="{{ share_image | absolute_url }}" />
+    <meta property="og:image:alt" content="{% if page.og_image or page.thumbnail %}{{ page.title | escape }}{% else %}{{ site.first_name }} {{ site.last_name }}{% endif %}" />
     {%- endif %}
     {%- assign metadata_lang = page.lang | default: page.entry.language | default: page.entry.langid -%}
     {%- unless metadata_lang -%}
@@ -114,8 +124,8 @@
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="{%- if page.entry.title -%}{{ page.entry.title | replace: '&amp;', '&' | escape }}{%- elsif page.citation_title -%}{{ page.citation_title | replace: '&amp;', '&' | escape }}{%- elsif page.title -%}{{ page.title | escape }}{%- else -%}{{ title }}{%- endif -%}" />
     <meta name="twitter:description" content="{{ meta_description | strip_html | normalize_whitespace | truncate: 250 | escape }}" />
-    {% if page.og_image or site.og_image -%}
-    <meta name="twitter:image" content="{%- if page.og_image -%}{{ page.og_image | absolute_url }}{%- else -%}{{ site.og_image | absolute_url }}{%- endif -%}" />
+    {% if share_image -%}
+    <meta name="twitter:image" content="{{ share_image | absolute_url }}" />
     {%- endif %}
     {% if site.twitter_username -%}
     <meta name="twitter:site" content="@{{ site.twitter_username }}" />
@@ -267,7 +277,7 @@
         "@type": "Person",
         "@id": {{ site.url | append: '/#person' | jsonify }},
         "name": "Caner Erden",
-        "honorificPrefix": "Doç. Dr.",
+        "honorificPrefix": "{% if page.url == '/' %}Assoc. Prof. Dr.{% else %}Doç. Dr.{% endif %}",
         "jobTitle": "Associate Professor",
         "worksFor": {
           "@type": "CollegeOrUniversity",

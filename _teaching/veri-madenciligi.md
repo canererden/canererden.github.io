@@ -4,6 +4,7 @@ ders_kodu: "BIL 018"
 ders_linki: "https://ebs.bys.subu.edu.tr/DersDetay?bi=517&pi=519&ay=34&di=14328&ic=&ad=17002"
 title: Veri Madenciliği
 title_en: Data Mining
+description_en: "Finding meaningful patterns in data with statistical methods, machine learning and neural networks."
 description: "BIL 018 - Veri tabanlarından anlamlı bilgi keşfi; istatistiksel yöntemler, makine öğrenmesi ve yapay sinir ağlarıyla uygulamalı analizler."
 #img: assets/img/veri_madenciligi.jpg
 category: Lisans

@@ -2,6 +2,7 @@
 layout: course
 title: İstatistikte Bilgisayar Uygulamaları
 title_en: Computer Applications in Statistics
+description_en: "Carrying out statistical analyses on the computer with Minitab."
 description: İstatistiksel analizlerin Minitab ile bilgisayar ortamında uygulanması
 category: Lisans
 permalink: /teaching/istatistikte-bilgisayar-uygulamalari

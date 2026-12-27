@@ -2,6 +2,7 @@
 en:
   categories: Categories
   latest_posts: Latest posts
+  highlights: Selected work
   selected_publications: Selected publications
   all_posts: Browse the blog (mostly Turkish)
   all_publications: All publications
@@ -21,6 +22,7 @@ en:
 tr:
   categories: Kategoriler
   latest_posts: Son yazılar
+  highlights: Öne çıkan çalışmalar
   selected_publications: Seçili yayınlar
   all_posts: Tüm yazılar
   all_publications: Tüm yayınlar

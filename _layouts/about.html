@@ -4,6 +4,8 @@ layout: default
 
 {%- assign lang = page.lang | default: 'tr' -%}
 {%- assign t = site.data.i18n[lang] -%}
+{%- assign home_title = site.title -%}
+{%- if lang == 'en' and site.title_en -%}{%- assign home_title = site.title_en -%}{%- endif -%}
 {%- if lang == 'en' -%}
   {%- assign blog_url = '/blog/' -%}
   {%- assign pubs_url = '/en/publications/' -%}
@@ -15,7 +17,7 @@ layout: default
 <div class="post">
   <header class="post-header">
     <h1 class="post-title">
-      {% if site.title == "blank" -%}<span class="font-weight-bold">{{ site.first_name }}</span> {{ site.middle_name }} {{ site.last_name }}{%- else -%}{{ site.title }}{%- endif %}
+      {% if site.title == "blank" -%}<span class="font-weight-bold">{{ site.first_name }}</span> {{ site.middle_name }} {{ site.last_name }}{%- else -%}{{ home_title }}{%- endif %}
     </h1>
     <p class="desc">{{ page.subtitle }}</p>
   </header>
@@ -30,10 +32,13 @@ layout: default
         {% else %}
           {%- assign profile_image_class = "img-fluid z-depth-1 rounded" -%}
         {% endif %}
-        {% include figure.html path=profile_image_path class=profile_image_class alt=site.title -%}
+        {% include figure.html path=profile_image_path class=profile_image_class alt=home_title -%}
       {% endif -%}
       {%- if page.profile.address %}
       <div class="address">{{ page.profile.address }}</div>
+      {%- endif %}
+      {%- if site.email %}
+      <div class="address profile__email"><a href="mailto:{{ site.email }}">{{ site.email }}</a></div>
       {%- endif %}
     </div>
     {%- endif %}
@@ -53,6 +58,11 @@ layout: default
       </div>
       {%- include selected_papers.html %}
     </section>
+    {%- endif %}
+
+    <!-- Highlights -->
+    {% if page.highlights -%}
+    {% include home_highlights.html %}
     {%- endif %}
 
     <!-- Latest posts -->

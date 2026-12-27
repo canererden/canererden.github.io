@@ -6,17 +6,18 @@
   <div class="teach-card__body">
     <div class="teach-card__meta">
       {%- if project.ders_kodu %}<span class="teach-card__code">{{ project.ders_kodu }}</span>{% endif -%}
-      {%- if project.category %}<span class="teach-card__level">{{ project.category }}</span>{% endif -%}
+      {%- if project.category %}<span class="teach-card__level">{% if is_en and project.category == 'Lisans' %}Undergraduate{% elsif is_en and project.category == 'Lisansüstü' %}Graduate{% else %}{{ project.category }}{% endif %}</span>{% endif -%}
     </div>
     <h3 class="entry-card__title">
       <a class="stretched-link" href="{% if project.redirect %}{{ project.redirect }}{% else %}{{ project.url | relative_url }}{% endif %}">
         {% if is_en and project.title_en %}{{ project.title_en }}{% else %}{{ project.title }}{% endif %}
       </a>
     </h3>
-    <p class="entry-card__excerpt">{{ project.description | strip_html | truncatewords: 24 }}</p>
+    <p class="entry-card__excerpt">{% if is_en and project.description_en %}{{ project.description_en | strip_html }}{% else %}{{ project.description | strip_html | truncatewords: 24 }}{% endif %}</p>
     <div class="entry-card__footer">
       {%- assign teaching_provider = project.university | default: project.venue -%}
-      {%- if teaching_provider %}<span>{{ teaching_provider | truncate: 32 }}</span>{% else %}<span></span>{% endif %}
+      {%- if is_en and teaching_provider == 'Sakarya Uygulamalı Bilimler Üniversitesi' -%}{%- assign teaching_provider = 'Sakarya University of Applied Sciences' -%}{%- elsif is_en and teaching_provider == 'Sakarya Üniversitesi' -%}{%- assign teaching_provider = 'Sakarya University' -%}{%- endif -%}
+      {%- if teaching_provider %}<span>{{ teaching_provider }}</span>{% else %}<span></span>{% endif %}
       <span class="link-arrow">{% if is_en %}View details{% else %}İncele{% endif %} <i class="fas fa-arrow-right" aria-hidden="true"></i></span>
     </div>
   </div>

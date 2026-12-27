@@ -110,7 +110,7 @@ layout: default
             <i class="far fa-copy" aria-hidden="true"></i> {% if is_english %}Copy{% else %}Kopyala{% endif %}
           </button>
         </div>
-        <div class="publication-citation__text apa-citation">{{ page.reference }}</div>
+        <div class="publication-citation__text apa-citation">{{ page.reference | replace: 'https://doi.org/https://doi.org/', 'https://doi.org/' }}</div>
       </div>
 
       {% capture ieee_citation -%}

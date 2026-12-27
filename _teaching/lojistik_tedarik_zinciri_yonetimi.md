@@ -4,6 +4,7 @@ ders_kodu: "UTL 204"
 ders_linki: "https://ebs.sabis.subu.edu.tr/DersDetay/DersinDetayliBilgileri/32445/71650?Disaridan="
 title: Lojistik ve Tedarik Zinciri Yönetimi
 title_en: Logistics and Supply Chain Management
+description_en: "Logistics and supply chain processes, decision analysis and solution methods for core problems."
 description: "UTL 204 - Lojistik ve tedarik zinciri süreçlerinin yönetimi, karar analizi ve temel sorunlara yönelik çözüm yöntemlerinin teorik ve pratik olarak ele alındığı ders."
 # img: assets/img/lojistik_ve_tzy.jpg
 category: Lisans

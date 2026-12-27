@@ -1,0 +1,23 @@
+{%- comment -%}
+  Selected work on the home page. Items come from the `highlights` list in the
+  page front matter: label, title, url and an optional note.
+{%- endcomment -%}
+<section class="home-section">
+  <div class="section-heading">
+    <h2>{{ t.highlights }}</h2>
+    <a class="section-heading__link link-arrow" href="{{ pubs_url | relative_url }}">{{ t.all_publications }} <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+  </div>
+  <div class="news">
+    <table class="table table-sm table-borderless">
+      {%- for item in page.highlights %}
+      <tr>
+        <th scope="row">{{ item.label }}</th>
+        <td>
+          <a class="news-title" href="{{ item.url | relative_url }}">{{ item.title }}</a>
+          {%- if item.note %}<br><span class="text-muted small">{{ item.note }}</span>{% endif %}
+        </td>
+      </tr>
+      {%- endfor %}
+    </table>
+  </div>
+</section>

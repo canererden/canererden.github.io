@@ -15,7 +15,33 @@ profile:
   image_circular: false
   address: Sakarya University of Applied Sciences<br>Faculty of Technology, Block T3<br>Esentepe Campus, Serdivan / Sakarya, Türkiye
 
-latest_posts: true
+# The blog is mostly Turkish, so the English home page lists selected work.
+latest_posts: false
+highlights:
+  - label: Project
+    title: Transformer-Based Phase Picking Model for the Turkish Seismic Network
+    url: /en/projects/turkey-seismic-phase-picking/
+    note: TÜBİTAK 3501 Career Development Program, Principal Investigator. Awarded.
+  - label: Book
+    title: Building Large Language Models (LLMs)
+    url: /buyuk-dil-modellerinin-insasi/
+    note: Seçkin Yayıncılık, 2026. In Turkish.
+  - label: Article
+    title: Prediction of soil compaction parameters using AutoML with multidataset validation
+    url: /bibliography/erden_prediction_2026/
+    note: Computers & Industrial Engineering, 2026
+  - label: Article
+    title: Adaptive Learning Rate Optimization in Deep Recurrent Architectures for Precision PM2.5 Forecasting under Climate Variability
+    url: /bibliography/erden_adaptive_2026/
+    note: Chemosphere, 2026
+  - label: Article
+    title: Generalized LIME-Based Feature Ranking for California Bearing Ratio Prediction Using SHAP and LIME–BORDA Approaches
+    url: /bibliography/kokcam_generalized_2026/
+    note: Advanced Engineering Informatics, 2026
+  - label: Article
+    title: Explainable AI using ensemble machine learning with integrated SHapley additive explanations (SHAP)-Borda approach for estimation of the safety factor against soil liquefaction
+    url: /bibliography/dagdeviren_explainable_2025/
+    note: Environmental Earth Sciences, 2025
 selected_papers: false
 youtube: false
 social: false

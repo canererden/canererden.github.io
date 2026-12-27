@@ -65,7 +65,7 @@ last_modified_at: 2026-07-23
   author    = {Demir, Halil Ibrahim and K{\"o}k{\c{c}}am, Abdullah Hulusi and Erden, Caner},
   year      = {2023},
   url       = {https://www.taylorfrancis.com/books/mono/10.1201/9781003215295/integrated-process-planning-scheduling-due-date-assignment-halil-ibrahim-demir-abdullah-hulusi-k%C3%B6k%C3%A7am-caner-erden},
-  doi       = {https://doi.org/10.1201/9781003215295},
+  doi       = {10.1201/9781003215295},
   publisher = {CRC Press}
 }
 {% endraw %}

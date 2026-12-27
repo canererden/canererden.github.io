@@ -2,6 +2,8 @@
 layout: course
 title: Yöneylem Araştırması
 title_en: Operations Research
+ders_kodu: "UTL 305"
+description_en: "Operations research models for better decision making, solved in Excel, including transportation and assignment problems."
 description: "UTL 305 - Karar verme süreçlerini iyileştirmeye yönelik yöneylem araştırması modellerinin Excel ile uygulamalı olarak çözüldüğü; ulaştırma ve atama problemlerinin ele alındığı ders."
 category: Lisans
 permalink: /teaching/yoneylem-arastirmasi

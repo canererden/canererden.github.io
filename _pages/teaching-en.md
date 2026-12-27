@@ -2,7 +2,7 @@
 layout: page
 permalink: /en/teaching/
 title: Teaching
-description: Data Mining, Artificial Intelligence, and Optimization courses taught at Sakarya University of Applied Sciences.
+description: Courses in data mining, statistics, simulation, operations research, and production and supply chain management.
 nav_en: true
 display_categories: [Lisans, Lisansüstü]
 nav_order: 3
@@ -10,7 +10,7 @@ nav_order: 3
 
 <!-- pages/teaching-en.md -->
 <div class="teaching">
-<p class="text-muted">Course descriptions and materials are currently provided in Turkish.</p>
+<p class="text-muted">Course pages and materials are currently in Turkish.</p>
 {%- if site.enable_teaching_categories and page.display_categories %}
   <!-- Display categorized teaching -->
   {%- for category in page.display_categories %}

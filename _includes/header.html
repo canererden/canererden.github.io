@@ -27,7 +27,7 @@
                 {{- site.last_name -}}
               {%- endif -%}
             {%- else -%}
-              {{- site.title -}}
+              {%- if is_en -%}{{- site.title_en | default: site.title -}}{%- else -%}{{- site.title -}}{%- endif -%}
             {%- endif -%}
           </a>
           {%- elsif site.enable_navbar_social -%}

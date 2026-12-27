@@ -4,6 +4,7 @@ ders_kodu: "UTL 506"
 ders_linki: "https://ebs.sabis.subu.edu.tr/DersDetay/DersinDetayliBilgileri/32539/96817?Disaridan="
 title: Uluslararası Tedarik Zinciri Yönetimi
 title_en: International Supply Chain Management
+description_en: "Solutions to current logistics and supply chain problems and the main functions of supply chain management."
 description: "UTL 506 - Güncel lojistik ve tedarik zinciri problemlerinin çözümleri ve tedarik zinciri yönetiminde yer alan başlıca fonksiyonlar."
 # img: assets/img/uluslararasi_tzy.jpg
 category: Lisansüstü

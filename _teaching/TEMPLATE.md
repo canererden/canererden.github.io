@@ -9,6 +9,7 @@ title_en: Course Name
 ders_kodu: "XXX 000"
 ders_linki: ""
 description: "Bir cümlelik ders tanımı."
+description_en: "One-sentence course description."
 category: Lisans          # Lisans | Lisansüstü
 permalink: /teaching/ders-adi
 venue: Sakarya Uygulamalı Bilimler Üniversitesi

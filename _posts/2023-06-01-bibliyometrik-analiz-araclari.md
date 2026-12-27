@@ -84,7 +84,7 @@ Dört farklı düzey metriği için Analitikler ve Grafikler:
 Kurulum için [resmî yönergeler](https://www.bibliometrix.org/download/) takip edilebilir.
 
 1. R'yi indirin ve yükleyin: [Kapsamlı R Arşiv Ağı'ndan](https://cran.r-project.org/bin/windows/base/) R'yi indirin. İndirilen dosyaya çift tıklayın ve kurun (varsayılanları kabul edin).
-2. RStudio'yu İndirin ve Kurun: [RStudio Desktop](https://www.rstudio.com/products/rstudio/#rstudio-desktop)'ı indirin ve kurun. Open Source Edition veya RStudio Desktop Pro çalışacaktır.
+2. RStudio'yu İndirin ve Kurun: [RStudio Desktop](https://www.rstudio.com/products/rstudio/#rstudio-desktop)’ı indirin ve kurun. Open Source Edition veya RStudio Desktop Pro çalışacaktır.
 3. Bibliometrix ve Shiny R Paketlerini Kurun: Windows'ta RStudio'yu arayın ve RStudio'yu açmak için çift tıklayın. Konsola (solda), aşağıdaki kodu kopyalayıp yapıştırın ve ardından enter tuşuna tıklayın:
 
 ```

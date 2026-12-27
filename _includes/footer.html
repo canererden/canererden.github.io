@@ -28,6 +28,7 @@
             <a href="{{ '/books/' | relative_url }}">Kitaplar</a>
             <a href="{{ '/teaching/' | relative_url }}">Dersler</a>
           {% endif %}
+          {% if site.email %}<a href="mailto:{{ site.email }}">{% if page.lang == 'en' or page.url == '/' or page.url contains '/en/' %}Email{% else %}E-posta{% endif %}</a>{% endif %}
           <a href="https://orcid.org/{{ site.orcid_id }}" rel="noopener">ORCID</a>
           <a href="https://scholar.google.com/citations?user={{ site.scholar_userid }}" rel="noopener">Google Scholar</a>
           <a href="https://www.linkedin.com/in/{{ site.linkedin_username }}" rel="noopener">LinkedIn</a>
