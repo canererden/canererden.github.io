@@ -8,7 +8,6 @@ nav_order: 2
 last_modified_at: 2026-12-15
 ---
 
-{% include section_nav.html current='projects' %}
 <nav class="project-jump" aria-label="Project categories">
   <a href="#international-projects">International projects</a>
   <a href="#tubitak-projects">TÜBİTAK</a>

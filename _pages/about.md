@@ -25,7 +25,7 @@ Sakarya Uygulamalı Bilimler Üniversitesi (<a href="https://www.subu.edu.tr/tr"
 
 Doktora derecemi [Dr. H. İbrahim Demir](https://hidemir.sakarya.edu.tr/tr)’in danışmanlığında Sakarya Üniversitesi Endüstri Mühendisliği bölümünden aldım. Tezimde atölye tipi üretim sistemlerinde süreç planlama, dinamik çizelgeleme ve termin tarihi atamalarının entegrasyonuna odaklandım. 2024–2025 akademik yılında Georgia Institute of Technology [Bilgisayar Bilimleri Fakültesi](https://www.cc.gatech.edu/)’nde [Prof. Ling Liu](https://www.cc.gatech.edu/people/ling-liu) danışmanlığında doktora sonrası araştırmacı olarak bulundum. TÜBİTAK tarafından desteklenen bu çalışma, veri bilimi ve akıllı hesaplamalı sistemler alanındaki uzmanlığımı derinleştirdi.
 
-<h4 class="mt-4 mb-3">Araştırma alanları</h4>
+<h2 class="home-subheading">Araştırma alanları</h2>
 
 <ul class="keyword-list">
   <li>Yapay zekâ ve makine öğrenmesi</li>

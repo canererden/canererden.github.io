@@ -53,7 +53,7 @@ I am an Associate Professor in the <a href="https://bm.subu.edu.tr/en">Departmen
 
 I earned my Ph.D. in Industrial Engineering from Sakarya University under the supervision of [Dr. H. İbrahim Demir](https://hidemir.sakarya.edu.tr/en), focusing on the integration of process planning, dynamic scheduling and due-date assignment in job shop environments. During the 2024–2025 academic year I was a postdoctoral researcher at the [College of Computing](https://www.cc.gatech.edu/), Georgia Institute of Technology, supervised by [Prof. Ling Liu](https://www.cc.gatech.edu/people/ling-liu). This TÜBİTAK-funded project deepened my expertise in data science and intelligent computational systems.
 
-<h4 class="mt-4 mb-3">Research areas</h4>
+<h2 class="home-subheading">Research areas</h2>
 
 <ul class="keyword-list">
   <li>Artificial intelligence &amp; machine learning</li>

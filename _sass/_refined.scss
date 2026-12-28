@@ -318,16 +318,6 @@ article.post-body {
   padding-bottom: 0.6rem;
   border-bottom: 1px solid var(--global-divider-color);
 
-  h2,
-  .section-heading__title {
-    font-size: 0.8125rem;
-    font-weight: 700;
-    letter-spacing: var(--tracking-wide);
-    text-transform: uppercase;
-    color: var(--global-text-color-light);
-    margin: 0;
-  }
-
   .section-heading__link {
     font-size: var(--fs-xs);
     font-weight: 600;
@@ -335,19 +325,32 @@ article.post-body {
   }
 }
 
+.section-heading h2,
+.section-heading__title,
+h2.home-subheading {
+  font-size: 0.8125rem;
+  font-weight: 700;
+  letter-spacing: var(--tracking-wide);
+  text-transform: uppercase;
+  color: var(--global-text-color-light);
+  margin: 0;
+}
+
+h2.home-subheading {
+  margin: 2rem 0 0.75rem;
+}
+
 .home-section {
   margin-top: var(--space-section);
 }
 
-.section-nav,
 .project-jump {
   display: flex;
   flex-wrap: wrap;
   gap: 0.55rem;
-  margin: 1.5rem 0;
+  margin: 0.75rem 0 2rem;
 }
 
-.section-nav__link,
 .project-jump a {
   display: inline-flex;
   align-items: center;
@@ -366,17 +369,6 @@ article.post-body {
     background: var(--global-surface-color);
     text-decoration: none;
   }
-}
-
-.section-nav__link.is-current {
-  color: var(--global-hover-text-color);
-  border-color: var(--global-theme-color);
-  background: var(--global-theme-color);
-}
-
-.project-jump {
-  margin-top: 0.75rem;
-  margin-bottom: 2rem;
 }
 
 h2.category[id] {
@@ -460,13 +452,10 @@ blockquote {
   overflow: visible;
   background: none;
   border: 0;
-  border-top: 1px solid var(--global-divider-color);
   border-radius: 0;
   box-shadow: none;
-  padding: 1.75rem 0 0;
+  padding: 0;
   margin: 2.5rem 0 0;
-  /* keep the top rule beside the floated profile block, not under it */
-  display: flow-root;
 
   /* the bundled theme draws a 4px accent rail down the left edge */
   &::before {
@@ -1691,6 +1680,12 @@ pre {
   img {
     border-radius: var(--radius-lg);
     box-shadow: var(--shadow);
+    outline: 1px solid rgba(0, 0, 0, 0.1);
+    outline-offset: -1px;
+
+    html[data-theme="dark"] & {
+      outline-color: rgba(255, 255, 255, 0.1);
+    }
   }
 
   .address.profile__email {
@@ -1821,11 +1816,15 @@ pre {
  * -------------------------------------------------------------------------- */
 
 .navbar-brand.social {
+  display: flex;
+  gap: 0.25rem;
   max-width: 100%;
   white-space: normal;
 
   a {
     display: inline-block;
+    min-width: 32px;
+    text-align: center;
     color: var(--global-text-color-light);
     transition: color 0.18s ease;
 
