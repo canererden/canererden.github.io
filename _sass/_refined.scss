@@ -3128,8 +3128,19 @@ h2.year {
 }
 
 .badge-primary,
+.badge-secondary {
+  color: var(--global-text-color-light) !important;
+  background-color: var(--global-surface-strong-color) !important;
+  border: 1px solid var(--global-divider-color);
+}
+
+.badge-success {
+  color: var(--global-tip-block-text) !important;
+  background-color: var(--global-tip-block-bg) !important;
+  border: 1px solid transparent;
+}
+
 .badge-info,
-.badge-secondary,
 .badge-dark {
   color: var(--global-theme-color) !important;
   background-color: var(--global-theme-soft-color) !important;
@@ -3137,9 +3148,9 @@ h2.year {
 }
 
 .badge-warning {
-  color: var(--global-text-color) !important;
-  background-color: var(--global-surface-strong-color) !important;
-  border: 1px solid var(--global-divider-strong-color);
+  color: var(--global-warning-block-text) !important;
+  background-color: var(--global-warning-block-bg) !important;
+  border: 1px solid transparent;
 }
 
 /* MDB adds heavy shadows to a few helpers; flatten them */

@@ -775,10 +775,11 @@ footer.sticky-bottom {
     }
 
     &.active .page-link {
-      color: $white-color;
+      color: var(--global-hover-text-color);
       background-color: var(--global-theme-color);
 
       &:hover {
+        color: var(--global-hover-text-color);
         background-color: var(--global-theme-color);
       }
     }

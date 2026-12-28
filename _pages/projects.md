@@ -72,7 +72,7 @@ last_modified_at: 2026-12-15
   <a class="project-index-card__media" href="{{ '/projects/urban-water-wastewater-pipeline-risk/' | relative_url }}" aria-label="Proje sayfasını incele"><img src="{{ '/assets/img/news/udap-boru-hatlari.webp' | relative_url }}" alt="" loading="lazy" decoding="async"></a>
   <div class="card-body">
     <h5 class="card-title mb-2"><a href="{{ '/projects/urban-water-wastewater-pipeline-risk/' | relative_url }}">Güncel Sismik Tehlike Modeli, Gerçek Deprem Hasarları ve Açıklanabilir Makine Öğrenmesi ile Kentsel Su ve Atıksu Boru Hatlarının Risk Değerlendirmesi: Sakarya İli Uygulaması</a></h5>
-    <p class="card-text mb-2"><span class="badge badge-secondary">Araştırmacı</span> <span class="badge badge-info">Desteklendi (Aralık 2026)</span></p>
+    <p class="card-text mb-2"><span class="badge badge-secondary">Araştırmacı</span> <span class="badge badge-success">Desteklendi (Aralık 2026)</span></p>
     <p class="card-text text-muted mb-0">TÜBİTAK 1001-UDAP Ulusal Deprem Araştırmaları Programı · Proje No: 226M811 · 24 ay</p>
     <p class="card-text small mb-0 mt-1">Ekip: Osman Kırtel (Yürütücü), Elif Toplu, Rüstem Keleş, Caner Erden</p>
     <p class="card-text mt-2 mb-0"><a href="{{ '/projects/urban-water-wastewater-pipeline-risk/' | relative_url }}">Proje sayfasını incele →</a></p>

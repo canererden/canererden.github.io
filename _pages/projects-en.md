@@ -72,7 +72,7 @@ last_modified_at: 2026-12-15
   <a class="project-index-card__media" href="{{ '/en/projects/urban-water-wastewater-pipeline-risk/' | relative_url }}" aria-label="View project page"><img src="{{ '/assets/img/news/udap-boru-hatlari.webp' | relative_url }}" alt="" loading="lazy" decoding="async"></a>
   <div class="card-body">
     <h5 class="card-title mb-2"><a href="{{ '/en/projects/urban-water-wastewater-pipeline-risk/' | relative_url }}">Risk Assessment of Urban Water and Wastewater Pipelines Using an Updated Seismic Hazard Model, Real Earthquake Damage and Explainable Machine Learning: The Case of Sakarya Province</a></h5>
-    <p class="card-text mb-2"><span class="badge badge-secondary">Researcher</span> <span class="badge badge-info">Funded (December 2026)</span></p>
+    <p class="card-text mb-2"><span class="badge badge-secondary">Researcher</span> <span class="badge badge-success">Funded (December 2026)</span></p>
     <p class="card-text text-muted mb-0">TÜBİTAK 1001-UDAP National Earthquake Research Program · Project No: 226M811 · 24 months</p>
     <p class="card-text small mb-0 mt-1">Team: Osman Kırtel (PI), Elif Toplu, Rüstem Keleş, Caner Erden</p>
     <p class="card-text mt-2 mb-0"><a href="{{ '/en/projects/urban-water-wastewater-pipeline-risk/' | relative_url }}">View project page →</a></p>
