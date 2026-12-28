@@ -228,8 +228,8 @@ blockquote {
   p {
     margin: 0;
     color: var(--global-text-color);
-    font-family: "Lora", serif;
-    font-size: clamp(1.25rem, 2.6vw, 1.75rem);
+    font-family: var(--font-sans);
+    font-size: clamp(1.2rem, 2.2vw, 1.4rem);
     font-style: italic;
     font-weight: 500;
     letter-spacing: -0.015em;

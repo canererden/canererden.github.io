@@ -1,6 +1,6 @@
 /*******************************************************************************
  * Design tokens.
- * Palette: deep navy + neutral grey. Type: Inter (UI) + Lora (prose).
+ * Palette: deep navy + neutral grey. Type: Inter throughout.
  ******************************************************************************/
 
 @use "sass:color";
@@ -91,7 +91,6 @@ $font-sans:
   "Helvetica Neue",
   Arial,
   sans-serif !default;
-$font-serif: "Lora", Georgia, "Times New Roman", serif !default;
 $font-mono:
   "SFMono-Regular",
   ui-monospace,

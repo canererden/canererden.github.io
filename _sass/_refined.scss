@@ -8,6 +8,23 @@
  * 1. Foundations
  * -------------------------------------------------------------------------- */
 
+/* Self-hosted variable font: Latin plus Turkish, licence in assets/fonts/text */
+@font-face {
+  font-family: "Inter";
+  src: url("../fonts/text/inter.woff2") format("woff2");
+  font-weight: 400 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Inter";
+  src: url("../fonts/text/inter-italic.woff2") format("woff2");
+  font-weight: 400 700;
+  font-style: italic;
+  font-display: swap;
+}
+
 html {
   -webkit-text-size-adjust: 100%;
   scroll-behavior: smooth;
@@ -121,16 +138,16 @@ small,
 }
 
 /* -----------------------------------------------------------------------------
- * 2. Long-form prose — serif body for readability
+ * 2. Long-form prose
  * -------------------------------------------------------------------------- */
 
 .prose,
 .post-content,
 .course-content,
 article.post-body {
-  font-family: var(--font-serif);
-  font-size: var(--fs-md);
-  line-height: var(--lh-relaxed);
+  font-family: var(--font-sans);
+  font-size: var(--fs-prose);
+  line-height: 1.6;
   color: var(--global-text-color);
 
   > p,
@@ -414,7 +431,7 @@ h2.category[id] {
 }
 
 .callout {
-  font-family: var(--font-serif);
+  font-family: var(--font-sans);
   font-size: var(--fs-base);
   line-height: var(--lh-relaxed);
   margin: 1.75rem 0;
@@ -439,7 +456,8 @@ h2.category[id] {
 }
 
 blockquote {
-  font-family: var(--font-serif);
+  font-family: var(--font-sans);
+  font-size: inherit;
   border-left: 3px solid var(--global-theme-border-color);
   background: transparent;
   color: var(--global-text-color-light);
@@ -467,7 +485,7 @@ blockquote {
   }
 
   .favorite-quote__body {
-    font-family: var(--font-serif);
+    font-family: var(--font-sans);
     font-size: var(--fs-base);
     font-style: italic;
     color: var(--global-text-color-light);
@@ -862,7 +880,7 @@ blockquote {
   }
 
   &__excerpt {
-    font-family: var(--font-serif);
+    font-family: var(--font-sans);
     font-size: 0.9375rem;
     line-height: var(--lh-normal);
     color: var(--global-text-color-light);
@@ -1462,9 +1480,9 @@ blockquote {
 .project-content {
   max-width: var(--measure);
   margin: 0 auto;
-  font-family: var(--font-serif);
-  font-size: var(--fs-md);
-  line-height: var(--lh-relaxed);
+  font-family: var(--font-sans);
+  font-size: var(--fs-prose);
+  line-height: 1.6;
 
   h2,
   h3 {
@@ -1589,7 +1607,7 @@ blockquote {
 
     .author,
     .periodical {
-      font-family: var(--font-serif);
+      font-family: var(--font-sans);
       font-size: 0.9375rem;
       color: var(--global-text-color-light);
     }
@@ -1649,9 +1667,18 @@ blockquote {
 
 /* wide tables scroll inside themselves instead of widening the page */
 .post-content > table {
+  font-size: var(--fs-sm);
+  line-height: var(--lh-snug);
   display: block;
   max-width: 100%;
   overflow-x: auto;
+  margin: 1.25rem 0 1.75rem;
+
+  th,
+  td {
+    padding: 0.5rem 1rem 0.5rem 0;
+    font-size: inherit;
+  }
 }
 
 code {
@@ -2488,7 +2515,7 @@ h2.category {
 
 .bib-abstract,
 .apa-citation {
-  font-family: var(--font-serif);
+  font-family: var(--font-sans);
   font-size: 0.9375rem;
   line-height: var(--lh-normal);
   color: var(--global-text-color);
@@ -3229,7 +3256,7 @@ h2.year {
   }
 
   &__abstract {
-    font-family: var(--font-serif);
+    font-family: var(--font-sans);
     font-size: var(--fs-sm);
     line-height: var(--lh-normal);
     color: var(--global-text-color-light);

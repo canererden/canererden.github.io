@@ -9,7 +9,6 @@
 
   /* Typography */
   --font-sans: #{$font-sans};
-  --font-serif: #{$font-serif};
   --font-mono: #{$font-mono};
 
   --fs-xs: 0.8125rem;
@@ -17,6 +16,7 @@
   --fs-base: 1rem;
   --fs-md: 1.0625rem;
   --fs-lg: 1.1875rem;
+  --fs-prose: 1.1rem;
   --fs-xl: 1.5rem;
   --fs-2xl: 1.875rem;
   --fs-3xl: 2.375rem;
