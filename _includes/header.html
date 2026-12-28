@@ -15,7 +15,7 @@
       <nav id="navbar" class="navbar navbar-light navbar-expand-lg {% if site.navbar_fixed %}fixed-top{% else %}sticky-top{% endif %}">
         <div class="container">
           {% if page.permalink != '/' and page.permalink != '/tr/' -%}
-          <a class="navbar-brand title font-weight-lighter" href="{{ language_home | relative_url }}">
+          <a class="navbar-brand title" href="{{ language_home | relative_url }}">
             {%- if site.title == "blank" -%}
               {%- if site.first_name -%}
                 <span class="font-weight-bold">{{- site.first_name -}}&nbsp;</span>
