@@ -17,7 +17,7 @@ last_modified_at: 2026-12-15
 
 <h2 class="category" id="international-projects">International Projects (COST Actions)</h2>
 
-<div class="card mb-3 hoverable">
+<div class="card mb-3">
   <div class="card-body">
     <h5 class="card-title mb-2"><a href="https://www.cost.eu/actions/CA25171/" target="_blank" rel="noopener">CA25171 – ODIN-AI</a>: Ocean Disaster Intelligent Network using AI</h5>
     <p class="card-text mb-2"><span class="badge badge-primary">Working Group Member</span> <span class="badge badge-info">Ongoing</span></p>
@@ -25,7 +25,7 @@ last_modified_at: 2026-12-15
     <ul class="mb-0 mt-2"><li><strong>WG2:</strong> Advanced AI Models for Ocean Disaster Prediction and Risk Assessment</li><li><strong>WG6:</strong> Ethics, Trust, and Responsible AI</li></ul>
   </div>
 </div>
-<div class="card mb-3 hoverable">
+<div class="card mb-3">
   <div class="card-body">
     <h5 class="card-title mb-2"><a href="https://www.cost.eu/actions/CA25153/" target="_blank" rel="noopener">CA25153 – HARPA</a>: Human-centered Approaches to Responsible Privacy for and with AI</h5>
     <p class="card-text mb-2"><span class="badge badge-primary">Working Group Member</span> <span class="badge badge-info">Ongoing</span></p>
@@ -33,7 +33,7 @@ last_modified_at: 2026-12-15
     <ul class="mb-0 mt-2"><li><strong>WG1:</strong> Empowering Users: Usable AI for Informed and Autonomous Privacy Decision-Making</li><li><strong>WG2:</strong> Empowering Professionals: Educating for Human-Centered Privacy in AI</li></ul>
   </div>
 </div>
-<div class="card mb-3 hoverable">
+<div class="card mb-3">
   <div class="card-body">
     <h5 class="card-title mb-2"><a href="https://www.cost.eu/actions/CA24144/" target="_blank" rel="noopener">CA24144 – ANTICIPATE</a>: Extended-range Multi-hazard Predictions and Early Warnings</h5>
     <p class="card-text mb-2"><span class="badge badge-primary">Working Group Member</span> <span class="badge badge-info">Ongoing</span></p>
@@ -41,7 +41,7 @@ last_modified_at: 2026-12-15
     <ul class="mb-0 mt-2"><li><strong>WG2:</strong> Linking Multi-hazards with Extended-range Predictions</li><li><strong>WG3:</strong> Multi-hazard Impacts and Databases</li></ul>
   </div>
 </div>
-<div class="card mb-3 hoverable">
+<div class="card mb-3">
   <div class="card-body">
     <h5 class="card-title mb-2"><a href="https://www.cost.eu/actions/CA24101/" target="_blank" rel="noopener">CA24101 – FuSe</a>: Testing Fundamental Physics with Seismology</h5>
     <p class="card-text mb-2"><span class="badge badge-primary">Working Group Member</span> <span class="badge badge-info">Ongoing</span></p>
@@ -52,7 +52,7 @@ last_modified_at: 2026-12-15
 
 <h2 class="category" id="tubitak-projects">TÜBİTAK Projects</h2>
 
-<div class="card mb-3 hoverable project-index-card" id="project-tubitak-3501-phase-picking">
+<div class="card mb-3 project-index-card" id="project-tubitak-3501-phase-picking">
   <a class="project-index-card__media" href="{{ '/en/projects/turkey-seismic-phase-picking/' | relative_url }}" aria-label="View project page"><img src="{{ '/assets/img/news/3501-faz-yakalama.webp' | relative_url }}" alt="" loading="lazy" decoding="async"></a>
   <div class="card-body">
     <h5 class="card-title mb-2"><a href="{{ '/en/projects/turkey-seismic-phase-picking/' | relative_url }}">Development of a Transformer-Based Domain-Generalizable Phase Picking Model Tailored to the Turkish Seismic Network</a></h5>
@@ -61,14 +61,14 @@ last_modified_at: 2026-12-15
     <p class="card-text mt-2 mb-0"><a href="{{ '/en/projects/turkey-seismic-phase-picking/' | relative_url }}">View project page →</a></p>
   </div>
 </div>
-<div class="card mb-3 hoverable">
+<div class="card mb-3">
   <div class="card-body">
     <h5 class="card-title mb-2">TÜBİTAK 3501 Career Development Program (2027 call)</h5>
     <p class="card-text mb-2"><span class="badge badge-secondary">Researcher</span> <span class="badge badge-warning">Under evaluation</span></p>
     <p class="card-text text-muted mb-0">Project application</p>
   </div>
 </div>
-<div class="card mb-3 hoverable project-index-card" id="project-tubitak-1001-udap-water-pipeline">
+<div class="card mb-3 project-index-card" id="project-tubitak-1001-udap-water-pipeline">
   <a class="project-index-card__media" href="{{ '/en/projects/urban-water-wastewater-pipeline-risk/' | relative_url }}" aria-label="View project page"><img src="{{ '/assets/img/news/udap-boru-hatlari.webp' | relative_url }}" alt="" loading="lazy" decoding="async"></a>
   <div class="card-body">
     <h5 class="card-title mb-2"><a href="{{ '/en/projects/urban-water-wastewater-pipeline-risk/' | relative_url }}">Risk Assessment of Urban Water and Wastewater Pipelines Using an Updated Seismic Hazard Model, Real Earthquake Damage and Explainable Machine Learning: The Case of Sakarya Province</a></h5>
@@ -78,7 +78,7 @@ last_modified_at: 2026-12-15
     <p class="card-text mt-2 mb-0"><a href="{{ '/en/projects/urban-water-wastewater-pipeline-risk/' | relative_url }}">View project page →</a></p>
   </div>
 </div>
-<div class="card mb-3 hoverable project-index-card" id="project-tubitak-1001-udap-quakemlab">
+<div class="card mb-3 project-index-card" id="project-tubitak-1001-udap-quakemlab">
   <a class="project-index-card__media" href="{{ '/en/projects/quakemlab-earthquake-source-parameters/' | relative_url }}" aria-label="View project page"><img src="{{ '/assets/img/news/udap-quakemlab.webp' | relative_url }}" alt="" loading="lazy" decoding="async"></a>
   <div class="card-body">
     <h5 class="card-title mb-2"><a href="{{ '/en/projects/quakemlab-earthquake-source-parameters/' | relative_url }}">Development of a Machine Learning-Based System for Determining Earthquake Source Parameters (QuakeMLab)</a></h5>
@@ -88,7 +88,7 @@ last_modified_at: 2026-12-15
     <p class="card-text mt-2 mb-0"><a href="{{ '/en/projects/quakemlab-earthquake-source-parameters/' | relative_url }}">View project page →</a></p>
   </div>
 </div>
-<div class="card mb-3 hoverable project-index-card" id="project-tubitak-3005-export-incentives">
+<div class="card mb-3 project-index-card" id="project-tubitak-3005-export-incentives">
   <a class="project-index-card__media" href="{{ '/en/projects/export-incentives/' | relative_url }}" aria-label="View project page"><img src="{{ '/assets/img/news/3005-ihracat.webp' | relative_url }}" alt="" loading="lazy" decoding="async"></a>
   <div class="card-body">
     <h5 class="card-title mb-2"><a href="{{ '/en/projects/export-incentives/' | relative_url }}">Policy Recommendations for Revising Export Incentives from the Perspective of Foreign Trade Entrepreneurship</a></h5>
@@ -98,7 +98,7 @@ last_modified_at: 2026-12-15
     <p class="card-text mt-2 mb-0"><a href="{{ '/en/projects/export-incentives/' | relative_url }}">View project page →</a></p>
   </div>
 </div>
-<div class="card mb-3 hoverable project-index-card" id="project-tubitak-3005-qualitative-sample-size">
+<div class="card mb-3 project-index-card" id="project-tubitak-3005-qualitative-sample-size">
   <a class="project-index-card__media" href="{{ '/en/projects/qualitative-sample-size/' | relative_url }}" aria-label="View project page"><img src="{{ '/assets/img/news/3005-nitel-orneklem.webp' | relative_url }}" alt="" loading="lazy" decoding="async"></a>
   <div class="card-body">
     <h5 class="card-title mb-2"><a href="{{ '/en/projects/qualitative-sample-size/' | relative_url }}">The Problem of Sample Size Determination in Qualitative Research: Designing a Machine Learning-Based Model</a></h5>
@@ -108,7 +108,7 @@ last_modified_at: 2026-12-15
     <p class="card-text mt-2 mb-0"><a href="{{ '/en/projects/qualitative-sample-size/' | relative_url }}">View project page →</a></p>
   </div>
 </div>
-<div class="card mb-3 hoverable">
+<div class="card mb-3">
   <div class="card-body">
     <h5 class="card-title mb-2">Examining Municipal Web Tools in Terms of Digital Accessibility and Disability: The Case of TR42 Region Municipalities</h5>
     <p class="card-text mb-2"><span class="badge badge-secondary">Researcher</span> <span class="badge badge-success">Completed</span></p>
@@ -118,7 +118,7 @@ last_modified_at: 2026-12-15
 
 <h2 class="category" id="university-projects">University-Funded Projects</h2>
 
-<div class="card mb-3 hoverable project-index-card" id="project-adep-drought-early-warning">
+<div class="card mb-3 project-index-card" id="project-adep-drought-early-warning">
   <a class="project-index-card__media" href="{{ '/en/projects/adep-drought-early-warning/' | relative_url }}" aria-label="View project page"><img src="{{ '/assets/img/news/adep-kuraklik.webp' | relative_url }}" alt="" loading="lazy" decoding="async"></a>
   <div class="card-body">
     <h5 class="card-title mb-2"><a href="{{ '/en/projects/adep-drought-early-warning/' | relative_url }}">An Explainable AI-Based Early Warning Framework for Drought Prediction in Sakarya Province Using Transformer Architecture</a></h5>
@@ -131,7 +131,7 @@ last_modified_at: 2026-12-15
 
 <h2 class="category" id="other-projects">Projects Funded by Other Public Institutions</h2>
 
-<div class="card mb-3 hoverable">
+<div class="card mb-3">
   <div class="card-body">
     <h5 class="card-title mb-2">Planning and Improving Environmental Inspections Using a Risk Assessment Methodology</h5>
     <p class="card-text mb-2"><span class="badge badge-secondary">Researcher</span> <span class="badge badge-success">Completed</span></p>
