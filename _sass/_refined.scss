@@ -3061,6 +3061,10 @@ h2.year {
   .card-text {
     font-size: var(--fs-sm);
     color: var(--global-text-color-light);
+
+    &.small {
+      color: var(--global-text-color-light);
+    }
   }
 
   &.hoverable:hover {
