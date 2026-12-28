@@ -1218,6 +1218,10 @@ blockquote {
     letter-spacing: var(--tracking-wide);
     text-transform: uppercase;
   }
+
+  .link-arrow {
+    white-space: normal;
+  }
 }
 
 .project-breadcrumb {
