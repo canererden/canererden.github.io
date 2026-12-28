@@ -16,10 +16,10 @@ def get_existing_dois():
         content = f.read()
     
     # Simple regex to find doi fields
-    # Matches: doi = {10.something} or doi={10.something}
-    dois = re.findall(r'doi\s*=\s*[\{"](10\.[^\}"]+)[\}"]', content, re.IGNORECASE)
+    # Matches: doi = {10.something}, with or without a https://doi.org/ prefix
+    dois = re.findall(r'\bdoi\s*=\s*[\{"]\s*(?:https?://(?:dx\.)?doi\.org/)?(10\.[^\}"]+)[\}"]', content, re.IGNORECASE)
     # also extract from url fields just in case: url = {https://doi.org/10...}
-    urls = re.findall(r'url\s*=\s*[\{"]https?://doi\.org/(10\.[^\}"]+)[\}"]', content, re.IGNORECASE)
+    urls = re.findall(r'url\s*=\s*[\{"]https?://(?:dx\.)?doi\.org/(10\.[^\}"]+)[\}"]', content, re.IGNORECASE)
     
     all_dois = {normalize_doi(d) for d in dois + urls if normalize_doi(d)}
     return all_dois
@@ -115,6 +115,17 @@ KEY_SAFE = re.compile(r"[^A-Za-z0-9_.-]")
 FIRST_FIELD = re.compile(r"(\w+)\s*=\s*[{\"0-9]")
 
 
+# Crossref writes months as bare words such as "June" or "Sept". BibTeX only
+# defines the three-letter macros, so anything else breaks the parser.
+MONTH_FIELD = re.compile(
+    r"\b(month\s*=\s*)(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*(?=\s*[,}\n])", re.I
+)
+
+
+def normalise_month(body):
+    return MONTH_FIELD.sub(lambda m: m.group(1) + m.group(2).lower(), body)
+
+
 def sanitise_entry(bibtex, used_keys=None):
     """Return (cleaned_entry, problem). problem is None when the entry is usable."""
     match = re.match(r"@(\w+)\s*\{(.*)$", bibtex, re.S)
@@ -129,7 +140,7 @@ def sanitise_entry(bibtex, used_keys=None):
     # Everything before the first field is the key, however many commas
     # Crossref crammed into it.
     key_region = rest[: field.start()].rstrip().rstrip(",")
-    body = rest[field.start():]
+    body = normalise_month(rest[field.start():])
 
     safe_key = KEY_SAFE.sub("_", key_region.strip()).rstrip("_")
     safe_key = re.sub(r"_{2,}", "_", safe_key)
