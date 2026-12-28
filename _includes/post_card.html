@@ -4,7 +4,6 @@
 {%- endcomment -%}
 {%- assign post = include.post -%}
 {%- assign t = include.t -%}
-{%- assign card_category = post.categories | first | default: post.tags | first | default: t.blog_title -%}
 {%- assign post_excerpt = post.description | default: post.excerpt | strip_html | strip_newlines | truncate: 220 -%}
 {%- capture card_search_content -%}{{ post.title }} {{ post.title_en }} {{ post.description }} {{ post.description_en }} {{ post.event_label }} {{ post.project_id }} {{ post.tags | join: ' ' }} {{ post.categories | join: ' ' }}{%- endcapture -%}
 {%- assign cover_text = post.title | downcase -%}
@@ -64,7 +63,7 @@
   {% endif %}
   </a>
   <div class="entry-card__body">
-    <div class="entry-card__eyebrow">{{ card_category }}{% if post.event_label %} <span aria-hidden="true">&middot;</span> {{ post.event_label }}{% endif %}</div>
+    {% if post.event_label %}<div class="entry-card__eyebrow">{{ post.event_label }}</div>{% endif %}
     <h3 class="entry-card__title">
       <a href="{{ post_url }}"{% if is_external %} target="_blank" rel="noopener"{% endif %}>{{ post.title | escape }}</a>
     </h3>
