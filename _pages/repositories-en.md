@@ -1,8 +1,10 @@
 ---
 layout: page
 permalink: /en/repositories/
-title: repositories
-description: A collection of my open-source code, research projects, and other repositories on GitHub.
+title: Repositories
+description: "Open-source code and research repositories by Caner Erden on GitHub."
+noindex: true
+sitemap: false
 nav: false
 nav_en: false
 nav_order: 3

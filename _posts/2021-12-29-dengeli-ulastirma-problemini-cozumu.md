@@ -1,14 +1,13 @@
 ---
 layout: post
-title: Dengeli Ulaştırma Probleminin Çözümü
+title: "Dengeli Ulaştırma Probleminin Çözümü: VAM, Atlama Taşı ve Excel Solver"
+medium_title: "Dengeli Ulaştırma Problemini Çözümü"
 date: 2021-12-29
 giscus_comments: true
 permalink: /2021/12/29/dengeli-ulastirma-problemini-cozumu
 tags:
-- yöneylem araştırması
 - optimizasyon
-- ulaştırma problemi
-description: Dengeli ulaştırma problemlerinin yapısı ve en düşük maliyetli taşıma planının adım adım nasıl kurulacağı; kuzeybatı köşesi, en küçük maliyet ve VAM yöntemleriyle çözüm.
+description: "3 kaynaklı ve 4 hedefli bir ulaştırma probleminin Vogel yaklaşımı (VAM) ile başlangıç, atlama taşı yöntemiyle en iyi çözümü ve Excel Solver'da doğrulanması."
 categories:
 - Yöneylem Araştırması
 ---
@@ -22,7 +21,7 @@ Bu yazıda örnek bir ulaştırma problemi ele alınacak ve başlangıç çözü
 Ele alınan problemin 3 kaynağı ve 4 hedef noktası bulunmaktadır. Kaynak ve hedef noktaları arasındaki maliyetler ile arz ve talep miktarları maliyetler tablosunda verilmiştir.
 
 
-![Image 2](https://miro.medium.com/v2/resize:fit:700/1*INNGZzWRYowC65qE6tVskQ.png)
+![Örnek ulaştırma probleminin maliyet, arz ve talep tablosu](https://miro.medium.com/v2/resize:fit:700/1*INNGZzWRYowC65qE6tVskQ.png)
 
 Bu bilgilere göre problemin Vogel Yaklaşım Yöntemini kullanarak başlangıç çözümünü ve atlama taşı yöntemini kullanarak da en iyi çözümünü bulunuz.
 
@@ -31,39 +30,39 @@ Bu bilgilere göre problemin Vogel Yaklaşım Yöntemini kullanarak başlangıç
 Ulaştırma problemlerini çözümüne başlamadan önce problemin dengeli olup olmamasına bakılmalıdır. Dengeli ulaştırma problemlerinde toplam arz toplam talebe eşittir. Örnek problemde arz ve talep toplamları eşit olduğu için problem dengededir denilir.
 
 
-![Image 3](https://miro.medium.com/v2/resize:fit:700/1*v5e12R7t7ooL4bVmLLcQwQ.png)
+![Toplam arz ve talebin eşit olduğu dengeli tablo](https://miro.medium.com/v2/resize:fit:700/1*v5e12R7t7ooL4bVmLLcQwQ.png)
 
 VAM yöntemine göre başlangıç çözümünün belirlenmesi işleminde öncelikle tüm satır ve sütunların farkları alınır.
 
 
-![Image 4](https://miro.medium.com/v2/resize:fit:700/1*GmoIYGxLcuygoNbUnBZY5A.png)
+![VAM: satır ve sütun farklarının hesaplanması](https://miro.medium.com/v2/resize:fit:700/1*GmoIYGxLcuygoNbUnBZY5A.png)
 
 Alınan farklardan en yüksek olan maliyete atama yapılacağı belirtilir.
 
 
-![Image 5](https://miro.medium.com/v2/resize:fit:700/1*UUWU44-snThJm7kCbN8bqA.png)
+![VAM: en yüksek farkın seçilmesi](https://miro.medium.com/v2/resize:fit:700/1*UUWU44-snThJm7kCbN8bqA.png)
 
 Örnekte en yüksek maliyet 2. Satırda çıkmıştır. 2. Satırdaki maliyetler 650, 800, 400 ve 600 arasındaki en düşük maliyetli hücre seçilir. Bu hücre 400 maliyeti olan hücredir. Bu hücreye yapılabilecek maksimum atama yani arz ve talepteki minimum değer kadar atama yapılır. Bu nedenle 10 birimlik atama buraya yapılır.
 
 
-![Image 6](https://miro.medium.com/v2/resize:fit:700/1*WPCBC7zz3UviOPXiHl3z0A.png)
+![VAM: 400 maliyetli hücreye ilk atama](https://miro.medium.com/v2/resize:fit:700/1*WPCBC7zz3UviOPXiHl3z0A.png)
 
 Bu atama ile üçüncü sütundaki hücreler kaldırılır. İlgili talep ve arz miktarları güncellenir.
 
 
-![Image 7](https://miro.medium.com/v2/resize:fit:700/1*jKyH-znAEnE-L7PbtOuFTw.png)
+![İlk atamadan sonra güncellenen arz ve talep](https://miro.medium.com/v2/resize:fit:700/1*jKyH-znAEnE-L7PbtOuFTw.png)
 
 Tekrar satır sütun farklarına bakılır.
 
 
-![Image 8](https://miro.medium.com/v2/resize:fit:700/1*jMnj1r9r3mx5NUbBZC-zEg.png)
+![VAM: ikinci tur satır ve sütun farkları](https://miro.medium.com/v2/resize:fit:700/1*jMnj1r9r3mx5NUbBZC-zEg.png)
 
 En yüksek 3. Satırda çıktığı için 3. Satırın minimum hücresine yapılabilecek maksimum atama yapılır. Arz ve talep değerleri güncellenir.
 
 Yeni durumdaki satır ve sütun farkları aşağıdaki gibi gelir.
 
 
-![Image 9](https://miro.medium.com/v2/resize:fit:700/1*q0VU-_jB3acmB02tKdqTow.png)
+![VAM: üçüncü tur satır ve sütun farkları](https://miro.medium.com/v2/resize:fit:700/1*q0VU-_jB3acmB02tKdqTow.png)
 
 Yeni farklara göre birinci satır seçilir. Buradaki 450 maliyetli hücreye 10 birimlik atama yapılır. Bundan sonraki atamalar sadece 2. Sütunda olacaktır. Bu nedenle en düşük maliyetli hücreye bakmadan geri kalan arz ve talepler dağıtılır.
 
@@ -75,29 +74,29 @@ VAM yöntemine göre başlangıç çözümü bulunmuş oldu. Çözümün geçerl
 Birinci hücrenin maliyeti;
 
 
-![Image 10](https://miro.medium.com/v2/resize:fit:700/1*pL4YM7nFE1qCb8jDEA2mug.png)
+![Atlama taşı yöntemi: birinci boş hücrenin maliyeti](https://miro.medium.com/v2/resize:fit:700/1*pL4YM7nFE1qCb8jDEA2mug.png)
 
 İkinci hücrenin maliyeti;
 
 
-![Image 11](https://miro.medium.com/v2/resize:fit:700/1*AfOZ1wTKdArSfbDymowQqw.png)
+![Atlama taşı yöntemi: ikinci boş hücrenin maliyeti](https://miro.medium.com/v2/resize:fit:700/1*AfOZ1wTKdArSfbDymowQqw.png)
 
 Üçüncü ve diğer hücreler;
 
 
-![Image 12](https://miro.medium.com/v2/resize:fit:675/1*RJgN85g7QW654LHoKyfzqg.png)
+![Atlama taşı yöntemi: diğer boş hücrelerin maliyetleri](https://miro.medium.com/v2/resize:fit:675/1*RJgN85g7QW654LHoKyfzqg.png)
 
 Sadece d13 negatif çıktığı için bu hücreye atama yapılmalıdır denilir. Eğer birden fazla negatif maliyetli hücre çıksaydı bunlar arasından mutlak değerce yüksek olan alınırdı. Tüm maliyetlerin negatif olmayan değerler çıkması durumunda en iyi çözüme ulaşılmıştır denilirdi. Birinci satır 3. Sütun hücresine atama yapılacaktır. Atama miktarı döngüdeki negatif işaretli hücreler arasından tercih edilir. Negatif 2 ve 10 olduğu için minimum olan 2 tercih edilir. 2 değeri negatif hücrelerden çıkarılır pozitif hücrelere eklenir.
 
 
-![Image 13](https://miro.medium.com/v2/resize:fit:700/1*3xLCZ-N4b8euo5dkomYy6g.png)
+![Negatif maliyetli hücre için kapalı döngü](https://miro.medium.com/v2/resize:fit:700/1*3xLCZ-N4b8euo5dkomYy6g.png)
 
 
-![Image 14](https://miro.medium.com/v2/resize:fit:700/1*-k1yeAW3VYojwJW83PGZBw.png)
+![Döngüye göre güncellenen atamalar](https://miro.medium.com/v2/resize:fit:700/1*-k1yeAW3VYojwJW83PGZBw.png)
 
 Yeni atamalara göre yeniden boşta kalan hücreler arasında maliyet hesabı yapılır. Bu hesaplara göre yeni maliyetler arasında negatif hücre olmadığı için sonuç optimumdur denilir.
 
-![Image 15](https://miro.medium.com/v2/resize:fit:698/1*C8-EOZJxCNnkraAJRswGlg.png)
+![Yeni atamalara göre maliyet hesabı, en iyi çözüm](https://miro.medium.com/v2/resize:fit:698/1*C8-EOZJxCNnkraAJRswGlg.png)
 
 Toplam maliyet = 2*(300)+10*(450)+9*(800)+8*(400)+10*(400)+1*(700) = 20200
 
@@ -105,29 +104,29 @@ Toplam maliyet = 2*(300)+10*(450)+9*(800)+8*(400)+10*(400)+1*(700) = 20200
 
 Maliyetler girilir
 
-![Image 16](https://miro.medium.com/v2/resize:fit:622/1*B_mZcuLIWDiDjiMrrgLBog.png)
+![Excel'de maliyet tablosu](https://miro.medium.com/v2/resize:fit:622/1*B_mZcuLIWDiDjiMrrgLBog.png)
 
 Karar değişkenlerinin yeri belirlenir.
 
 
-![Image 17](https://miro.medium.com/v2/resize:fit:700/1*5wtF-CotZqDx6rQMlmf1Kg.png)
+![Excel'de karar değişkenlerinin yeri](https://miro.medium.com/v2/resize:fit:700/1*5wtF-CotZqDx6rQMlmf1Kg.png)
 
 Toplam atamalar formülde gösterilir.
 
 
-![Image 18](https://miro.medium.com/v2/resize:fit:700/1*fAHkuX-V50UnQe3dO-6Cuw.png)
+![Excel'de toplam atama formülleri](https://miro.medium.com/v2/resize:fit:700/1*fAHkuX-V50UnQe3dO-6Cuw.png)
 
 Toplam maliyet formülü yazılır.
 
 
-![Image 19](https://miro.medium.com/v2/resize:fit:700/1*MFgCBMD7c_RU1eM56CRGPw.png)
+![Excel'de toplam maliyet formülü](https://miro.medium.com/v2/resize:fit:700/1*MFgCBMD7c_RU1eM56CRGPw.png)
 
 Excel solver açılır.
 
 
-![Image 20](https://miro.medium.com/v2/resize:fit:700/1*6auF_Nrzu9fDeQ1Ou9ZoXw.png)
+![Excel Solver penceresi](https://miro.medium.com/v2/resize:fit:700/1*6auF_Nrzu9fDeQ1Ou9ZoXw.png)
 
 
-![Image 21](https://miro.medium.com/v2/resize:fit:700/1*KkqGmTl8G-wMnVGjNVChnw.png)
+![Excel Solver sonucu: toplam maliyet 20200](https://miro.medium.com/v2/resize:fit:700/1*KkqGmTl8G-wMnVGjNVChnw.png)
 
 Toplam maliyet 20200 TL olarak bulunur.

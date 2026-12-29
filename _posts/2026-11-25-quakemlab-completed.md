@@ -12,6 +12,10 @@ event_label_en: Completed
 thumbnail: /assets/img/news/udap-quakemlab.webp
 categories:
   - Haberler
+tags:
+- deprem
+- araştırma projeleri
+- TÜBİTAK
 redirect_from:
   - /haberler/udap-quakemlab-deprem-odak-parametreleri/
 ---

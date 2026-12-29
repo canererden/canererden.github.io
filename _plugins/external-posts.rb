@@ -9,7 +9,11 @@ module ExternalPosts
 
     def generate(site)
       normalise_title = ->(title) { title.to_s.unicode_normalize(:nfkc).downcase.gsub(/[^\p{L}\p{N}]/, '') }
-      known_titles = site.collections['posts'].docs.map { |doc| normalise_title.call(doc.data['title']) }
+      # A post can name its Medium copy with `medium_title`, so that the copy is not
+      # listed a second time when the two titles differ.
+      known_titles = site.collections['posts'].docs.flat_map do |doc|
+        [doc.data['title'], doc.data['medium_title']].compact.map { |title| normalise_title.call(title) }
+      end
       Array(site.config['external_sources']).each do |src|
         Jekyll.logger.info "External posts:", "Fetching #{src['name']}"
 

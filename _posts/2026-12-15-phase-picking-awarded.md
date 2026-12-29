@@ -12,6 +12,10 @@ event_label_en: Funding awarded
 thumbnail: /assets/img/news/3501-faz-yakalama.webp
 categories:
   - Haberler
+tags:
+- deprem
+- araştırma projeleri
+- TÜBİTAK
 redirect_from:
   - /haberler/tubitak-3501-faz-yakalama-projesi/
 ---

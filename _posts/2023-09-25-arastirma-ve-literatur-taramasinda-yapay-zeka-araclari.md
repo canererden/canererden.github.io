@@ -1,14 +1,12 @@
 ---
 layout: post
-title: 2- Araştırma ve Literatür Taramasında Kullanılabilecek Yapay Zeka Araçları
+title: "Literatür Taraması için Yapay Zekâ Araçları: 19 Seçenek"
 date: 2023-09-25
 giscus_comments: true
 tags:
-- yapay zekâ
-- akademik çalışma
+- yapay zekâ araçları
 - literatür taraması
-- araştırma
-description: 'Literatür taraması ve araştırma sürecini hızlandıran yapay zekâ araçları: Elicit, Research Rabbit, Scite, Connected Papers ve benzeri platformların karşılaştırması.'
+description: "Literatür taramasında kullanılabilecek 19 yapay zekâ aracı: scite, Consensus, Elicit, Semantic Scholar, ResearchRabbit, Rayyan ve diğerleri hangi işe yarıyor?"
 categories:
 - Yapay Zekâ
 ---
@@ -49,3 +47,7 @@ Bu araçlar, araştırmacılara farklı ihtiyaçlarına uygun şekillerde yardı
 17. **Scinapse:** Bilimsel makalelere erişim ve yönetim konusunda kullanışlıdır. [https://scinapse.io/](https://scinapse.io/)
 18. **Readx:** Bilimsel makalelere erişim ve yönetim konusunda kullanışlıdır. [https://readx.io/](https://readx.io/)
 19. **Read by QxMD:** Bilimsel makalelere erişim ve yönetim konusunda kullanışlıdır. [https://www.qxmd.com/read-by-qxmd/](https://www.qxmd.com/read-by-qxmd/)
+
+---
+
+Bu yazı bir serinin parçası. Diğer araçlar için serinin giriş yazısına bakabilirsiniz: [Akademik çalışmada yapay zekâ araçları](/blog/2023/akademik-alanda-kullanilabilecek-yapay-zeka-araclari/).

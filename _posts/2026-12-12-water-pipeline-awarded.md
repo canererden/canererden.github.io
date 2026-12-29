@@ -12,6 +12,11 @@ event_label_en: Funding awarded
 thumbnail: /assets/img/news/udap-boru-hatlari.webp
 categories:
   - Haberler
+tags:
+- deprem
+- araştırma projeleri
+- TÜBİTAK
+- açıklanabilir yapay zekâ
 redirect_from:
   - /haberler/udap-su-atiksu-boru-hatlari-deprem-riski/
 ---

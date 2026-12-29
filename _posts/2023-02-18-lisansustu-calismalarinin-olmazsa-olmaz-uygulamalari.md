@@ -1,14 +1,11 @@
 ---
 layout: post
-title: Lisansüstü çalışmalarının olmazsa olmaz uygulamaları
+title: "Lisansüstü Çalışmaların Olmazsa Olmaz Uygulamaları"
 date: 2023-02-18
 tags:
-- akademik çalışma
-- dijital araçlar
-- veri bilimi
-- optimizasyon
-- yazılım
-description: 'Lisansüstü çalışmalar boyunca kullandığım ve memnun kaldığım dijital araçlar: kaynak yönetimi, not tutma, yazım, veri analizi ve görselleştirme için pratik bir liste.'
+- verimlilik
+- lisansüstü eğitim
+description: "Araştırma yaparken kullandığım araçlar: kaynak yönetimi için Zotero, çizim için draw.io, görevler için TickTick, notlar için Obsidian, dergi takibi için Inoreader."
 categories:
 - Akademik Çalışma
 ---
@@ -23,9 +20,9 @@ Zotero ile hem çalışmaya özel klasör oluşturarak bir düzen sağlıyorum h
 
 ## Görselleştirme ve Çizim Programı: Draw.io
 
-Bir akış şeması ya da konu hakkında bir diyagram çizmek istediğimde kullandığım program [draw.io](https://app.diagrams.net/). Masaüstü uygulaması oldukça pratik ve vektörel grafik(.svg) seçeneği ile yüksek çözünürlüklü grafikler elde edebiliyorum. Çizim konusunda MS Visio, edraw, Lucidchart vb. uygulamalarını da denedim ancak şuanda bilgisayarımda sadece draw.io uygulaması yüklü. Şu [adreste](https://thedigitalprojectmanager.com/tools/flowchart-software/) ilgili programlar listelenmiş durumda.
+Bir akış şeması ya da konu hakkında bir diyagram çizmek istediğimde kullandığım program [draw.io](https://app.diagrams.net/). Masaüstü uygulaması oldukça pratik ve vektörel grafik(.svg) seçeneği ile yüksek çözünürlüklü grafikler elde edebiliyorum. Çizim konusunda MS Visio, edraw, Lucidchart vb. uygulamalarını da denedim ancak şu anda bilgisayarımda sadece draw.io uygulaması yüklü. Şu [adreste](https://thedigitalprojectmanager.com/tools/flowchart-software/) ilgili programlar listelenmiş durumda.
 
-![](https://i.imgur.com/ocho1xh.png)
+![draw.io ile çizilmiş örnek](https://i.imgur.com/ocho1xh.png)
 
 ## Zaman Yönetimi Uygulaması: TickTick
 
@@ -46,12 +43,12 @@ Bu uygulama özel ve gizli kalsın istiyorum. Çok kişi kullanmasın, daha doğ
 
 Artık e-kitaplar üzerinden okuyoruz, araştırıyoruz, öğreniyoruz. E-kitapların düzenlenmesi için uygulamamız Calibre. Burada etiket düzeni kullanarak kitaplarımı organize ediyorum. Eklediğim kitaba uygun etiket verdikten sonra ön tanımlı kullanıcı kategorileri ile aşağıdaki görüntüdeki gibi düzenimi oluşturuyorum.
 
-![](https://i.imgur.com/A5fBDxy.png)
+![Calibre'de etiket ve kategori düzeni](https://i.imgur.com/A5fBDxy.png)
 
 ## Yayın ve Dergi Takibi: Inoreader
 
 Dergi ve yayın takibi için eski bir yöntem olan RSS sistemini kullanıyorum. RSS okuyucu olarak kullandığım Inoreader ile takip ettiğim dergilerin makalelerine ulaşabiliyorum. Bununla ilgili bir [video](https://youtu.be/jPjTQ9vrqvo) hazırlamıştım. Tabii ki bunun yanında Google Scholar alarmları kurmak gerekir. Sadece dergi takip etmek değil aynı zamanda konu hakkındaki makaleleri takip için Scholar Alert kullanılabilir.
 
-![](https://i.imgur.com/S50cYM7.png)
+![Inoreader'da dergi takibi](https://i.imgur.com/S50cYM7.png)
 
 Bunlar dışında Microsoft 365, Google Drive, Sumatra PDF, Notepad++ diğer olmazsa olmaz uygulamalarım.

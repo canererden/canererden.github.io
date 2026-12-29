@@ -1,12 +1,31 @@
+{%- comment -%}
+  Related posts, ranked by the number of shared tags. News of the same project
+  comes first and newer posts win a tie. Medium entries (posts with `redirect`)
+  are never listed, so readers and crawlers stay on this site.
+{%- endcomment -%}
 {%- assign lang = page.lang | default: 'tr' -%}
 {%- assign max_related = site.related_blog_posts.max_related | default: 3 -%}
-{%- assign related = site.related_posts | where_exp: "p", "p.url != page.url" -%}
+{%- assign ranked = "" | split: "" -%}
+{%- for p in site.posts -%}
+  {%- if p.url == page.url or p.redirect -%}{%- continue -%}{%- endif -%}
+  {%- assign score = 100 -%}
+  {%- for tag in page.tags -%}
+    {%- if p.tags contains tag -%}{%- assign score = score | plus: 2 -%}{%- endif -%}
+  {%- endfor -%}
+  {%- if page.project_id and p.project_id == page.project_id -%}{%- assign score = score | plus: 20 -%}{%- endif -%}
+  {%- if score > 100 and p.lang == lang -%}{%- assign score = score | plus: 1 -%}{%- endif -%}
+  {%- capture entry -%}{{ score }}|{{ p.date | date: '%Y%m%d%H%M' }}|{{ p.url }}{%- endcapture -%}
+  {%- assign ranked = ranked | push: entry -%}
+{%- endfor -%}
+{%- assign ranked = ranked | sort | reverse -%}
 
-{%- if related.size > 0 %}
+{%- if ranked.size > 0 %}
 <section class="related-posts">
   <h2>{% if lang == 'en' %}Read next{% else %}Sonraki okuma{% endif %}</h2>
   <ul class="side-list mt-3">
-    {%- for post in related limit: max_related %}
+    {%- for entry in ranked limit: max_related %}
+    {%- assign related_url = entry | split: '|' | last -%}
+    {%- assign post = site.posts | where: 'url', related_url | first %}
     <li>
       <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
       <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: '%d.%m.%Y' }}</time>

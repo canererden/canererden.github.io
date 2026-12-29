@@ -11,6 +11,9 @@ event_label: Başlangıç
 event_label_en: Project start
 categories:
   - Haberler
+tags:
+- araştırma projeleri
+- TÜBİTAK
 redirect_from:
   - /haberler/tubitak-3005-ihracat-tesvikleri-projesi-basladi/
 ---

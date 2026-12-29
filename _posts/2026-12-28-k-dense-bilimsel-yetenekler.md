@@ -2,18 +2,18 @@
 layout: post
 lang: tr
 title: "K-Dense Scientific Agent Skills Rehberi: Veri Bilimi için 14 Yetenek"
-description: K-Dense'in 177 bilimsel yeteneği arasından makine öğrenmesi, zaman serisi, optimizasyon ve kaynak tarama için seçtiğim 14 yeteneği ve Skillink ile kurulumunu anlatıyorum.
+description: "K-Dense'in 177 bilimsel yeteneğinden makine öğrenmesi, zaman serisi, optimizasyon ve kaynak tarama için seçtiğim 14'ü ve Skillink ile kurulumları."
 date: 2026-12-28 00:25:00 +0300
 last_modified_at: 2026-12-28 00:25:00 +0300
 author: Caner Erden
 categories:
 - Yapay Zekâ
 tags:
-- yapay zekâ
-- akademik çalışma
-- veri bilimi
+- Claude
 - makine öğrenmesi
 - optimizasyon
+- zaman serisi
+- açıklanabilir yapay zekâ
 keywords: K-Dense, Scientific Agent Skills, Skillink, scikit-learn, SHAP, aeon, TimesFM, pymoo, SimPy, GeoPandas, Pyzotero
 permalink: /k-dense-bilimsel-yetenekler/
 thumbnail: /assets/img/blog/k-dense-bilimsel-yetenekler.webp

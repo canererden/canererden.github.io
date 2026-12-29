@@ -1,20 +1,19 @@
 ---
 layout: post
-title: TÜBİTAK 2219 Doktora Sonrası Araştırma Bursu Süreci
+title: "TÜBİTAK 2219 Doktora Sonrası Araştırma Bursu: Başvuru Deneyimim"
+medium_title: "TÜBİTAK 2219 Doktora Sonrası Araştırma Bursu Süreci"
 date: 2024-07-29
 giscus_comments: true
 permalink: /2024/07/29/tubi-tak-2219-doktora-sonrasi-arastirma-bursu-sureci
 tags:
-- akademik çalışma
-- araştırma
 - TÜBİTAK
-- doktora sonrası
-description: TÜBİTAK 2219 Yurt Dışı Doktora Sonrası Araştırma Bursu başvuru sürecini, hazırladığım belgeleri ve Georgia Tech kabul aşamasını baştan sona anlatıyorum.
+- lisansüstü eğitim
+description: "TÜBİTAK 2219 bursuna ikinci başvurumda kabul aldım. Kabul mektubu, gerekli belgeler, değerlendirme, DS-2019 formu ve vize aşamalarını deneyimimle anlatıyorum."
 categories:
 - Akademik Çalışma
 ---
 
-![Image 2](https://miro.medium.com/v2/resize:fit:700/1*WuRArdT5_XZq-P8rilUOSA.png)
+![Dünya haritası üzerinde fotoğraf ve notlar, yazının kapak görseli](https://miro.medium.com/v2/resize:fit:700/1*WuRArdT5_XZq-P8rilUOSA.png)
 
 Herkese merhaba,
 

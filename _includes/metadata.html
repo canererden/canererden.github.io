@@ -53,7 +53,7 @@
     <meta name="keywords" content="{%- if page.keywords -%}{{ page.keywords | escape }}{%- else -%}{{ site.keywords | escape }}{%- endif -%}" />
 {%- endif %}
 
-{% if page.noindex or page.url == '/404.html' or page.url contains '/blog/tag/' or page.url contains '/blog/category/' or page.url contains '/blog/page/' %}
+{% if page.noindex or page.url == '/404.html' or page.url contains '/blog/tag/' or page.url contains '/blog/category/' or page.url contains '/blog/page/' or page.layout == 'archive-year' %}
     <meta name="robots" content="noindex, follow" />
 {% endif %}
 {% if page.entry %}
@@ -260,8 +260,10 @@
         "@type": "WebSite",
         "@id": {{ site.url | append: '/#website' | jsonify }},
         "url": {{ site.url | append: '/' | jsonify }},
-        "name": {{ title | jsonify }},
-        "description": {{ site.description | jsonify }},
+        "name": {{ site.first_name | append: ' ' | append: site.last_name | jsonify }},
+        "alternateName": [{{ site.title | jsonify }}, {{ site.title_en | default: site.title | jsonify }}],
+        "description": {{ site.description | normalize_whitespace | strip | jsonify }},
+        "inLanguage": ["tr", "en"],
         "publisher": {
           "@id": {{ site.url | append: '/#person' | jsonify }}
         }
@@ -269,6 +271,46 @@
     </script>
 {%- endif %}
 
+    {% if site.serve_schema_org and page.layout == 'post' and page.date %}
+    {%- assign post_lang = page.lang | default: 'tr' -%}
+    {%- assign post_url = page.url | absolute_url -%}
+    <!-- Article data for blog posts -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "BlogPosting",
+            "@id": {{ post_url | append: '#article' | jsonify }},
+            "mainEntityOfPage": {{ post_url | jsonify }},
+            "headline": {{ page.title | strip_html | jsonify }},
+            "description": {{ meta_description | strip_html | normalize_whitespace | strip | jsonify }},
+            "inLanguage": {{ post_lang | jsonify }},
+            "datePublished": {{ page.date | date_to_xmlschema | jsonify }},
+            "dateModified": {{ page.last_modified_at | default: page.date | date_to_xmlschema | jsonify }},
+            {% if share_image %}"image": {{ share_image | absolute_url | jsonify }},{% endif %}
+            {% if page.categories.size > 0 %}"articleSection": {{ page.categories | first | jsonify }},{% endif %}
+            {% if page.tags.size > 0 %}"keywords": {{ page.tags | join: ', ' | jsonify }},{% endif %}
+            "author": {
+              "@type": "Person",
+              "@id": {{ site.url | append: '/#person' | jsonify }},
+              "name": {{ site.first_name | append: ' ' | append: site.last_name | jsonify }},
+              "url": {{ site.url | append: '/' | jsonify }}
+            },
+            "publisher": { "@id": {{ site.url | append: '/#person' | jsonify }} },
+            "isPartOf": { "@id": {{ site.url | append: '/#website' | jsonify }} }
+          },
+          {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              { "@type": "ListItem", "position": 1, "name": "Blog", "item": {{ '/blog/' | absolute_url | jsonify }} },
+              { "@type": "ListItem", "position": 2, "name": {{ page.title | strip_html | jsonify }} }
+            ]
+          }
+        ]
+      }
+    </script>
+    {% endif %}
     {% if page.url == '/' or page.url == '/tr/' %}
     <!-- Explicit Person Schema for Homepage SEO -->
     <script type="application/ld+json">

@@ -1,14 +1,12 @@
 ---
 layout: post
-title: 2- Yazma ve Dilbilgisi Yardımcısı olarak Kullanılabilecek Yapay Zeka Araçları
+title: "Akademik Yazım ve Dilbilgisi için 13 Yapay Zekâ Aracı"
 date: 2023-09-25
 giscus_comments: true
 tags:
-- yapay zekâ
-- akademik çalışma
+- yapay zekâ araçları
 - akademik yazım
-- dil araçları
-description: 'Yazma ve dilbilgisi desteği sağlayan yapay zekâ araçları: Grammarly, DeepL Write, QuillBot ve akademik yazımda doğru kullanım biçimleri.'
+description: "Akademik metinlerde yazım ve dilbilgisi için 13 yapay zekâ aracı: Grammarly, Paperpal, ProWritingAid, Trinka, Writefull, QuillBot ve LanguageTool neler sunuyor?"
 categories:
 - Yapay Zekâ
 ---
@@ -26,13 +24,13 @@ categories:
   - [Wordvice AI](#wordvice-ai)
   - [Hemingway Editor](#hemingway-editor)
   - [Quillbot](#quillbot)
-  - [Scholarly](#scholarly)
+  - [Scholarcy](#scholarcy)
   - [LanguageTool](#languagetool)
   - [EssayBot](#essaybot)
 
-# Yazma ve Dilbilgisi Yardımcıları
+## Yazma ve Dilbilgisi Yardımcıları
 
-## Grammarly 
+### Grammarly 
 [grammarly.com](https://grammarly.com/)
 
 <div align="center">
@@ -40,9 +38,7 @@ categories:
 
 Dilbilgisi açısından, kullanıcılar yapay zeka destekli çevrimiçi yazma yardımcısı Grammarly ile yazılarını geliştirebilirler. Grammarly, dilbilgisi, yazım, noktalama işaretleri ve dil stilini iyileştirmek için çeşitli araçlar sunar.
 
-**Dilbilgisi ve Yazım Kontrolü:** Grammarly, kullanıcıların metinlerini dilbilgisi hatalarına ve yazım hatalarına karşı kontrol etmelerine yardımcı olur. Noktalama işaretleri
-
- dahil olmak üzere yazım hatalarını düzeltir.
+**Dilbilgisi ve Yazım Kontrolü:** Grammarly, kullanıcıların metinlerini dilbilgisi hatalarına ve yazım hatalarına karşı kontrol etmelerine yardımcı olur. Noktalama işaretleri dahil olmak üzere yazım hatalarını düzeltir.
 
 **Stil ve Ton Düzenlemeleri:** Grammarly, metinlerin stilini ve tonunu iyileştirmek için öneriler sunar. Bu, metnin daha tutarlı ve etkili olmasına yardımcı olabilir.
 
@@ -64,7 +60,7 @@ Ayrıca üniversitelere sunulan Grammarly Premium üyeliği ile ilgili bilgi alm
 
 Word eklentisi sayesinde yazılarınızı doğrudan Word belgeleri üzerinde düzenleyebilirsiniz. Word eklentisi uzun dokümanlarda çok stabil çalışmasa da sabırlı bir kullanıcı ya da kısa yazılar için iş görebilir :) 
 
-## AJE's Free Grammar Check Tool
+### AJE's Free Grammar Check Tool
 
 [https://www.aje.com/grammar-check/](https://www.aje.com/grammar-check/)
 
@@ -74,7 +70,7 @@ AJE'nin ücretsiz Dilbilgisi Kontrolü, dil kalitesini kontrol etme sürecini h�
 
 Gramer Kontrolü, makalenizin hedef derginize gönderilmeden önce dil revizyonlarından faydalanıp yararlanamayacağını anlamanıza yardımcı olabilir. Özellikle akademik ve teknik yazılara yönelik bir araç oluşturmak için en son teknolojiye sahip makine öğrenimini kullanılmaktadır.
 
-## Copy.ai
+### Copy.ai
 [https://copy.ai/](https://copy.ai/)
 
 <div align="center">
@@ -95,7 +91,7 @@ Copy.ai, metin yazarları, pazarlamacılar ve içerik üreticileri için hızlı
 
 Görebildiğim kadarıyla 30.000 karaktere kadar ücretsiz kullanım imkanı sunuyor. Ücretsiz sürümde oluşturulan metinlerin sonunda "Made with Copy.ai" ibaresi yer alıyor. Ücretli sürümde bu ibare kaldırılabiliyor.
 
-## Paperpal
+### Paperpal
 [https://paperpal.com/](https://paperpal.com/)
 
  Paperpal, akademik yazılarınızı geliştirmenize yardımcı olan bir editör ve MS Word eklentisi sunan bir araçtır. Bu tür araçlar, yazım hatalarını, dil bilgisi sorunlarını ve yazı stilini geliştirmek için öneriler sunarak akademik yazıları daha etkili hale getirmenize yardımcı olabilir. MS Word eklentisi, kullanıcıların yazılarını doğrudan Word belgeleri üzerinde düzenleyerek işlerini kolaylaştırır.
@@ -106,7 +102,7 @@ MS Word eklentileri, kullanıcıların metinlerini yazarken veya düzenlerken bu
 
 Aylık 200 düzeltmeye kadar ücretsiz olarak sunuyor. Ayrıca Word eklentisi sayesinde yazılarınızı doğrudan Word belgeleri üzerinde düzenleyebilirsiniz.
 
-## ProWritingAid 
+### ProWritingAid 
 [prowritingaid.com](https://prowritingaid.com/)
 
  ProWritingAid, kullanıcıların yazılarını düzeltmelerine ve geliştirmelerine yardımcı olan bir dilbilgisi ve yazım aracıdır. Bu araç, dilbilgisi, yazım, noktalama işaretleri ve dil stilini iyileştirmek için çeşitli araçlar sunar.
@@ -129,7 +125,7 @@ ProWritingAid, kullanıcıların yazılı iletişimlerini daha etkili ve doğru 
 
 Birçok eklenti ve entegrasyon seçeneği sunuyor. Ayrıca Word eklentisi sayesinde yazılarınızı doğrudan Word belgeleri üzerinde düzenleyebilirsiniz.
 
-## Trinka
+### Trinka
 [trinka.ai](https://trinka.ai/)
 
  Trinka, akademik ve teknik metinlerinizde dil düzeltme konusunda size yardımcı olabilecek etkili bir yapay zeka aracıdır.
@@ -142,16 +138,14 @@ Premium sürümünün yıllık 80 dolarlık bir ücretle sunulduğunu belirtmek 
 
 Sonuç olarak, Trinka, akademik ve teknik yazılarınızın dil bilgisi ve yazım hatalarını düzeltmek için kullanabileceğiniz etkili bir çevrimiçi araç olarak dikkat çekmektedir. Ücretsiz sürümü, aylık 5000 kelime sınırlamasıyla çoğu kullanıcının ihtiyaçlarını karşılayabilirken, daha fazla özellik ve hız için Premium sürümüne yatırım yapma seçeneği de mevcuttur. Trinka'nın kolay kullanımı ve etkili düzeltme önerileri, yazılarınızın kalitesini artırmak için güçlü bir yardımcı olabilir.
 
-## Writefull
+### Writefull
 [writefull.com](https://writefull.com/)
 
  Writefull, yazılarınızı geliştirmek ve dil kullanımınızı mükemmelleştirmek için tasarlanmış bir yazılım aracıdır. Bu araç, metinlerinizi analiz eder ve size yazım hataları, dilbilgisi düzeltmeleri ve yazılarınızın daha akıcı hale gelmesini sağlayacak öneriler sunar.
 
 1. **Dilbilgisi ve Yazım Kontrolü:** Writefull, yazım hatalarını tespit eder ve size düzeltme önerileri sunar. Bu sayede yazılarınız daha profesyonel ve güvenilir bir izlenim bırakır.
 
-2. **Kelime ve İfade Önerileri:** Kelime seçimleri ve ifadeler, yazılarınızın etkisini büyük ölçüde etkileyebilir. Writefull, daha uygun kelime seç
-
-enekleri ve ifadeleri önererek yazılarınızı daha zengin hale getirir.
+2. **Kelime ve İfade Önerileri:** Kelime seçimleri ve ifadeler, yazılarınızın etkisini büyük ölçüde etkileyebilir. Writefull, daha uygun kelime seçenekleri ve ifadeleri önererek yazılarınızı daha zengin hale getirir.
 
 3. **Akademik Yazılar İçin Uygunluk:** Writefull, özellikle akademik yazılar yazanlar için büyük bir yardımcıdır. Makalelerinizi bilimsel terminolojiye uygun hale getirir ve atıf önerileri sunar.
 
@@ -163,7 +157,7 @@ Writefull, kullanımı kolay bir arayüze sahiptir ve çeşitli yazı türleri i
 
 Sonuç olarak, Writefull, yazılarınızın kalitesini artırmak ve daha etkili iletişim kurmanızı sağlamak için güçlü bir araçtır. Dilbilgisi, yazım ve ifade konularında sizi desteklerken, akademik yazılarınızı daha profesyonel hale getirmeniz için özellikle faydalıdır. Writefull ile yazılarınızı mükemmelleştirin ve iletişim becerilerinizi geliştirin.
 
-## Wordvice AI
+### Wordvice AI
 
 [https://wordvice.ai/](https://wordvice.ai/) 
 <div align="center">
@@ -175,12 +169,12 @@ Wordvice AI, akademik makalelerde, ödevlerde, iş e-postalarında ve diğer İn
 - Anlaşılması kolay hata açıklamaları sağlar
 - Akademik makaleler, iş/e-posta metin düzeltmeleri konusunda uzmandır
 
-## Hemingway Editor
+### Hemingway Editor
 [hemingwayapp.com](https://hemingwayapp.com/)
 
 Hemingway Editor, kullanıcıların yazılarını düzeltmelerine ve geliştirmelerine yardımcı olan bir dilbilgisi ve yazım aracıdır. Bu araç, dilbilgisi, yazım, noktalama işaretleri ve dil stilini iyileştirmek için çeşitli araçlar sunar.
 
-## Quillbot
+### Quillbot
 [https://quillbot.com/](https://quillbot.com/)
 
 <div align="center">
@@ -190,8 +184,8 @@ Quillbot, özellikle akademik araştırmacılar için yararlı olan yazma ve dil
 
 Quillbot ayrıca, ana dili İngilizce olmayan kişiler veya dil becerilerini geliştirmek isteyen araştırmacılar için özellikle yararlı olabilecek önerileriyle ilgili açıklamalar da sunuyor. Yabancı dildeki kaynaklarla çalışanlar için Quillbot, doğru referanslamayı sağlamak amacıyla metni birçok farklı dile çevirebilir.
 
-## Scholarly
-[https://scholarly.ai/](https://scholarly.ai/)
+### Scholarcy
+[https://www.scholarcy.com/](https://www.scholarcy.com/)
 
 <div align="center">
 </div>
@@ -200,12 +194,12 @@ Scholarcy, en son araştırmaları takip etmenize ve herhangi bir belgenin işin
 
 Scholarcy, herhangi bir Word veya PDF belgesinin özet bilgi kartını oluşturur ve alıntı yapılan kaynakların açık erişim sürümlerine bağlantılar içerir. Ayrıca, bilgileri daha kolay anlaşılır bir şekilde görüntülemek için makalelerden şekil, tablo ve görseller çıkaracak şekilde de yapılandırılabilir.
 
-## LanguageTool
+### LanguageTool
 [languagetool.org](https://languagetool.org/)
 
 LanguageTool, kullanıcıların yazılarını düzeltmelerine ve geliştirmelerine yardımcı olan bir dilbilgisi ve yazım aracıdır. Bu araç, dilbilgisi, yazım, noktalama işaretleri ve dil stilini iyileştirmek için çeşitli araçlar sunar.
 
-## EssayBot
+### EssayBot
 [https://essaybot.com/](https://essaybot.com/)
 
 EssayBot, öğrencilerin ve yazılı içerik üreticilerinin yazma süreçlerini hızlandırmalarına yardımcı olan bir yapay zeka tabanlı yazma asistanıdır. EssayBot, metin yazma görevlerini kolaylaştırmak için öneriler sunar ve kullanıcıların yazdıkları metinleri geliştirmelerine yardımcı olur.
@@ -218,3 +212,7 @@ EssayBot'ın bazı özellikleri şunlardır:
 - **Dilbilgisi ve Yazım Kontrolü:** Metinlerdeki dilbilgisi hatalarını ve yazım hatalarını düzeltir.
 
 EssayBot, yazma sürecini hızlandırmak ve kullanıcıların yazdıkları metinleri geliştirmelerine yardımcı olmak için kullanılabilecek bir araçtır. Ancak, akademik bağlamda kullanılırken öğrencilerin kendi araştırmalarını yapmaları ve metinleri özgün ve doğru bir şekilde oluşturmaları önemlidir.
+
+---
+
+Bu yazı bir serinin parçası. Diğer araçlar için serinin giriş yazısına bakabilirsiniz: [Akademik çalışmada yapay zekâ araçları](/blog/2023/akademik-alanda-kullanilabilecek-yapay-zeka-araclari/).

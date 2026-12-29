@@ -1,14 +1,12 @@
 ---
 layout: post
-title: 1- Akademik Alanda Kullanılabilecek Yapay Zeka Araçları
+title: "Akademik Çalışmada Yapay Zekâ Araçları: Amaca Göre Rehber"
 date: 2023-09-25
 giscus_comments: true
 tags:
-- yapay zekâ
-- akademik çalışma
-- dijital araçlar
-- üniversite
-description: Akademisyenlerin ve öğrencilerin günlük işlerinde kullanabileceği yapay zekâ araçlarına genel bakış; serinin giriş yazısı.
+- yapay zekâ araçları
+- ChatGPT
+description: "Yazım, literatür taraması, belge okuma, zaman yönetimi ve öğrenme için yapay zekâ araçları: amacınıza göre doğru listeye götüren giriş yazısı."
 categories:
 - Yapay Zekâ
 ---
@@ -20,21 +18,21 @@ Akademik alanda başarı, artık öğrencilerin ve akademisyenlerin kullanabilec
 Bu araçlar, çeşitli kullanım amaçlarına hizmet etmek üzere tasarlanmış yapay zeka destekli uygulamalardır. Bu araçların temel kullanım amaçlarına göre şu şekilde listeledim:
 
 1. **Yazma ve Dilbilgisi Yardımcıları:**
-   - Grammarly ve Paperpal gibi araçlar, kullanıcıların yazılarını düzeltmelerine, dilbilgisi hatalarını düzeltmelerine ve yazım, netlik, stil ve ton gibi yazma özelliklerini geliştirmelerine yardımcı olur. İletişim becerilerini artırır. Okumak için şu linki takip edebilirsiniz: [Akademik Yazılarınızı Geliştirmek İçin Yazma ve Dilbilgisi Yardımcısı Yapay Zeka Uygulaması](https://canererden.com/blog/2023/yazma-ve-dilbilgisi-yardimcisi-olarak-yapay-zeka-araclari)
+   - Grammarly ve Paperpal gibi araçlar, kullanıcıların yazılarını düzeltmelerine, dilbilgisi hatalarını düzeltmelerine ve yazım, netlik, stil ve ton gibi yazma özelliklerini geliştirmelerine yardımcı olur. İletişim becerilerini artırır. Okumak için şu linki takip edebilirsiniz: [Akademik Yazılarınızı Geliştirmek İçin Yazma ve Dilbilgisi Yardımcısı Yapay Zeka Uygulaması](/blog/2023/yazma-ve-dilbilgisi-yardimcisi-olarak-yapay-zeka-araclari/)
 
 2. **Araştırma ve Literatür Tarama:**
-   - HeyScience, Rayyan ve diğer benzer araçlar, araştırmacılara ve öğrencilere bilimsel araştırma yapma, literatür tarama ve makaleler üzerinde çalışma konularında yardımcı olur. Bilimsel araştırmalarda ve eğitimde kullanılırlar. Okumak için şu linki takip edebilirsiniz: [Araştırma ve Literatür Taramasında Kullanılabilecek Yapay Zeka Araçları](https://canererden.com/blog/2023/arastirma-ve-literatur-taramasinda-yapay-zeka-araclari/)
+   - HeyScience, Rayyan ve diğer benzer araçlar, araştırmacılara ve öğrencilere bilimsel araştırma yapma, literatür tarama ve makaleler üzerinde çalışma konularında yardımcı olur. Bilimsel araştırmalarda ve eğitimde kullanılırlar. Okumak için şu linki takip edebilirsiniz: [Araştırma ve Literatür Taramasında Kullanılabilecek Yapay Zeka Araçları](/blog/2023/arastirma-ve-literatur-taramasinda-yapay-zeka-araclari/)
 
 3. **Belge Okuma ve Anlama:**
-   - ChatPDF gibi araçlar, kullanıcıların yazılı metinleri daha iyi anlamalarına, özetlemelerine ve işlemelerine yardımcı olur. Belirli bir amaca hizmet eden bir araç seçerken, kullanıcının ihtiyaçlarına ve tercihlerine göre hangi özelliklerin en uygun olduğunu düşünmek önemlidir. Okumak için şu linki takip edebilirsiniz: [Belge Okuma ve Anlama için Yapay Zeka Araçları](https://canererden.com/blog/2023/belge-okuma-anlamada-yapay-zeka-araclari/)
+   - ChatPDF gibi araçlar, kullanıcıların yazılı metinleri daha iyi anlamalarına, özetlemelerine ve işlemelerine yardımcı olur. Belirli bir amaca hizmet eden bir araç seçerken, kullanıcının ihtiyaçlarına ve tercihlerine göre hangi özelliklerin en uygun olduğunu düşünmek önemlidir. Okumak için şu linki takip edebilirsiniz: [Belge Okuma ve Anlama için Yapay Zeka Araçları](/blog/2023/belge-okuma-anlamada-yapay-zeka-araclari/)
 
 4. **Zaman Yönetimi ve Verimlilik:**
-   - ProofHub, Upword AI gibi araçlar, kullanıcıların web sayfalarını veya videoları hızlı bir şekilde özetleyerek araştırma ve öğrenme süreçlerini hızlandırmalarına yardımcı olur. Verimliliği artırarak zamandan tasarruf sağlar. Okumak için şu linki takip edebilirsiniz: [Zaman Yönetimi ve Verimlilik için Yapay Zeka Araçları](https://canererden.com/blog/2023/zaman-yonetimi-ve-verimlilik-icin-yapay-zeka-araclari/)
+   - ProofHub, Upword AI gibi araçlar, kullanıcıların web sayfalarını veya videoları hızlı bir şekilde özetleyerek araştırma ve öğrenme süreçlerini hızlandırmalarına yardımcı olur. Verimliliği artırarak zamandan tasarruf sağlar. Okumak için şu linki takip edebilirsiniz: [Zaman Yönetimi ve Verimlilik için Yapay Zeka Araçları](/blog/2023/zaman-yonetimi-ve-verimlilik-icin-yapay-zeka-araclari/)
 
 5. **Kişiselleştirilmiş Öğrenme Deneyimi:**
-   - Tutor AI ve RAx gibi uygulamalar, öğrencilere kişiselleştirilmiş öğrenme deneyimleri sunar. Kullanıcıların belirli konuları öğrenmelerine ve öğrenme hızlarını ayarlamalarına olanak tanır. Okumak için şu linki takip edebilirsiniz: [Kişiselleştirilmiş Öğrenme Deneyimi için Yapay Zeka Araçları](https://canererden.com/blog/2023/kisisellestirilmis-ogrenme-deneyimi-icin-yapay-zeka-araclari/)
+   - Tutor AI ve RAx gibi uygulamalar, öğrencilere kişiselleştirilmiş öğrenme deneyimleri sunar. Kullanıcıların belirli konuları öğrenmelerine ve öğrenme hızlarını ayarlamalarına olanak tanır. Okumak için şu linki takip edebilirsiniz: [Kişiselleştirilmiş Öğrenme Deneyimi için Yapay Zeka Araçları](/blog/2023/kisisellestirilmis-ogrenme-deneyimi-icin-yapay-zeka-araclari/)
 6. **Diğer Yapay Zeka Araçları:**
-   - Diğer araçları burada listeledim: [Akademik Hayatta Kullanılabilecek Diğer Yapay Zekâ Araçları](https://canererden.com/blog/2023/diger-yapay-zeka-araclari/)
+   - Diğer araçları burada listeledim: [Akademik Hayatta Kullanılabilecek Diğer Yapay Zekâ Araçları](/blog/2023/diger-yapay-zeka-araclari/)
 
 ## Popüler Chatbot Uygulamaları
 
@@ -54,11 +52,11 @@ Bu yapay zeka sohbet robotu ayrıca araştırma soruları, hipotezler veya deney
 
 Aşağıdaki blog gönderisinde ChatGPT'nin akademik alanda nasıl kullanılabileceğini daha ayrıntılı olarak inceleyebilirsiniz: 
 
-[ChatGPT: Akademik Araştırmalarda Kullanımı](https://canererden.com/blog/2023/akademik_yayinlarda_chatgpt_promptlar/)
+[ChatGPT: Akademik Araştırmalarda Kullanımı](/blog/2023/akademik_yayinlarda_chatgpt_promptlar/)
 
 Youtube'da bu konuda bir video da bulunmaktadır:
 
-[![Video Title](https://img.youtube.com/vi/IqfYYxmbTuM/0.jpg)](https://www.youtube.com/watch?v=IqfYYxmbTuM)
+[![ChatGPT'nin akademik alanda kullanımı üzerine video](https://img.youtube.com/vi/IqfYYxmbTuM/0.jpg)](https://www.youtube.com/watch?v=IqfYYxmbTuM)
 
 Ancak, ChatGPT'nin sunduğu bilgilerin her zaman doğru ve güncel olmadığını unutmamanız önemlidir. Araştırma sürecinizin her aşamasında dikkatli ve eleştirel bir yaklaşım benimsemeli ve güvenilir kaynakları kullanmalısınız. ChatGPT, araştırma çalışmalarınızı destekleyebilir, ancak bu destek kapsamlı bir insan incelemesi ve güvenilir kaynakların kullanımı ile tamamlanmalıdır.
 
@@ -79,11 +77,11 @@ Bard, akademik araştırmacılara çeşitli şekillerde yardımcı olabilir. Ör
 
 Bununla ilgili daha fazla bilgi için aşağıdaki videoyu izleyebilirsiniz:
 
-[![Video Title](https://img.youtube.com/vi/PbiwGAU5rj0/0.jpg)](https://www.youtube.com/watch?v=PbiwGAU5rj0)
+[![Google Bard'ın akademik alanda kullanımı üzerine video](https://img.youtube.com/vi/PbiwGAU5rj0/0.jpg)](https://www.youtube.com/watch?v=PbiwGAU5rj0)
 
 Yine hatırlatalım... Güvenilir bilimsel kaynakları kullanarak kapsamlı bir literatür taraması yapmanız gerektiğini unutmamanız önemlidir.
 
-# Kaynaklar
+## Kaynaklar
 
 https://www.researchgate.net/publication/370902390_Top_FREE_Ai_Tools_for_Research_and_Academic_Writing_2023
 

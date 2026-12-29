@@ -9,9 +9,7 @@ author: Caner Erden
 categories:
 - Yapay Zekâ
 tags:
-- yapay zekâ
 - Claude
-- akademik çalışma
 - literatür taraması
 - akademik yazım
 keywords: Scholar Kit, Claude skills, Claude yetenekleri, Claude Code, LaTeX, kaynakça kontrolü, OpenAlex, arXiv, çift kör hakemlik

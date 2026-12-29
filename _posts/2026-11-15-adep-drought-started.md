@@ -12,6 +12,9 @@ event_label_en: Project start
 thumbnail: /assets/img/news/adep-kuraklik.webp
 categories:
   - Haberler
+tags:
+- araştırma projeleri
+- açıklanabilir yapay zekâ
 redirect_from:
   - /haberler/adep-kuraklik-erken-uyari-projesi-basladi/
 ---

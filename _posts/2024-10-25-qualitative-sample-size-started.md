@@ -11,6 +11,11 @@ event_label: Başlangıç
 event_label_en: Project start
 categories:
   - Haberler
+tags:
+- araştırma projeleri
+- TÜBİTAK
+- araştırma yöntemleri
+- makine öğrenmesi
 redirect_from:
   - /haberler/tubitak-3005-nitel-arastirma-projesi-basladi/
 ---
