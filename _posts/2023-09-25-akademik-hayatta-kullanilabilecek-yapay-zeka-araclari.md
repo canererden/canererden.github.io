@@ -4,12 +4,8 @@ title: Akademik Hayatta Kullanılabilecek Diğer Yapay Zekâ Araçları
 date: 2023-09-25
 giscus_comments: true
 tags:
-- yapay zekâ
-- akademik çalışma
-- dijital araçlar
-- akademik yazım
-- literatür taraması
-description: 'Akademik hayatta işinizi kolaylaştıracak diğer yapay zekâ araçları: sunum, görselleştirme, transkripsiyon ve çeviri alanlarından bir seçki.'
+- yapay zekâ araçları
+description: "Akademik işlerde kullanılabilecek diğer yapay zekâ araçları: çeviri için DeepL, görsel için Bing Image Creator, özgeçmiş için Kickresume, not için Glasp ve AudioPen."
 categories:
 - Yapay Zekâ
 ---
@@ -28,9 +24,9 @@ categories:
   - [1.9. Audioopen](#19-audioopen)
 - [2. Kaynaklar](#2-kaynaklar)
 
-# 1. Diğer Yapay Zeka Araçları
+## 1. Diğer Yapay Zeka Araçları
 
-## 1.1. DeepL
+### 1.1. DeepL
 
 [https://www.deepl.com/](https://www.deepl.com/)
 
@@ -46,7 +42,7 @@ DeepL, çeviri yapmak için kullanılan bir yapay zeka aracıdır. Bu araç, kul
 6. **Yüksek Hız:** DeepL, çevirileri hızlı bir şekilde yapar. Bu, kullanıcıların zaman tasarrufu yapmalarına yardımcı olur.
 7. **Yüksek Güvenilirlik:** DeepL, çevirileri güvenilir bir şekilde yapar. Bu, kullanıcıların çevirileri daha iyi anlamalarına yardımcı olur.
 
-## 1.2. Bing Image Creator
+### 1.2. Bing Image Creator
 
 Bing AI Image Creator, görsel oluşturmak için kullanılan bir yapay zeka aracıdır. Bu araç, kullanıcıların doğal dilde bir görseli tanımlamalarına ve istedikleri konuya uygun görselleri üretmelerine olanak tanır. İşte Bing AI Image Creator'ın bazı özellikleri:
 
@@ -58,7 +54,7 @@ Bing AI Image Creator, görsel oluşturmak için kullanılan bir yapay zeka arac
 
 Bing AI Image Creator, görsel içerik oluşturmak isteyenler için kullanışlı bir araç olabilir. İstediğiniz konuya uygun ve akılda kalıcı görselleri hızlıca oluşturmanıza yardımcı olabilir.
 
-## 1.3. Hocoos
+### 1.3. Hocoos
 [https://hocoos.com/](https://hocoos.com/)
 
 Hocoos AI Web Sitesi Oluşturucu, hızlı ve kolay bir şekilde web siteleri oluşturmanıza yardımcı olabilen yapay zeka destekli bir araçtır. İşte Hocoos'un bazı özellikleri:
@@ -73,7 +69,7 @@ Hocoos AI Web Sitesi Oluşturucu, hızlı ve kolay bir şekilde web siteleri olu
 
 Hocoos AI Web Sitesi Oluşturucu, özellikle üniversite projeleri veya kişisel bloglar için hızlı ve etkili bir web sitesi oluşturmak isteyenler için kullanışlı bir araç olabilir.
 
-## 1.4. Kickresume
+### 1.4. Kickresume
 [https://www.kickresume.com/](https://www.kickresume.com/)
 
 Kickresume, özgeçmişinizi oluşturmanıza ve iş görüşmesine hazırlanmanıza yardımcı olan yapay zeka destekli bir araçtır. İş görüşmesi hazırlığına yönelik sorular, derinlemesine kariyer tavsiyeleri ve profesyonel özgeçmişler oluşturmanıza yardımcı olan bazı özelliklere sahiptir. İşte Kickresume'un bazı özellikleri:
@@ -88,7 +84,7 @@ Kickresume, özgeçmişinizi oluşturmanıza ve iş görüşmesine hazırlanman�
 
 Kickresume, öğrenciler ve iş arayanlar için özgeçmişlerini oluşturmak ve iş görüşmelerine hazırlanmak için kullanışlı bir araç olabilir.
 
-## 1.5. Replika
+### 1.5. Replika
 [https://replika.ai/](https://replika.ai/)
 
 Replika AI, öğrenciler ve diğer kullanıcılar için kişisel bir yapay zeka sohbet robotu olarak tasarlanmış bir uygulamadır. İşte Replika AI'nın bazı özellikleri:
@@ -103,7 +99,7 @@ Replika AI, öğrenciler ve diğer kullanıcılar için kişisel bir yapay zeka 
 
 Replika AI, özellikle kişisel yardım ve duygusal destek amacıyla kullanılmak üzere tasarlanmış bir uygulamadır. Kullanıcılar, yapay zeka ile konuşarak duygusal ihtiyaçlarını karşılayabilirler.
 
-## 1.6. Tome.app
+### 1.6. Tome.app
 Bu yazıda tanıtılan Tome sunum aracı artık kullanılamıyor.
 
 Tome, yapay zekanın gücünü kullanarak sunumlar oluşturmanızı kolaylaştıran sezgisel bir araçtır. Tome, sunum oluşturma sürecini kolaylaştırarak akademik ve profesyonel sunumlarınızı daha etkili hale getirmenize yardımcı olabilir.
@@ -118,24 +114,24 @@ Eğer sunum hazırlarken zaman kazanmak istiyor veya güzel sunumlar oluşturma 
 
 Fiyatlandırma: Tome'un ücretsiz planı, çalışma alanı başına 50 cilt ve 500 AI kredisiyle sınırlıdır.
 
-## 1.7. Lateral
+### 1.7. Lateral
 [https://lateral.io/](https://lateral.io/)
 
 Birden fazla araştırma makalesindeki ortak temaları dakikalar içinde bulmanıza yardımcı olan benzersiz bir uygulama.[Lateral](https://www.lateral.io/).
 
-## 1.8. Glasp
+### 1.8. Glasp
 
 Araştırma makaleleri hakkında notlar alın ve bunları dünyanın her yerindeki benzer düşüncelere sahip insanlarla paylaşın.
    Şimdi deneyin: [Glasp](https://glasp.co/).
 
-## 1.9. Audioopen
+### 1.9. Audioopen
 
 [https://audiopen.ai/](https://audiopen.ai/)
 
 Sesli notlarınızı tutarlı ve uyumlu düzyazıya dönüştürür.
    Şimdi deneyin: [Audioopen](https://audiopen.ai).
 
-# 2. Kaynaklar
+## 2. Kaynaklar
 
 https://www.researchgate.net/publication/370902390_Top_FREE_Ai_Tools_for_Research_and_Academic_Writing_2023
 

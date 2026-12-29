@@ -2,18 +2,16 @@
 layout: post
 lang: tr
 title: "Claude Scholar Rehberi: Araştırma Fikrinden Hakem Yanıtına 12 Yetenek"
-description: Claude Scholar'ın araştırma sorusu, sonuç analizi, makale yazımı ve hakem yanıtı için seçtiğim 12 yeteneğini ve bunları ayarlarınıza dokunmadan kurmanın yolunu anlatıyorum.
+description: "Claude Scholar'dan seçtiğim 12 yetenek: araştırma sorusu, sonuç analizi, makale yazımı ve hakem yanıtı. Ayarlarınıza dokunmadan nasıl kurulacağını da anlatıyorum."
 date: 2026-12-28 00:30:00 +0300
 last_modified_at: 2026-12-28 00:30:00 +0300
 author: Caner Erden
 categories:
 - Yapay Zekâ
 tags:
-- yapay zekâ
 - Claude
-- akademik çalışma
 - akademik yazım
-- araştırma
+- araştırma yöntemleri
 keywords: Claude Scholar, Galaxy-Dawn, Skillink, Claude Code, Codex, makale yazımı, hakem yanıtı, sonuç analizi, Zotero
 permalink: /claude-scholar-rehberi/
 thumbnail: /assets/img/blog/claude-scholar-rehberi.webp

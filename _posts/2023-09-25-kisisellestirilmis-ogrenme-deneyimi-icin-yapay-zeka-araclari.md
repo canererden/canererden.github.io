@@ -1,15 +1,12 @@
 ---
 layout: post
-title: 5- Kişiselleştirilmiş Öğrenme Deneyimi için Kullanılabilecek Yapay Zekâ Araçları
+title: "Kişiselleştirilmiş Öğrenme için Yapay Zekâ Araçları"
 date: 2023-09-25
 giscus_comments: true
 tags:
-- yapay zekâ
-- akademik çalışma
-- dijital araçlar
-- kişiselleştirilmiş öğrenme
-- öğrenme
-description: 'Kişiselleştirilmiş öğrenme deneyimi sunan yapay zekâ araçları: uyarlanabilir çalışma planları, soru üretimi ve birebir öğretici uygulamalar.'
+- yapay zekâ araçları
+- eğitimde yapay zekâ
+description: "Kendi hızınızda öğrenmek için iki yapay zekâ aracı: konu seçince ders modülü hazırlayan Tutor AI ve kod yazan, çeviren ve açıklayan AskCodi."
 categories:
 - Yapay Zekâ
 ---
@@ -20,16 +17,16 @@ categories:
   - [Tutor AI](#tutor-ai)
   - [Ask Codi](#ask-codi)
 
-# Kişiselleştirilmiş Öğrenme Deneyimi
+## Kişiselleştirilmiş Öğrenme Deneyimi
 
-## Tutor AI
+### Tutor AI
 [https://www.tutorai.me/](https://www.tutorai.me/)
 
 Tutor AI, kişiselleştirilmiş bir özel ders hizmeti sunarak her öğrencinin kendi öğrenme hızına ve tarzına uygun bir şekilde öğrenmesine yardımcı oluyor. Öğrenciler, ilgilendikleri bir konuyu seçerek ve altında bulunan alt kategorilerden birini seçerek derslerine başlayabilirler. Birkaç dakika içinde, seçtikleri konuyla ilgili ayrıntılı modüllerle birlikte tam bir ders sunulur.
 
 Herhangi bir derse başlandığında, ilgili ve bilgilendirici içerikler otomatik olarak üretilir. Ders materyali içerisinde basitleştirilmiş açıklamalar, örnekler, testler ve sorular gibi çeşitli seçenekler sunulur. Bu seçenekler, öğrencilerin konuyu daha iyi anlamalarına yardımcı olmayı amaçlar.
 
-## Ask Codi
+### Ask Codi
 [https://askcodi.com/](https://askcodi.com/)
 
 <div align="center">
@@ -46,3 +43,7 @@ AskCodi, yapay zeka destekli bir kodlama asistanıdır ve programlama konusunda 
 4. **Ücretsiz Plan:** Ücretsiz planla başlayabilirsiniz ve çoğu öğrenci için yeterli olan toplam 50 aylık kredi alırsınız.
 
 AskCodi, kodlama öğrenmeye yeni başlayanlar için değerli bir araç olabilir ve programlama kariyerinizi destekleyebilir.
+
+---
+
+Bu yazı bir serinin parçası. Diğer araçlar için serinin giriş yazısına bakabilirsiniz: [Akademik çalışmada yapay zekâ araçları](/blog/2023/akademik-alanda-kullanilabilecek-yapay-zeka-araclari/).

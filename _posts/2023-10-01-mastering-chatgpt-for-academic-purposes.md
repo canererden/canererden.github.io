@@ -1,16 +1,16 @@
 ---
 layout: post
 lang: en
-title: Mastering ChatGPT for Academic Purposes
+title: "AI Tools and ChatGPT for Academic Work: A 2023 Guide"
+medium_title: "Mastering ChatGPT for Academic Purposes"
 date: 2023-10-01
 giscus_comments: true
 permalink: /2023/10/01/mastering-chatgpt-for-academic-purposes
 tags:
-- yapay zekâ
+- yapay zekâ araçları
 - ChatGPT
-- akademik çalışma
 - akademik yazım
-description: 'A practical guide to using ChatGPT for academic work: literature review, drafting, editing and prompt patterns that actually help researchers.'
+description: "AI tools for academic work in six areas: writing and grammar, literature review, reading documents, productivity, learning and more, plus ChatGPT and Google Bard."
 categories:
 - Yapay Zekâ
 ---
@@ -18,7 +18,7 @@ categories:
 In the field of academia, success has reached new heights with the help of artificial intelligence tools that students and academics can now utilize. In this blog post, I will attempt to compile artificial intelligence tools that can be used for academic purposes.
 
 
-![Image 2](https://miro.medium.com/v2/resize:fit:700/0*92-PPL0eB0uSf2K8)
+![Cover photo by Emiliano Vittoriosi](https://miro.medium.com/v2/resize:fit:700/0*92-PPL0eB0uSf2K8)
 
 Photo by [Emiliano Vittoriosi](https://unsplash.com/@emilianovittoriosi?utm_source=medium&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=medium&utm_medium=referral)
 
@@ -33,7 +33,7 @@ Tools like Grammarly and Paperpal assist users in correcting their writing, addr
 [grammarly.com](https://grammarly.com/)
 
 
-![Image 3](https://miro.medium.com/v2/resize:fit:300/0*CQseq8KexhEiG_tS)
+![Grammarly](https://miro.medium.com/v2/resize:fit:300/0*CQseq8KexhEiG_tS)
 
 From a grammar perspective, users can enhance their writing with the AI-powered online writing assistant Grammarly. Grammarly offers various tools to improve grammar, spelling, punctuation, and writing style.
 
@@ -52,13 +52,13 @@ From a grammar perspective, users can enhance their writing with the AI-powered 
 **Blog Content:** Additionally, Grammarly offers blogs on various topics, helping users gain more knowledge in grammar and writing. Grammarly is a powerful grammar and writing tool that helps users make their written communications more effective and accurate. It offers various features for both individual and corporate users. You can also visit the following link to learn more about Grammarly Premium membership offered to universities: [Grammarly Premium Membership](https://www.grammarly.com/edu) You can directly edit your writings on Word documents through the Word extension. While the Word extension may not work perfectly for long documents, it can be useful for patient users or for shorter writings. :)
 
 
-![Image 4](https://miro.medium.com/v2/resize:fit:700/0*AU_LiRYEwZrAw3nb.png)
+![Grammarly for Education](https://miro.medium.com/v2/resize:fit:700/0*AU_LiRYEwZrAw3nb.png)
 
 ### AJE’s Free Grammar Check Tool
 
 [https://www.aje.com/grammar-check/](https://www.aje.com/grammar-check/)
 
-![Image 5](https://miro.medium.com/v2/resize:fit:278/0*VqaitXF3Eh_c3V_c.png)
+![AJE free grammar check tool](https://miro.medium.com/v2/resize:fit:278/0*VqaitXF3Eh_c3V_c.png)
 
 Is your paper ready to be submitted to a high-impact academic journal? You can use the Language Assessment Tool (LAT), a quick and free grammar assessment tool, to check if your paper is clear and accurate. AJE’s free Grammar Check expedites the process of checking language quality. Grammar Check can help you understand if you can benefit from language revisions before submitting your paper to your target journal. It is especially designed using state-of-the-art machine learning for academic and technical writing.
 
@@ -66,7 +66,7 @@ Is your paper ready to be submitted to a high-impact academic journal? You can u
 
 [https://copy.ai/](https://copy.ai/)
 
-![Image 6](https://miro.medium.com/v2/resize:fit:310/0*sw9aUfS94zTrJ9m1)
+![Copy.ai](https://miro.medium.com/v2/resize:fit:310/0*sw9aUfS94zTrJ9m1)
 
 Copy.ai is an AI-powered text generation platform. This platform helps users create various types of texts, such as ad headlines, blog posts, product descriptions, social media content, and more. Users can use Copy.ai’s suggestions to speed up text generation tasks and improve their texts. Some features of Copy.ai include:
 
@@ -76,7 +76,7 @@ Copy.ai is an AI-powered text generation platform. This platform helps users cre
 *   **Content Expansion:** It can make existing texts longer and more comprehensive. Copy.ai can be used as a fast and creative text generation tool for content writers, marketers, and content creators. However, it’s important for users to review and customize the generated texts carefully to personalize the results. You can use pre-loaded commands for customized texts:
 
 
-![Image 7](https://miro.medium.com/v2/resize:fit:700/0*qK_aAohKFniuUi_p.png)
+![Copy.ai text generation](https://miro.medium.com/v2/resize:fit:700/0*qK_aAohKFniuUi_p.png)
 
 As far as I can see, it offers free usage for up to 30,000 characters. In the free version, there is a “Made with Copy.ai” disclaimer at the end of generated texts, but this disclaimer can be removed in the paid version.
 
@@ -84,18 +84,18 @@ As far as I can see, it offers free usage for up to 30,000 characters. In the fr
 
 [https://paperpal.com/](https://paperpal.com/)
 
-![Image 8](https://miro.medium.com/v2/resize:fit:311/0*IWqd-lXB1jqTd_S1.png)
+![Paperpal](https://miro.medium.com/v2/resize:fit:311/0*IWqd-lXB1jqTd_S1.png)
 
 Paperpal is a tool that helps improve your academic papers and offers an editor and MS Word extension. Such tools can help make academic papers more effective by providing suggestions to correct spelling, grammar issues, and writing style. The MS Word extension makes it easier for users to edit their papers directly in Word documents. Tools like Paperpal can be useful, especially for students, researchers, and writers who want to make their written texts more professional and understandable. MS Word extensions allow users to quickly identify and correct spelling and grammar errors while writing or editing their texts, which can improve the quality and reliability of the writing. It offers up to 200 corrections per month for free. Additionally, you can edit your writings directly in Word documents thanks to the Word extension.
 
 
-![Image 9](https://miro.medium.com/v2/resize:fit:700/0*EpGTYUZegAIHUw8k.png)
+![Paperpal in Microsoft Word](https://miro.medium.com/v2/resize:fit:700/0*EpGTYUZegAIHUw8k.png)
 
 ### ProWritingAid
 
 [prowritingaid.com](https://prowritingaid.com/)
 
-![Image 10](https://miro.medium.com/v2/resize:fit:310/0*VaLQq2c3A-4hHQ6O.png)
+![ProWritingAid](https://miro.medium.com/v2/resize:fit:310/0*VaLQq2c3A-4hHQ6O.png)
 
 ProWritingAid is a grammar and writing tool that helps users correct and improve their writings. This tool offers various features to enhance grammar, spelling, punctuation, and writing style.
 
@@ -180,7 +180,7 @@ These tools are artificial intelligence applications that can be used for docume
 [https://www.chatpdf.com/](https://www.chatpdf.com/)
 
 
-![Image 11](https://miro.medium.com/v2/resize:fit:700/0*xGinLEXyfzSBq49-.png)
+![ChatPDF](https://miro.medium.com/v2/resize:fit:700/0*xGinLEXyfzSBq49-.png)
 
 ChatPDF is an artificial intelligence tool that allows you to interact with any PDF quickly and easily. This tool helps you gain insights from legal contracts, financial reports, guides, and educational materials. Students use ChatPDF for exam preparation, homework support, and answering multiple-choice questions within seconds. Researchers also utilize this tool to extract relevant information swiftly from scientific articles, academic studies, and books.
 
@@ -194,7 +194,7 @@ Alternatives:
 [https://typeset.io/](https://typeset.io/)
 
 
-![Image 12](https://miro.medium.com/v2/resize:fit:700/0*vBCDSS8I1WQ_u3IT.png)
+![Typeset.io (SciSpace)](https://miro.medium.com/v2/resize:fit:700/0*vBCDSS8I1WQ_u3IT.png)
 
 Typeset.io is a comprehensive platform that helps you meet the specific formatting requirements of target journals and publishers quickly and efficiently. This platform is particularly valuable for researchers, authors, and academics as it offers predefined template layouts and automatic formatting tools.
 
@@ -215,7 +215,7 @@ Typeset.io streamlines your research, saving you time and effort while making yo
 [https://chatdoc.com/](https://chatdoc.com/)
 
 
-![Image 13](https://miro.medium.com/v2/resize:fit:700/0*2rxDEE02XqLSA0Yi.png)
+![ChatDOC](https://miro.medium.com/v2/resize:fit:700/0*2rxDEE02XqLSA0Yi.png)
 
 ChatDOC is a document reading assistant powered by ChatGPT, an AI language model capable of understanding and extracting text, tables, and graphics from PDF documents. Here are the key features of ChatDOC:
 
@@ -236,7 +236,7 @@ ChatDOC is designed for individuals who need to review books, guides, research p
 [https://doclime.com/](https://doclime.com/)
 
 
-![Image 14](https://miro.medium.com/v2/resize:fit:700/0*2f69aDG0MDPtd7av.png)
+![DocLime](https://miro.medium.com/v2/resize:fit:700/0*2f69aDG0MDPtd7av.png)
 
 DocLime is an application that helps you quickly and easily extract relevant data and solutions from PDF documents. Here are the key features of DocLime:
 
@@ -266,7 +266,7 @@ These tools are useful for time management and productivity. Researchers can use
 [https://www.proofhub.com/](https://www.proofhub.com/)
 
 
-![Image 15](https://miro.medium.com/v2/resize:fit:700/0*O5SvzwT33M0V0w0m.png)
+![ProofHub](https://miro.medium.com/v2/resize:fit:700/0*O5SvzwT33M0V0w0m.png)
 
 ProofHub is a comprehensive project management and collaboration tool designed for researchers. This platform enables researchers to effectively manage their projects and collaborate with their teams. Here are the key features of ProofHub:
 
@@ -287,7 +287,7 @@ ProofHub empowers researchers to manage their projects more efficiently, improve
 [https://www.gradescope.com/](https://www.gradescope.com/)
 
 
-![Image 16](https://miro.medium.com/v2/resize:fit:700/0*g233aBn53tZ_lT38.png)
+![Gradescope](https://miro.medium.com/v2/resize:fit:700/0*g233aBn53tZ_lT38.png)
 
 Gradescope is an AI-powered grading and feedback tool widely used in educational institutions. This platform enables instructors to automate the assessment of student work, including assignments, exams, and coding projects. Here are the key features of Gradescope:
 
@@ -306,7 +306,7 @@ Gradescope helps instructors optimize their assessment processes to be more effi
 [https://magicschool.ai/](https://magicschool.ai/)
 
 
-![Image 17](https://miro.medium.com/v2/resize:fit:700/0*WX0zlgtv0P9UaLBr.png)
+![MagicSchool.ai](https://miro.medium.com/v2/resize:fit:700/0*WX0zlgtv0P9UaLBr.png)
 
 MagicSchool.ai is a comprehensive tool designed to help teachers manage various tasks outside of the classroom more efficiently. This platform assists teachers in content creation, communication, student support, event organization, and more. Here are the key features of MagicSchool.ai:
 
@@ -333,7 +333,7 @@ Applications like Tutor AI and RAx offer personalized learning experiences to st
 [https://www.tutorai.me/](https://www.tutorai.me/)
 
 
-![Image 18](https://miro.medium.com/v2/resize:fit:700/0*Py6rTL9fFliP4bSQ.png)
+![Tutor AI](https://miro.medium.com/v2/resize:fit:700/0*Py6rTL9fFliP4bSQ.png)
 
 Tutor AI offers a personalized private tutoring service, helping each student learn at their own pace and style. Students can choose a topic of interest and begin their lessons by selecting one of the subcategories underneath it. Within minutes, a complete lesson is provided, along with detailed modules related to their chosen topic.
 
@@ -361,7 +361,7 @@ I have listed other tools here
 [https://www.deepl.com/](https://www.deepl.com/)
 
 
-![Image 19](https://miro.medium.com/v2/resize:fit:700/0*AtrNNqZX8e_Irin8.png)
+![DeepL](https://miro.medium.com/v2/resize:fit:700/0*AtrNNqZX8e_Irin8.png)
 
 DeepL is an artificial intelligence tool used for translation. This tool allows users to quickly and easily translate texts.
 
@@ -390,7 +390,7 @@ Bing AI Image Creator can be a useful tool for those who want to create visual c
 [https://hocoos.com/](https://hocoos.com/)
 
 
-![Image 20](https://miro.medium.com/v2/resize:fit:700/0*CA-4FApo6QhKxnbf.png)
+![Hocoos](https://miro.medium.com/v2/resize:fit:700/0*CA-4FApo6QhKxnbf.png)
 
 Hocoos AI Website Builder is an intuitive tool that can help you quickly and easily create websites using the power of artificial intelligence. Here are some features of Hocoos:
 
@@ -406,7 +406,7 @@ Hocoos AI Website Builder can be a handy tool, especially for quickly creating e
 [https://www.kickresume.com/](https://www.kickresume.com/)
 
 
-![Image 21](https://miro.medium.com/v2/resize:fit:700/0*8L0wZLf1nDlQA-fP.png)
+![Kickresume](https://miro.medium.com/v2/resize:fit:700/0*8L0wZLf1nDlQA-fP.png)
 
 Kickresume is an AI-powered tool that helps you create resumes and prepare for job interviews. It offers features such as interview questions, in-depth career advice, and professional resume building. Here are some features of Kickresume:
 
@@ -422,7 +422,7 @@ Kickresume can be a useful tool for students and job seekers looking to create r
 [https://replika.ai/](https://replika.ai/)
 
 
-![Image 22](https://miro.medium.com/v2/resize:fit:700/0*zeo0v69e79LCWMe7.png)
+![Replika](https://miro.medium.com/v2/resize:fit:700/0*zeo0v69e79LCWMe7.png)
 
 Replika AI is designed as a personal AI chatbot companion for students and other users. Here are some features of Replika AI:
 
@@ -438,7 +438,7 @@ Replika AI is primarily designed for personal assistance and emotional support. 
 The Tome presentation tool described here is no longer available.
 
 
-![Image 23](https://miro.medium.com/v2/resize:fit:700/0*aDUBoFmxd7pVIBaQ.png)
+![Tome](https://miro.medium.com/v2/resize:fit:700/0*aDUBoFmxd7pVIBaQ.png)
 
 Tome is an intuitive tool that leverages the power of AI to simplify the process of creating presentations. It streamlines the presentation creation process to help make academic and professional presentations more effective.
 
@@ -458,25 +458,23 @@ Pricing: Tome’s free plan is available with limits, including 50 slides per wo
 [https://lateral.io/](https://lateral.io/)
 
 
-![Image 24](https://miro.medium.com/v2/resize:fit:700/0*QlR8L7k3Tl6rgGPp.png)
+![Lateral](https://miro.medium.com/v2/resize:fit:700/0*QlR8L7k3Tl6rgGPp.png)
 
 Lateral is a unique tool that helps you find common themes across multiple research papers in minutes.
 
 ### Glasp
 
 
-![Image 25](https://miro.medium.com/v2/resize:fit:700/0*oAJHI5_-MEq2uAu3.png)
+![Glasp](https://miro.medium.com/v2/resize:fit:700/0*oAJHI5_-MEq2uAu3.png)
 
 Take notes on research papers and share them with like-minded people from all around the world. Try now: [Glasp](https://glasp.co/).
 
 ### Audioopen
 
-[[https://audiopen.ai](https://audiopen.ai/)
-
-/]([https://audiopen.ai/](https://audiopen.ai/))
+[https://audiopen.ai/](https://audiopen.ai/)
 
 
-![Image 26](https://miro.medium.com/v2/resize:fit:700/0*HAQxdUe6vJi-UYjb.png)
+![AudioPen](https://miro.medium.com/v2/resize:fit:700/0*HAQxdUe6vJi-UYjb.png)
 
 Audioopen converts your voice notes into consistent and coherent text. Try now: [Audioopen](https://audiopen.ai/).
 
@@ -490,9 +488,9 @@ ChatGPT can answer specific questions related to your research topic. It can als
 
 Additionally, this AI chatbot can help generate ideas for research questions, hypotheses, or experimental designs. It can contribute to a deeper understanding by simplifying complex concepts with simplified explanations. It can also make improvements in the grammar and word choice of your writing, making it more fluent and understandable.
 
-You can read a more detailed examination of how ChatGPT can be used in academic research in the following blog post: ChatGPT: Its Use in Academic Research.
+You can read a more detailed examination of how ChatGPT can be used in academic research in the following blog post (in Turkish): [ChatGPT prompts for academic publications](/blog/2023/akademik_yayinlarda_chatgpt_promptlar/).
 
-A video on this topic is also available on YouTube: [Video Title].
+A video on this topic is also available on YouTube: [ChatGPT for academic use](https://www.youtube.com/watch?v=IqfYYxmbTuM).
 
 However, it’s essential to remember that the information provided by ChatGPT may not always be accurate or up-to-date. Throughout your research process, it’s crucial to maintain a careful and critical approach and use reliable sources. ChatGPT can support your research efforts, but this support should be complemented with a thorough human review and the use of reliable sources.
 
@@ -502,7 +500,7 @@ Bard is a speech-based and productive artificial intelligence chatbot designed b
 
 Bard can assist academic researchers in various ways. For example, it can answer specific questions related to your research topic and provide suggestions on important articles, authors, or trends during the initial stages of literature review.
 
-You can find more information on how to use Google Bard for academic purposes by watching the video below: [Video Title].
+You can find more information on how to use Google Bard for academic purposes by watching this video: [Google Bard for academic use](https://www.youtube.com/watch?v=PbiwGAU5rj0).
 
 Again, it’s important to remember that a comprehensive literature review should be conducted using reliable scholarly sources.
 

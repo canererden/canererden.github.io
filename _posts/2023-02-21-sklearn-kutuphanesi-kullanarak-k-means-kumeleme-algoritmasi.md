@@ -1,16 +1,15 @@
 ---
 layout: post
-title: Sklearn Kütüphanesi Kullanarak K-Means Kümeleme Algoritması
+title: "Scikit-learn ile K-Means Kümeleme Algoritması: Python Uygulaması"
+medium_title: "Sklearn Kütüphanesi Kullanarak K-Means Kümeleme Algoritması"
 date: 2023-02-21
 giscus_comments: true
 permalink: /2023/02/21/sklearn-kutuphanesi-kullanarak-k-means-kumeleme-algoritmasi
 redirect_from: /sklearn-kutuphanesi-kullanarak-k-means-kumeleme-algoritmasi/
 tags:
-- veri bilimi
 - makine öğrenmesi
-- kümeleme
-- scikit-learn
-description: Gözetimsiz öğrenmenin temel yöntemlerinden K-Means kümeleme algoritmasının çalışma mantığı ve scikit-learn ile uçtan uca Python uygulaması.
+- Python
+description: "K-Means kümeleme algoritması nasıl çalışır? Gözetimsiz öğrenme, küme merkezleri ve iris veri setinde scikit-learn ile adım adım Python uygulaması."
 categories:
 - Veri Bilimi
 ---
@@ -20,7 +19,7 @@ Makine öğrenmesindeki öğrenmeler gözetimli, gözetimsiz ve takviyeli öğre
 ## Gözetimli ve Gözetimsiz Öğrenme
 
 
-![Image 2](https://miro.medium.com/v2/resize:fit:700/0*ES7ZzePmGKB1roQD.png)
+![Sınıflandırma ve kümeleme arasındaki farkı gösteren iki grafik](https://miro.medium.com/v2/resize:fit:700/0*ES7ZzePmGKB1roQD.png)
 
 Sınıflandırma grafiğinde kırmızı ve daire şeklinde noktalar görülebilir. Başlangıçta bu noktaların sınıfları ya da renkleri ve şekilleri makineye veriliyor. Ardından makinenin bunları öğrenmesi ve yeni gelecek verileri bu öğrenmeye göre sınıflandırması isteniyor. Sınıflandırma çalışmasında sınıfları birbirinden ayıracak en uygun çizgi belirlenmeye çalışılır. Bu çizgiyi çizdikten sonra veri setini ne kadar iyi sınıflandırdığımız daha sonra eğitim ve test setleri üzerinden hesaplanır. Diğer grafikte sadece kırmızı ve daire şeklinde noktalar olduğu görülür. Bu veri setinde gruplar oluşturulmak istenirse kümeleme algoritmalarını kullanılabilir. Kümeleme algoritmaları veri setindeki benzer yapıda bulunan verileri bir araya getirerek gruplar oluşturmaya çalışır. Veriler arasındaki Öklid uzaklığa, Minkowski uzaklığa, Manhattan uzaklığa bakarak verilerin ne kadar benzediğini/benzemediğini hesaplamaya çalışır.
 
@@ -58,53 +57,67 @@ Orta noktalar değişmeyene kadar devam et
 
 ## K-Means Algoritması Uygulaması
 
-Scikit learn kütüphanesi içerisinde K-Means gibi birçok kümeleme algoritması vardır. K-means algoritması uygulamasını biraz daha kolay anlayabilmek için iris veri seti üzerinde ele alalım.
+Scikit-learn kütüphanesi içerisinde K-Means gibi birçok kümeleme algoritması vardır. K-means algoritması uygulamasını biraz daha kolay anlayabilmek için iris veri seti üzerinde ele alalım.
 
+```python
 from sklearn.datasets import load_iris
-
 import matplotlib.pyplot as plt
-
 import pandas as pd
-
 from sklearn import cluster
 
 plt.style.use('ggplot')
-
 iris = load_iris()
+X, y = load_iris(return_X_y=True)
 
-X, y = load_iris(return_X_y=True)# ilk 2 özelliğin serpilme grafiğ i
-
+# ilk 2 özelliğin serpilme grafiği
 plt.scatter(X[:,0], X[:,1], c=y)
-
 plt.xlabel(iris.feature_names[0])
-
 plt.ylabel(iris.feature_names[1])
+```
 
-![Image 3](https://miro.medium.com/v2/resize:fit:389/0*Ur7NAPCUmG6yfQLW.png)
+![Iris veri setinin ilk iki özelliğinin serpilme grafiği](https://miro.medium.com/v2/resize:fit:389/0*Ur7NAPCUmG6yfQLW.png)
 
+```python
 kmeans = cluster.KMeans(n_clusters=3, random_state=42)
-
 kmeans.fit(X)
-
 kmeans.cluster_centers_.round(2)
+```
+
+```text
 array([[5.9 , 2.75, 4.39, 1.43], [5.01, 3.43, 1.46, 0.25], [6.85, 3.07, 5.74, 2.07]])
+```
 
+```python
 kmeans.labels_
-array([1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 0, 2, 2, 2, 2, 0, 2, 2, 2, 2, 2, 2, 0, 0, 2, 2, 2, 2, 0, 2, 0, 2, 0, 2, 2, 0, 0, 2, 2, 2, 2, 2, 0, 2, 2, 2, 2, 0, 2, 2, 2, 0, 2, 2, 2, 0, 2, 2, 0])
+```
 
+```text
+array([1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1,
+       1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1,
+       0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+       0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+       2, 0, 2, 2, 2, 2, 0, 2, 2, 2, 2, 2, 2, 0, 0, 2, 2, 2, 2, 0, 2, 0, 2, 0, 2,
+       2, 0, 0, 2, 2, 2, 2, 2, 0, 2, 2, 2, 2, 0, 2, 2, 2, 0, 2, 2, 2, 0, 2, 2, 0])
+```
+
+```python
 plt.scatter(X[:,0], X[:,1], c=kmeans.labels_)
+```
 
-![Image 4](https://miro.medium.com/v2/resize:fit:372/0*52udNcupyg8rVhE9.png)
+![K-Means ile bulunan kümelerin serpilme grafiği](https://miro.medium.com/v2/resize:fit:372/0*52udNcupyg8rVhE9.png)
 
+```python
 # Gerçek sınıfların olduğu grafik
-
 plt.scatter(X[:,0], X[:,1], c=y)
-
 plt.xlabel(iris.feature_names[0])
-
 plt.ylabel(iris.feature_names[1])
+```
 
-![Image 5](https://miro.medium.com/v2/resize:fit:389/0*WdgBXJhRju-0AZDS.png)
+![Iris veri setinde gerçek sınıfların serpilme grafiği](https://miro.medium.com/v2/resize:fit:389/0*WdgBXJhRju-0AZDS.png)
+
+## Daha fazlası
+
+Kümeleme ve diğer veri madenciliği yöntemlerini [Python ile Veri Madenciliği](/python-veri-madenciligi/) kitabımda daha ayrıntılı ele alıyorum.
 
 ## Videosu
 

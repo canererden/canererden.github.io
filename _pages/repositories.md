@@ -1,8 +1,10 @@
 ---
 layout: page
 permalink: /repositories/
-title: repositories
-description: Edit the `_data/repositories.yml` and change the `github_users` and `github_repos` lists to include your own GitHub profile and repositories.
+title: Kod depoları
+description: "Caner Erden'in GitHub'daki açık kaynak kodları ve araştırma projelerinin depoları."
+noindex: true
+sitemap: false
 nav: false
 nav_en: false
 nav_order: 3

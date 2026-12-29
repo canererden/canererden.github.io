@@ -1,14 +1,12 @@
 ---
 layout: post
-title: Makale Yazımında Kullanılacak En İyi Yapay Zeka Araçları
+title: "Makale Yazımında Kullanılacak En İyi Yapay Zekâ Araçları"
 date: 2023-12-16 00:00:00 +0300
 giscus_comments: true
 tags:
-- yapay zekâ
-- akademik çalışma
+- yapay zekâ araçları
 - akademik yazım
-- dijital araçlar
-description: 'Makale yazım sürecinde gerçekten işe yarayan yapay zekâ araçları: yüzlerce PDF içinden bilgi çıkarmadan dil düzeltmeye kadar uçtan uca bir seçki.'
+description: "Makale yazarken işe yarayan araçların tablosu: literatür tarama için Elicit ve scite, yazım denetimi için Grammarly ve Writefull, benzerlik kontrolü için Quetext."
 categories:
 - Yapay Zekâ
 ---

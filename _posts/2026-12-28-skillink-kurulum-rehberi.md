@@ -9,9 +9,7 @@ author: Caner Erden
 categories:
 - Yapay Zekâ
 tags:
-- yapay zekâ
-- akademik çalışma
-- akademik yazım
+- Claude
 keywords: Skillink, Scholar Kit, Codex skills, Gemini CLI, GitHub Copilot, Pi, agent skills, yetenek kurulumu
 permalink: /skillink-kurulum-rehberi/
 thumbnail: /assets/img/blog/skillink-kurulum-rehberi.webp

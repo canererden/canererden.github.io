@@ -2,20 +2,15 @@
 layout: post
 lang: tr
 title: 2026'da Akademik Çalışmalar için Kişisel Yapay Zekâ Araştırma Ortamı
-description: VS Code ve Continue kullanarak güvenli, doğrulanabilir ve çok modelli bir akademik araştırma ortamının nasıl kurulacağını; model seçiminden kaynak doğrulamaya kadar adım adım açıklayan kapsamlı rehber.
+description: "VS Code ve Continue ile güvenli, doğrulanabilir ve çok modelli bir akademik araştırma ortamı nasıl kurulur? Model seçiminden kaynak doğrulamaya adım adım rehber."
 date: 2026-07-23 00:00:00 +0300
 last_modified_at: 2026-07-23 00:00:00 +0300
 author: Caner Erden
 categories:
 - Yapay Zekâ
 tags:
-- VS Code
-- Continue
-- yapay zekâ
-- üretken yapay zekâ
 - büyük dil modelleri
-- araştırma etiği
-- tekrarlanabilir araştırma
+- araştırma yöntemleri
 keywords: akademik yapay zekâ, VS Code Continue, kişisel yapay zekâ araştırma ortamı, çok modelli iş akışı, üretken yapay zekâ, LLM, araştırma etiği
 permalink: /2026-yapay-zeka-modelleri-akademik-calisma/
 redirect_from:

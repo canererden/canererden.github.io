@@ -23,7 +23,8 @@ module Jekyll
     def excluded_route?(page)
       page.data["redirect_to"] ||
         page.data["layout"] == "redirect" ||
-        page.url.start_with?("/blog/tag/", "/blog/category/", "/blog/page/")
+        page.url.start_with?("/blog/tag/", "/blog/category/", "/blog/page/") ||
+        page.url.match?(%r{\A/blog/\d{4}/\z})
     end
 
     def indexable?(entry)

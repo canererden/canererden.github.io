@@ -1,22 +1,22 @@
 ---
 layout: post
 lang: en
-title: Data Analysis on Turkey COVID19 Data using Artificial Neural Networks
+title: "Analyzing Turkey's COVID-19 Data with Artificial Neural Networks"
+medium_title: "Data Analysis on Turkey COVID19 Data using Artificial Neural Networks"
 date: 2020-05-12
 giscus_comments: true
 permalink: /2020/05/12/data-analysis-on-turkey-covid19-data-using-artificial-neural-networks
 redirect_from: /makine-ogrenmesi-ile-covid19-turkiye-verileri-analizi/
 tags:
-- veri bilimi
-- yapay zekâ
 - makine öğrenmesi
-- COVID-19
-description: 'Türkiye''nin COVID-19 verilerinin yapay sinir ağları ile analiz edilmesi: vaka sayıları, iyileşme oranları ve model performansı üzerine uygulamalı bir çalışma.'
+- Python
+- veri analizi
+description: "Turkey's COVID-19 case, recovery, intubation and intensive-care data up to 21 April 2020, modelled with an artificial neural network in Python."
 categories:
 - Veri Bilimi
 ---
 
-![Image 2](https://miro.medium.com/v2/resize:fit:700/1*uA-O-zEbUFGGjRgmibwYhw.jpeg)
+![COVID-19 data analysis cover image](https://miro.medium.com/v2/resize:fit:700/1*uA-O-zEbUFGGjRgmibwYhw.jpeg)
 
 Nowadays, everyone is talking about COVID19 which has been identified as pandemic in the whole world. By April 21, 2020, Turkey is in the top 10th countries list in terms of the number of cases of COVID-19. Despite the high number of cases in Turkey, the death rate is low. In addition, the number of patients recovered has been 18491 in total so far. In this article, Turkey’s data and performance against COVID19 will be analyzed.
 
@@ -29,27 +29,27 @@ Artificial intelligence tools has been used for i) early warnings and alerts, ii
 
 The data were combined with the data from [here](https://www.worldometers.info/coronavirus/) (Worldometer) and data from the Ministry of Health of Turkey and transferred to the table. The data table is shown as follows. New data will be added to the model as it arrives. The original CSV file is no longer available at its former link.
 
-![Image 3](https://miro.medium.com/v2/resize:fit:473/1*gi-cF-oorShJVQi7vXF2_A.png)
+![COVID-19 data table for Turkey](https://miro.medium.com/v2/resize:fit:473/1*gi-cF-oorShJVQi7vXF2_A.png)
 
 Information about the features in the data set is given below.
 
 
-![Image 4](https://miro.medium.com/v2/resize:fit:700/1*bMNTFY5OiczAdoDpZa5qbg.png)
+![Descriptions of the features in the data set](https://miro.medium.com/v2/resize:fit:700/1*bMNTFY5OiczAdoDpZa5qbg.png)
 
 Let’s move on to the codes. First of all, let’s call the libraries to be used in the study.
 
 Let’s get our data to pandas.
 
-![Image 5](https://miro.medium.com/v2/resize:fit:659/1*EVdpwX5mD5MN1grxbtO8-Q.png)
+![Loading the data into pandas](https://miro.medium.com/v2/resize:fit:659/1*EVdpwX5mD5MN1grxbtO8-Q.png)
 
 We can pull the data from the Worldometers daily as follows.
 
 
-![Image 6](https://miro.medium.com/v2/resize:fit:700/1*mqcPgCamF7j-DXbMugwnnQ.png)
+![Pulling daily data from Worldometer](https://miro.medium.com/v2/resize:fit:700/1*mqcPgCamF7j-DXbMugwnnQ.png)
 
 Let’s visualize the dataset.
 
-![Image 7](https://miro.medium.com/v2/resize:fit:557/1*Q8RDfVD85Ey-P5C2925xPg.png)
+![Visualization of the data set](https://miro.medium.com/v2/resize:fit:557/1*Q8RDfVD85Ey-P5C2925xPg.png)
 
 num_recovered and num_case are taken as input variable, total_intubated, total_intensive_care are the output variable.
 
@@ -57,7 +57,7 @@ mean_squared_error: 0.00545122621311585
 
 r2_score: 0.9619569390759679
 
-![Image 8](https://miro.medium.com/v2/resize:fit:432/1*Me_dherp4xRGDuN8ZSp-7g.png)
+![Results of the neural network model](https://miro.medium.com/v2/resize:fit:432/1*Me_dherp4xRGDuN8ZSp-7g.png)
 
 ### **References**
 

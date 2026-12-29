@@ -2,19 +2,16 @@
 layout: post
 lang: tr
 title: "Akademisyenler için Kullanışlı Claude Yetenekleri (Skills)"
-description: Akademik çalışma için Claude yeteneklerini nasıl kurduğumu ve kullandığımı adım adım anlatıyorum. GitHub bağlantısından eğik çizgi menüsüne kurulum, örnek istemler ve çıktıyı denetleme yolları.
+description: "Claude yeteneklerini (skills) akademik çalışma için nasıl kurup kullandığımı anlatıyorum: GitHub'dan kurulum, örnek istemler ve çıktıyı denetleme yolları."
 date: 2026-12-27 10:00:00 +0300
 last_modified_at: 2026-12-28 00:55:00 +0300
 author: Caner Erden
 categories:
 - Yapay Zekâ
 tags:
-- yapay zekâ
 - Claude
-- akademik çalışma
 - literatür taraması
 - akademik yazım
-- makine öğrenmesi
 keywords: Claude skills, Claude yetenekleri, Claude Code, akademik yapay zekâ, literatür taraması, kaynakça kontrolü, OpenAlex, veri sızıntısı, iddia denetimi, yetenek kurulumu, grammar-check, Skillink
 permalink: /akademisyenler-icin-claude-skills/
 thumbnail: /assets/img/blog/akademisyenler-icin-claude-skills.webp

@@ -12,6 +12,9 @@ event_label_en: Completed
 thumbnail: /assets/img/news/3005-ihracat.webp
 categories:
   - Haberler
+tags:
+- araştırma projeleri
+- TÜBİTAK
 redirect_from:
   - /haberler/tubitak-3005-ihracat-tesvikleri-projesi/
 ---

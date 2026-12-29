@@ -2,17 +2,15 @@
 layout: post
 lang: tr
 title: "grammar-check Rehberi: Makalenizi Yeniden Yazdırmadan Düzeltin"
-description: grammar-check yeteneği dil, mantık ve akış hatalarını metninizi baştan yazmadan listeler. Akademik metinde nasıl kullanılacağını, sınırlarını ve kurulumunu örnekle anlatıyorum.
+description: "grammar-check, dil, mantık ve akış hatalarını metninizi baştan yazmadan listeler. Akademik metinde kullanımını, sınırlarını ve kurulumunu örnekle anlatıyorum."
 date: 2026-12-28 00:40:00 +0300
 last_modified_at: 2026-12-28 00:40:00 +0300
 author: Caner Erden
 categories:
 - Yapay Zekâ
 tags:
-- yapay zekâ
-- akademik çalışma
+- Claude
 - akademik yazım
-- dil araçları
 keywords: grammar-check, PM Skills, Skillink, akademik İngilizce, dil kontrolü, proofreading, Claude, Codex
 permalink: /grammar-check-rehberi/
 thumbnail: /assets/img/blog/grammar-check-rehberi.webp

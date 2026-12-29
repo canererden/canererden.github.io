@@ -1,14 +1,13 @@
 ---
 layout: post
-title: Bibliyometrik Analiz
+title: "Bibliyometrik Analiz Nedir? Web of Science ile Adım Adım Uygulama"
 date: 2023-06-01
 giscus_comments: true
 tags:
 - bibliyometrik analiz
-- akademik çalışma
 - literatür taraması
-- araştırma
-description: Bibliyometrik analiz nedir, hangi sorulara yanıt verir ve bir alanın yayın haritasını çıkarmak için hangi ölçütler kullanılır? Yönteme kapsamlı bir giriş.
+- araştırma yöntemleri
+description: "Bibliyometrik analiz nedir, nasıl yapılır? Temel kavramlar, Web of Science arama operatörleri ve hava kalitesi tahmini üzerine örnek bir arama stratejisi."
 categories:
 - Akademik Çalışma
 ---
@@ -23,26 +22,26 @@ Konuya geçmeden önce bu blog yazısı ile birlikte hazırladığım videoya g�
 **Bibliyometrik Analiz Nedir? Nasıl Kullanılır?**
 <iframe width="560" height="315" src="https://www.youtube.com/embed/OXw2jo7_4HY" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
 
-**Bibliyometrik Analiz Araçlar VOSviewer ve Bibliometrix Kullanımı**
+**Bibliyometrik Analiz Araçları: VOSviewer ve Bibliometrix Kullanımı**
 <iframe width="560" height="315" src="https://www.youtube.com/embed/7Y687ALw-lU" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
 
 ---
 
 ## Kavramlar
 
-### Bibliyometri Nedir ?
+### Bibliyometri Nedir?
 
 Belirli bir alanda belirli bir dönemde ve belirli bir bölgede kişiler ya da kurumlar tarafından üretilmiş yayınların ve bu yayınlar arasındaki ilişkilerin sayısal olarak analizidir.
 
-### Atıf Nedir ?
+### Atıf Nedir?
 
 Bir yayın çalışmasında kendinden önceki başka bir yayın çalışmasına değinilmesine atıf denir.
 
-### Atıf Oranı Nedir ?
+### Atıf Oranı Nedir?
 
 Yazar, doküman ya da derginin belirli bir periyotta aldığı atıf sayısıdır.
 
-### Etki Faktörü (Impact Factor =IF) Nedir ?
+### Etki Faktörü (Impact Factor =IF) Nedir?
 
 Bir dergide o yıl alınan atıfların, önceki iki yılda çıkan yayın sayısına bölümü ile elde edilen değere denir.
 
@@ -50,39 +49,39 @@ Bir dergide o yıl alınan atıfların, önceki iki yılda çıkan yayın sayıs
 
 Atıf sayısının, yayın sayısına bölünerek elde edilen değere  denir.
 
-### Atıf Ağı Nedir ?
+### Atıf Ağı Nedir?
 
 Bir grup yazar, yayın, dergi ve konu arasındaki atıf ilişkisidir.
 
-### Anındalık İndeksi (Immediacy Index) Nedir ve Nasıl Hesaplanır ?
+### Anındalık İndeksi (Immediacy Index) Nedir ve Nasıl Hesaplanır?
 
-Bir dergide o yıl alınan atıfların, aynı yıl dergide çıkan yayınlara bölünmesiyle elde edilinen  değere denir.
+Bir dergide o yıl alınan atıfların, aynı yıl dergide çıkan yayınlara bölünmesiyle elde edilen  değere denir.
 
-### H-Göstergesi “H-index” Nedir ?
+### H-Göstergesi “H-index” Nedir?
 
 Jorge E. Hirsch tarafından 2005 yılında her bilim insanının araştırma performansını değerlendirmek için önerdiği göstergedir. Yazar değerlendirmesinde kullanılmaktadır. Detaylı bilgi için **[Wikipedia](http://en.wikipedia.org/wiki/H-index)** linkine tıklayınız.
 
-### Enformetri Nedir ?
+### Enformetri Nedir?
 
 Sadece belgeler ve bibliyografyalarla değil, her türlü formdaki bilginin sayısal durumunu inceler.
 
-### Bilimetri (Scientometrics) Nedir ?
+### Bilimetri (Scientometrics) Nedir?
 
 Bilim politikası oluşturma ve geliştirmeye yönelik araştırmalarda Bilimetrik çalışmalardan yararlanılmaktadır.
 
-### Webometri Nedir ?
+### Webometri Nedir?
 
 Webometri en basit ifadeyle enformetrik yöntemlerin World Wide Web’ e uygulanmasıdır.
 
-### Web of Science (WoS) Veri Tabanı Nedir ?
+### Web of Science (WoS) Veri Tabanı Nedir?
 
 Dünya çapında etki değeri (impact factor) yüksek bilimsel dergileri kapsayan, Clarivate Analytics firmasına ait çok disiplinli atıf indekslerinden oluşmaktadır.
 
-### Journal Citation Report (JCR) Nedir ?
+### Journal Citation Report (JCR) Nedir?
 
 Dergilerin WOS Atıf İndekslerine bağlı Impact Factor (IF) değerlerini konu, yayıncı, ülke bilgilerini içeren veri tabanıdır.
 
-### WOS’ da Hangi Türkiye Adresli Dergilerimiz Yer Almaktadır ?
+### WOS’ da Hangi Türkiye Adresli Dergilerimiz Yer Almaktadır?
 
 WoS indeksinde yer alan Türkiye adresli dergilerin listesine **[buradan](https://cabim.ulakbim.gov.tr/bibliyometrik-analiz/thomson-reuters-web-of-science-wosda-indekslenen-turkiye-adresli-bilimsel-dergiler/)** erişebilirsiniz.
 
@@ -92,7 +91,7 @@ Elsevier Yayınevi’ne ait çok disiplinli bibliyografik bir veri tabanıdır. 
 
 ---
 
-## Bibliometrik Analiz Nedir?
+## Bibliyometrik Analiz Nedir?
 Bibliyometrik analiz, bilimsel yayınlar üzerinde desenleri, eğilimleri ve ilişkileri analiz etmeyi amaçlayan bir yöntemdir. Bu analiz, yayınlanan makalelerin metrik verilerini kullanarak bilimsel araştırma alanlarını, yazarları, kurumları ve çalışmalar arasındaki ilişkileri anlamamızı sağlar. Bibliyometrik analiz, yayın veritabanlarından toplanan bibliyografik verileri kullanarak çeşitli analizler yapmayı içerir. Bu analizler arasında yayın sayıları, atıf analizleri, yazarlık ağları, anahtar kelime co-occurrence analizleri ve diğer görselleştirmeler yer alır. Bibliyometrik analiz, bilimsel araştırma performansının değerlendirilmesi, araştırma trendlerinin belirlenmesi ve araştırma alanları arasındaki işbirliklerinin anlaşılması gibi birçok alanda kullanılır.
 
 ## Arama Stratejisi
@@ -184,4 +183,8 @@ Yazılan arama kodu şu şekilde gerçekleşti.
 Bu komutu gelişmiş aramaya yazarak ara diyorum.
 1,379 yayın bulundu. Yayınların bir yayın yılı, yayınlandığı yer gibi sınırlamalarını da yapıyorum. 2010dan öncekileri exclude ettim. Sadece article ları aldım. Topiclerde environmental science olanları tercih ettim. Böylece 978 adet makale kalmış oldu. Bu makaleleri bibtex dosyası olarak export ettim.
 All records seçeneği ile indirdiğim dosyayı air_quality_wos.bib olarak kaydettim.
-Veri setini JabRef ile açtım. Quality >> Find Dublicates ile tekrar eden makaleleri arattım. Veri setinin temiz olduğundan emin olduktan sonra veri setini Vosviewer programına aktarabiliriz.
+Veri setini JabRef ile açtım. Quality >> Find Duplicates ile tekrar eden makaleleri arattım. Veri setinin temiz olduğundan emin olduktan sonra veri setini Vosviewer programına aktarabiliriz.
+
+---
+
+Sonraki adım: [VOSviewer ve Bibliometrix kurulumu](/blog/2023/bibliyometrik-analiz-araclari/)

@@ -1,19 +1,17 @@
 ---
 layout: post
-title: Bu Sistem ile Daha Verimli Çalışın
+title: "Johnny.Decimal Sistemi: Dosya ve Notlarınızı Daha Verimli Düzenleyin"
 date: 2022-04-22
 giscus_comments: true
 redirect_from: /bu-sistem-ile-daha-verimli-calisin/
 tags:
 - verimlilik
-- kişisel bilgi yönetimi
-- Johnny Decimal
-description: 'Johnny.Decimal yöntemiyle kurduğum kişisel bilgi yönetim sistemi: dosyaları, notları ve projeleri numaralandırılmış bir yapıda düzenleyerek nasıl daha verimli çalıştığımı anlatıyorum.'
+description: "Johnny.Decimal ile dosya, not ve e-postaları en fazla 10 alana bölüp numaralandırmak: kurallar, uygulama adımları ve kendi sistemimden ekran görüntüleri."
 categories:
 - Akademik Çalışma
 ---
 
-Uzun zamandır kendime bir bilgi yönetim sistemi yapmak istiyordum. Daha önce kullandığım Notion uygulamasında yer yer sorunlar yaşadım. Örneğin, Notion’da görseller Amazon Cloud sisteminde saklandığı için Notion ile metni dışarı aktardığımda görseller istediğim gibi gelmiyordu. Kopyalanan link olarak geliyordu. Yada Notion uygulamasının klasörleme veya kategorizasyon sistemine tam uyan bir yapısı olmadığı için yine istediğim özelliklere sahip olmadığını düşündüm. Başlamadan önce bu yöntemin özellikleri şu şekilde verilebilir;
+Uzun zamandır kendime bir bilgi yönetim sistemi yapmak istiyordum. Daha önce kullandığım Notion uygulamasında yer yer sorunlar yaşadım. Örneğin, Notion’da görseller Amazon Cloud sisteminde saklandığı için Notion ile metni dışarı aktardığımda görseller istediğim gibi gelmiyordu. Kopyalanan link olarak geliyordu. Ya da Notion uygulamasının klasörleme veya kategorizasyon sistemine tam uyan bir yapısı olmadığı için yine istediğim özelliklere sahip olmadığını düşündüm. Başlamadan önce bu yöntemin özellikleri şu şekilde verilebilir;
 
 -   Bilgileri pratik bir şekilde saklamalı ve almalı
 -   Yormaması, anlaşılabilir ve sürekli düzenlenebilir olması gerekiyor.
@@ -40,7 +38,7 @@ Nasıl uygulanır?
 
 1.  Tüm sisteminizi en fazla 10 parçaya bölecek alanlar belirleyin. 10-19–> Birinci alan, 20-29–> ikinci alan gibi.
 2.  Her alanda en fazla 10 parça ya da kategori çıkarın. Örneğin, birinci alanın birinci parçası 11, ikinci alanın üçüncü parçası 23 gibi.
-3.  Kategori içerisindeki herbir dosyayı ya da klasörü numaralandırın. 01, 09, 68 gibi. Örneğin, ikinci alanın üçüncü kategorisinin beşinci elemanı 23.05 olur. 23.05 o elemanın ID numarasıdır. Bu şekilde çağrılacaktır.
+3.  Kategori içerisindeki her bir dosyayı ya da klasörü numaralandırın. 01, 09, 68 gibi. Örneğin, ikinci alanın üçüncü kategorisinin beşinci elemanı 23.05 olur. 23.05 o elemanın ID numarasıdır. Bu şekilde çağrılacaktır.
 4.  Kurguladığınız yapıyı mail, not alma, klasörleme, uygulama geliştirme gibi diğer ortamlarda da kullanın.
 
 ## Notların Johnny•Decimal’a Uyarlanması için Adımlar
@@ -49,7 +47,7 @@ Nasıl uygulanır?
 - Notlarınızın alanlarını üst kategorilerini beyin fırtınası yaparak belirleyin. Notlarınız hangi alanlarda yoğunlaşmış? Örneğin, idari, akademik, kişisel üst kategorileri akademik personel için oluşturulabilir. Ya da işletmeler için Finans, pazarlama, satış gibi departman isimleri bir üst kategori olabilir.
 - Üst kategorilere numara verin. Herhangi bir sıra ile verebilirsiniz, isim sırası şart değil. Hatta isim sırası olmazsa daha iyi olur. Çünkü araya bir isim geldiğinde isim sıralaması değişecektir. Bu numaralar o alana özel tanımlanmış bir ID numarası sadece. Büyüklük ya da önem ifade etmeyecek.
 - Alanlara ait en fazla 10 tane kategori belirleyin. Bunlara da Alan numarasını devam ettirecek şekilde ID verin. 11-23-44- gibi numaralar olabilir. Örneğin research kategorisine ait bildiri, makale, kitap bölümü gibi kategoriler olabilir. Bunlara verilecek numaralar da aynı şekilde harf sırası olabilir de olmayabilir de.
-- Artık kategorilerin içerisine çalışma klasörlerinizi koyabilirsiniz. Herbir klasör burada 01den başlayacak şekilde numara alacak. 99 a kadar içerisine tanımlama yapılabilir. 99’un üzerine çıkarsa? Çıkmayacaktır ancak çıkarsa artık kategorinizi bölmenin zamanı gelmiş demektir. Arşiv klasörü oluşturabilirsiniz. Ya da bir şekilde bu problemi çözebilirsiniz. Kategorilere örnek olarak research altında bildiri altında 01 ID numaralı öğe 53.01 verilebilir. Elde edilen ID numarası tam sayı kısmı ve desimal kısmı olarak ikiye ayrılıyor. Tam sayı. decimal ile dokümanlarınızı arayabilirsiniz. Başka uygulamalarda da bu yapıyı kullanarak hızlı bir şekilde aradığınızı bulabilirsiniz.
+- Artık kategorilerin içerisine çalışma klasörlerinizi koyabilirsiniz. Her bir klasör burada 01den başlayacak şekilde numara alacak. 99 a kadar içerisine tanımlama yapılabilir. 99’un üzerine çıkarsa? Çıkmayacaktır ancak çıkarsa artık kategorinizi bölmenin zamanı gelmiş demektir. Arşiv klasörü oluşturabilirsiniz. Ya da bir şekilde bu problemi çözebilirsiniz. Kategorilere örnek olarak research altında bildiri altında 01 ID numaralı öğe 53.01 verilebilir. Elde edilen ID numarası tam sayı kısmı ve desimal kısmı olarak ikiye ayrılıyor. Tam sayı. decimal ile dokümanlarınızı arayabilirsiniz. Başka uygulamalarda da bu yapıyı kullanarak hızlı bir şekilde aradığınızı bulabilirsiniz.
 
 Bu anlatımı yaptığım [videoyu](https://www.youtube.com/watch?v=w8v-kkbe1xI) izleyebilirsiniz.
 
@@ -57,26 +55,26 @@ Bu anlatımı yaptığım [videoyu](https://www.youtube.com/watch?v=w8v-kkbe1xI)
 
 - Excelde tutulan kategoriler ve renkleri
 
-![](https://i.imgur.com/TVXMfBP.png)
+![Excel'de tutulan kategoriler ve renkleri](https://i.imgur.com/TVXMfBP.png)
 
 - Onenote Defterleri
 
-![](https://i.imgur.com/8BdH5Qb.png)
+![OneNote defterlerinde Johnny.Decimal düzeni](https://i.imgur.com/8BdH5Qb.png)
 
 - TickTick Etiketleri
 
-![](https://i.imgur.com/BC8MUYE.png)
+![TickTick etiketlerinde Johnny.Decimal düzeni](https://i.imgur.com/BC8MUYE.png)
 
 - Drive web
 
-![](https://i.imgur.com/sGuVP6H.png)
+![Google Drive klasörlerinde Johnny.Decimal düzeni](https://i.imgur.com/sGuVP6H.png)
 
 
 - Obsidian Notları
 
-![](https://i.imgur.com/G4aWhl2.png)
+![Obsidian notlarında Johnny.Decimal düzeni](https://i.imgur.com/G4aWhl2.png)
 
 - Tarayıcı Yerimleri
 
-![](https://i.imgur.com/ukgyCnF.png)
+![Tarayıcı yer imlerinde Johnny.Decimal düzeni](https://i.imgur.com/ukgyCnF.png)
 

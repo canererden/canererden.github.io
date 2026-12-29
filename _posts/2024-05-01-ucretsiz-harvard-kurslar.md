@@ -1,14 +1,12 @@
 ---
 layout: post
-title: Ücretsiz Olarak Çevrimiçi Alabileceğiniz Harvard Üniversitesinin En İyi Veri Bilimi, Bilgisayar Bilimleri Kursları
+title: "Harvard'ın edX'teki Ücretsiz Veri Bilimi ve Bilgisayar Bilimi Kursları"
+medium_title: "Ücretsiz Olarak Çevrimiçi Alabileceğiniz Harvard Üniversitesi'nin Kursları"
 date: 2024-05-01 00:00:00 +0300
 giscus_comments: true
 tags:
-- veri bilimi
-- akademik çalışma
-- ücretsiz kurslar
-- Harvard
-description: Harvard Üniversitesi'nin edX üzerinden ücretsiz sunduğu veri bilimi, bilgisayar bilimleri ve yapay zekâ kurslarının derli toplu bir listesi.
+- lisansüstü eğitim
+description: "Harvard Üniversitesi'nin edX üzerinden ücretsiz alınabilen kursları: CS50 serisi, Python ile yapay zekâ, R ile veri bilimi, makine öğrenmesi, TinyML ve diğerleri."
 categories:
 - Akademik Çalışma
 redirect_from:
@@ -47,7 +45,7 @@ Burada  Harvard Üniversitesi'nden ücretsiz çevrimiçi kurslardan bir liste pa
 
 - [Veri Bilimi: Makine Öğrenimi](https://zdcs.link/rVJym "(yeni pencerede açılır)")
 
-- [Veri Bilimi: Ürünivite Araçları](https://zdcs.link/LXKK0 "(yeni pencerede açılır)")
+- [Veri Bilimi: Üretkenlik Araçları](https://zdcs.link/LXKK0 "(yeni pencerede açılır)")
 
 - [Veri Bilimi: R Temelleri](https://zdcs.link/WmY2x "(yeni pencerede açılır)")
 

@@ -302,7 +302,13 @@ jekyll-archives:
     tag: '/blog/tag/:name/'
     category: '/blog/category/:name/'
 
-display_tags: ['yapay zekâ', 'akademik çalışma', 'dijital araçlar', 'veri bilimi', 'akademik yazım', 'araştırma', 'literatür taraması', 'makine öğrenmesi', 'optimizasyon', 'verimlilik']
+# Etiket listesi (yeni yazıda yalnızca bunları kullanın, 1-5 tane; kategori adını etiket olarak yinelemeyin):
+#   yapay zekâ araçları, Claude, ChatGPT, büyük dil modelleri, akademik yazım, literatür taraması,
+#   bibliyometrik analiz, araştırma yöntemleri, verimlilik, lisansüstü eğitim, eğitimde yapay zekâ,
+#   makine öğrenmesi, açıklanabilir yapay zekâ, Python, veri analizi, zaman serisi, optimizasyon,
+#   deprem, araştırma projeleri, TÜBİTAK, yayın duyuruları
+# Aşağıdakiler blog ana sayfasında öne çıkanlardır.
+display_tags: ['yapay zekâ araçları', 'Claude', 'akademik yazım', 'literatür taraması', 'makine öğrenmesi', 'veri analizi', 'Python', 'optimizasyon', 'deprem', 'araştırma projeleri']
 
 # -----------------------------------------------------------------------------
 # Jekyll Scholar

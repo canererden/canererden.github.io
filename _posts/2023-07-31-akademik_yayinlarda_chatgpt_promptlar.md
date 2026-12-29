@@ -1,14 +1,13 @@
 ---
 layout: post
-title: Akademik Yayınlarda ChatGPT Komutları
+title: "Akademik Yayınlar için ChatGPT Komutları (Prompt Örnekleri)"
 date: 2023-07-31
 giscus_comments: true
 tags:
-- yapay zekâ
-- akademik yazım
 - ChatGPT
-- prompt
-description: 'Akademik yayın sürecinin her aşamasında kullanabileceğiniz ChatGPT komut (prompt) örnekleri: literatür taraması, taslak yazımı, dil düzeltme ve hakem yanıtları.'
+- akademik yazım
+- literatür taraması
+description: "Araştırma konusu bulma, dil düzeltme, literatür taraması, materyal ve yöntem seçimi için kopyalayıp kendi alanınıza uyarlayabileceğiniz ChatGPT komutları."
 categories:
 - Yapay Zekâ
 ---
@@ -31,7 +30,7 @@ Bu blog yazısında akademik yayınlarda kullanılabilecek bazı ChatGPT komutla
 4. **Açık ve Yalın Dil Kullanımı**: "Bu paragrafı daha açık ve yalın bir dille ifade edebilir misiniz?"
 5. **Cümle Düzeltmeleri**: "Lütfen bu metindeki bazı cümleleri daha anlaşılır hale getirin."
 
-## literatür taraması için:
+## Literatür Taraması için Promptlar:
 
 1. **Bir Konu veya Araştırma Alanında Makale Taraması**:
    - "Alanımda son 5 yılda yayınlanmış makaleleri bulun."
