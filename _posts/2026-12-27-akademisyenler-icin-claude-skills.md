@@ -189,3 +189,4 @@ Bu yazıda geçen yeteneklerin ayrıntılı rehberleri:
 - [Claude Scholar: fikirden hakem yanıtına 12 yetenek]({{ '/claude-scholar-rehberi/' | relative_url }})
 - [grammar-check: metni yeniden yazdırmadan düzeltmek]({{ '/grammar-check-rehberi/' | relative_url }})
 - [Skillink: yetenekleri birden fazla araca bağlamak]({{ '/skillink-kurulum-rehberi/' | relative_url }})
+- [Akademik çalışmalar için 15 Claude yeteneği]({{ '/akademik-calisma-icin-15-yetenek/' | relative_url }})
