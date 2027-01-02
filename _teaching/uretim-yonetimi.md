@@ -12,7 +12,6 @@ location: Sakarya, Turkey
 university: Sakarya Uygulamalı Bilimler Üniversitesi
 instructor: Dr. Öğr. Üyesi Caner Erden
 contact:
-  phone: "+90 264 616 0427"
   email: cerden@subu.edu.tr
 schedule: "Pazartesi 14:00"
 office_hours: "Çarşamba 09:00–11:00"

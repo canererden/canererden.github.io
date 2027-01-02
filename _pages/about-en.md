@@ -13,7 +13,7 @@ profile:
   align: right
   image: prof_pic.jpg
   image_circular: false
-  address: Sakarya University of Applied Sciences<br>Faculty of Technology, Block T3<br>Esentepe Campus, Serdivan / Sakarya, Türkiye
+  address: Department of Computer Engineering<br>Sakarya University of Applied Sciences
 
 # The blog is mostly Turkish, so the English home page lists selected work.
 latest_posts: false

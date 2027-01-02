@@ -11,9 +11,7 @@ location: Sakarya, Turkey
 university: Sakarya Üniversitesi
 instructor: Dr. Caner Erden
 contact:
-  phone: "0264 295 7323"
   email: cerden@sakarya.edu.tr
-office: "M5, 5220"
 schedule:
   - "1. Öğrenci Grubu: Salı 13:00–16:00, 5117"
   - "2. Öğrenci Grubu: Salı 17:00–20:00, 5117"

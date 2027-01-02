@@ -11,7 +11,7 @@ profile:
   align: right
   image: prof_pic.jpg
   image_circular: false
-  address: Sakarya Uygulamalı Bilimler Üniversitesi<br>Teknoloji Fakültesi T3 Blok<br>Esentepe Kampüsü, Serdivan / Sakarya
+  address: Bilgisayar Mühendisliği Bölümü<br>Sakarya Uygulamalı Bilimler Üniversitesi
 
 latest_posts: true
 selected_papers: false
